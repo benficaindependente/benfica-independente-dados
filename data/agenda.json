@@ -22,13 +22,6 @@
  },
  {
   "t": 1795885200000,
-  "title": "SL Benfica vs Vitória SC",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Grupo I Jornada 7 (M)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "sport": "Voleibol"
- },
- {
-  "t": 1795885200000,
   "title": "SL Benfica vs Lagoa AC",
   "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
   "loc": "ESC. QTA. Marrocos",
@@ -828,8 +821,8 @@
  {
   "t": 1799593200000,
   "title": "SL Benfica vs Candelária SC",
-  "detail": "Campeonato Nacional Masculino - Jornada 8 (M)",
-  "loc": "",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 8 (M)",
+  "loc": "Pavilhão Fidelidade",
   "sport": "Hóquei em Patins"
  },
  {
