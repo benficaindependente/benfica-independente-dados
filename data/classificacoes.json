@@ -1869,24 +1869,24 @@
    [
     1,
     "SL Benfica",
-    22,
+    25,
+    9,
     8,
-    7,
     1,
     0,
-    34,
+    39,
     6
    ],
    [
     2,
     "Leões Porto Salvo",
-    20,
-    8,
-    6,
+    23,
+    9,
+    7,
     2,
     0,
-    32,
-    7
+    40,
+    9
    ],
    [
     3,
@@ -1914,12 +1914,12 @@
     5,
     "Futsal Feijó",
     11,
-    8,
+    9,
     3,
     2,
-    3,
-    18,
-    27
+    4,
+    20,
+    35
    ],
    [
     6,
@@ -1935,13 +1935,13 @@
    [
     7,
     "Torreense",
-    6,
-    8,
+    7,
+    9,
     2,
-    0,
+    1,
     6,
-    15,
-    25
+    16,
+    26
    ],
    [
     8,
@@ -1957,33 +1957,34 @@
    [
     9,
     "Santa Luzia",
-    5,
-    8,
+    6,
+    9,
     1,
-    2,
+    3,
     5,
-    11,
-    30
+    12,
+    31
    ],
    [
     10,
     "GD Árvore",
     1,
-    8,
+    9,
     0,
     1,
-    7,
     8,
-    24
+    8,
+    29
    ]
   ],
   "src": "clube-mod",
   "n": 9,
   "ult": "sábado 28 novembro|SL Benfica|GD Árvore",
-  "j": 8,
-  "ok": false,
-  "u": null,
-  "at": "2026-11-25T23:19:04Z"
+  "j": 9,
+  "ok": true,
+  "u": "sábado 28 novembro|SL Benfica|GD Árvore",
+  "verificado": "2026-11-28T16:53:35Z",
+  "at": "2026-11-28T16:53:35Z"
  },
  {
   "s": "Basquetebol",
@@ -2833,6 +2834,18 @@
   "t": [
    [
     1,
+    "SL Benfica",
+    21,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    44
+   ],
+   [
+    2,
     "Cascais",
     18,
     4,
@@ -2844,19 +2857,19 @@
     125
    ],
    [
-    2,
-    "SL Benfica",
-    17,
+    3,
+    "Direito",
+    18,
+    5,
     4,
-    4,
+    0,
+    1,
     0,
     0,
-    0,
-    0,
-    36
+    113
    ],
    [
-    3,
+    4,
     "CDUL",
     15,
     4,
@@ -2868,76 +2881,64 @@
     123
    ],
    [
-    4,
-    "Direito",
-    14,
-    4,
-    3,
-    0,
-    1,
-    0,
-    0,
-    111
-   ],
-   [
     5,
-    "CR São Miguel",
-    14,
-    4,
+    "Académica",
+    15,
+    5,
     3,
     0,
-    1,
+    2,
     0,
     0,
-    59
+    43
    ],
    [
     6,
-    "Belenenses",
-    10,
-    4,
-    2,
+    "Técnico",
+    15,
+    5,
+    3,
     0,
     2,
     0,
     0,
-    63
+    28
    ],
    [
     7,
-    "Académica",
-    10,
-    4,
-    2,
+    "CR São Miguel",
+    14,
+    5,
+    3,
     0,
     2,
     0,
     0,
-    19
+    51
    ],
    [
     8,
-    "Técnico",
-    10,
-    4,
+    "Belenenses",
+    11,
+    5,
     2,
     0,
-    2,
+    3,
     0,
     0,
-    -7
+    61
    ],
    [
     9,
     "RC Santarém",
     4,
-    4,
+    5,
     1,
     0,
-    3,
+    4,
     0,
     0,
-    -180
+    -204
    ],
    [
     10,
@@ -2955,13 +2956,13 @@
     11,
     "CR Setúbal",
     1,
-    4,
+    5,
     0,
     0,
-    4,
+    5,
     0,
     0,
-    -222
+    -257
    ],
    [
     12,
@@ -2977,12 +2978,12 @@
    ]
   ],
   "src": "clube-rugby",
-  "n": 4,
-  "ult": "31 de outubro 2026 4.ª jornada|Belenenses|BENFICA",
-  "j": 4,
+  "n": 5,
+  "ult": "28 de novembro 2026, 15h00 Estádio Universitário | 5.ª jornada|BENFICA|CR São Miguel",
+  "j": 5,
   "ok": true,
-  "u": "31 de outubro 2026 4.ª jornada|Belenenses|BENFICA",
-  "verificado": "2026-11-26T00:35:36Z",
-  "at": "2026-11-25T23:33:12Z"
+  "u": "28 de novembro 2026, 15h00 Estádio Universitário | 5.ª jornada|BENFICA|CR São Miguel",
+  "verificado": "2026-11-28T16:53:35Z",
+  "at": "2026-11-28T16:53:35Z"
  }
 ]

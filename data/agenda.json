@@ -22,13 +22,6 @@
  },
  {
   "t": 1795878000000,
-  "title": "SL Benfica vs GD Árvore",
-  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 9 (F)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Futsal"
- },
- {
-  "t": 1795878000000,
   "title": "SL Benfica vs CR São Miguel",
   "detail": "Super XV | 26/27 - Jornada 5 (M)",
   "loc": "Estádio de Honra",
@@ -817,6 +810,13 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1799506800000,
+  "title": "Sporting CP vs SL Benfica",
+  "detail": "Campeonato Sub-19 26/27 - Grupo South Jornada 17 (M)",
+  "loc": "",
+  "sport": "Futebol"
  },
  {
   "t": 1799514000000,
