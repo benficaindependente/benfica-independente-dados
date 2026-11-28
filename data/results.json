@@ -1002,6 +1002,16 @@
  {
   "s": "Voleibol",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "Vitória SC",
+  "hg": 3,
+  "ag": 1,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "sábado 28 novembro"
+ },
+ {
+  "s": "Voleibol",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "Castêlo da Maia GC",
   "a": "SL Benfica",
   "hg": 1,
@@ -1088,16 +1098,6 @@
   "ag": 0,
   "v": "Gran Canaria Arena",
   "d": "sábado 10 outubro"
- },
- {
-  "s": "Voleibol",
-  "c": "Jogo amigável | 26/27",
-  "h": "Unicaja Almería Voley",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 3,
-  "v": "Pavilhão Moisés Ruiz",
-  "d": "quarta-feira 07 outubro"
  },
  {
   "s": "Voleibol Feminino",
