@@ -21,13 +21,6 @@
   "sport": "Judo"
  },
  {
-  "t": 1795878000000,
-  "title": "SL Benfica vs CR São Miguel",
-  "detail": "Super XV | 26/27 - Jornada 5 (M)",
-  "loc": "Estádio de Honra",
-  "sport": "Rugby"
- },
- {
   "t": 1795885200000,
   "title": "SL Benfica vs Vitória SC",
   "detail": "Campeonato Nacional Masculino | 26/27 - Grupo I Jornada 7 (M)",
@@ -817,6 +810,13 @@
   "detail": "Campeonato Sub-19 26/27 - Grupo South Jornada 17 (M)",
   "loc": "",
   "sport": "Futebol"
+ },
+ {
+  "t": 1799510400000,
+  "title": "Sporting CP vs SL Benfica",
+  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 6 (F)",
+  "loc": "Alvalade",
+  "sport": "Polo Aquático"
  },
  {
   "t": 1799514000000,
