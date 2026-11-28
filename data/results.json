@@ -502,6 +502,16 @@
  {
   "s": "Futsal Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SL Benfica",
+  "a": "GD Árvore",
+  "hg": 5,
+  "ag": 0,
+  "v": "Pavilhão Fidelidade",
+  "d": "sábado 28 novembro"
+ },
+ {
+  "s": "Futsal Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "Maia FC",
   "a": "SL Benfica",
   "hg": 2,
@@ -588,16 +598,6 @@
   "ag": 1,
   "v": "Pavilhão Municipal de Vila do Conde",
   "d": "sábado 05 setembro"
- },
- {
-  "s": "Futsal Feminino",
-  "c": "Copa Ibérica Futsal Feminino | 2026",
-  "h": "SL Benfica",
-  "a": "Castro FSF",
-  "hg": 0,
-  "ag": 0,
-  "v": "Pavillón Piño Vilachá",
-  "d": "domingo 30 agosto"
  },
  {
   "s": "Hóquei em Patins",
