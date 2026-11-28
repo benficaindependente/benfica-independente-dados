@@ -1853,12 +1853,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 7,
-  "ult": "quarta-feira 18 novembro|SL Benfica|FC Famalicão",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "j": 7,
-  "ok": true,
-  "u": "quarta-feira 18 novembro|SL Benfica|FC Famalicão",
-  "verificado": "2026-11-26T00:35:36Z",
+  "ok": false,
+  "u": null,
   "at": "2026-11-25T23:19:04Z"
  },
  {
