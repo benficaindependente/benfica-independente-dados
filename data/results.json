@@ -801,6 +801,16 @@
  },
  {
   "s": "Andebol",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "FC Porto",
+  "a": "SL Benfica",
+  "hg": 38,
+  "ag": 27,
+  "v": "Dragão Arena",
+  "d": "sábado 28 novembro"
+ },
+ {
+  "s": "Andebol",
   "c": "EHF European League | 26/27",
   "h": "BM Torrelavega",
   "a": "SL Benfica",
@@ -888,16 +898,6 @@
   "ag": 31,
   "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "d": "sábado 10 outubro"
- },
- {
-  "s": "Andebol",
-  "c": "EHF European League | 26/27",
-  "h": "TTH Holstebro",
-  "a": "SL Benfica",
-  "hg": 32,
-  "ag": 31,
-  "v": "Gräkjaer Arena ",
-  "d": "terça-feira 06 outubro"
  },
  {
   "s": "Andebol Feminino",
