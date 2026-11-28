@@ -1202,6 +1202,16 @@
  {
   "s": "Rugby",
   "c": "Super XV | 26/27",
+  "h": "SL Benfica",
+  "a": "CR São Miguel",
+  "hg": 35,
+  "ag": 27,
+  "v": "Estádio de Honra",
+  "d": "sábado 28 novembro"
+ },
+ {
+  "s": "Rugby",
+  "c": "Super XV | 26/27",
   "h": "CF Belenenses",
   "a": "SL Benfica",
   "hg": 21,
@@ -1288,16 +1298,6 @@
   "ag": 21,
   "v": "Belém Rugby Park",
   "d": "sábado 25 abril"
- },
- {
-  "s": "Rugby",
-  "c": "Campeonato Nacional de Honra | 25/26",
-  "h": "SL Benfica",
-  "a": "GD Direito",
-  "hg": 24,
-  "ag": 17,
-  "v": "Estádio Universitário",
-  "d": "domingo 12 abril"
  },
  {
   "s": "Rugby Feminino",
