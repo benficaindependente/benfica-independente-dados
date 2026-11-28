@@ -401,6 +401,16 @@
  },
  {
   "s": "Futsal",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "Eléctrico FC",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 5,
+  "v": "Pavilhão Municipal de Ponte de Sor",
+  "d": "sábado 28 novembro"
+ },
+ {
+  "s": "Futsal",
   "c": "UEFA Futsal Champions League | 26/27",
   "h": "Kauno Zalgiris",
   "a": "SL Benfica",
@@ -488,16 +498,6 @@
   "ag": 3,
   "v": "Pavilhão João Rocha",
   "d": "domingo 27 setembro"
- },
- {
-  "s": "Futsal",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "Portimonense SC",
-  "a": "SL Benfica",
-  "hg": 2,
-  "ag": 2,
-  "v": "Pavilhão Gimnodesportivo de Portimão ",
-  "d": "sábado 19 setembro"
  },
  {
   "s": "Futsal Feminino",
@@ -701,6 +701,16 @@
  },
  {
   "s": "Hóquei em Patins Feminino",
+  "c": "WSE Champions League Women | 26/27",
+  "h": "SL Benfica",
+  "a": "Telecable HC",
+  "hg": 5,
+  "ag": 1,
+  "v": "Pavilhão Fidelidade",
+  "d": "sábado 28 novembro"
+ },
+ {
+  "s": "Hóquei em Patins Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
   "h": "Parede FC",
   "a": "SL Benfica",
@@ -788,16 +798,6 @@
   "ag": 4,
   "v": "Pavilhão Municipal de Gulpilhares",
   "d": "sábado 27 junho"
- },
- {
-  "s": "Hóquei em Patins Feminino",
-  "c": "Campeonato Nacional Feminino | 25/26",
-  "h": "SL Benfica",
-  "a": "ACD Gulpilhares",
-  "hg": 7,
-  "ag": 0,
-  "v": "Pavilhão Fidelidade",
-  "d": "domingo 21 junho"
  },
  {
   "s": "Andebol",

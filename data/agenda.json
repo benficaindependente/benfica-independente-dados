@@ -21,20 +21,6 @@
   "sport": "Judo"
  },
  {
-  "t": 1795892400000,
-  "title": "SL Benfica vs Telecable HC",
-  "detail": "WSE Champions League Women | 26/27 - Jornada 1 (F)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1795894200000,
-  "title": "Eléctrico FC vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 9 (M)",
-  "loc": "Pavilhão Municipal de Ponte de Sor",
-  "sport": "Futsal"
- },
- {
   "t": 1795935600000,
   "title": "Baja de Lagos",
   "detail": "(Dia 3) Piloto do SL Benfica: André Rodrigues",
@@ -817,6 +803,20 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 7 (F)",
   "loc": "Pavilhão Municipal Leonel Fernandes",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1799604000000,
+  "title": "FC Arouca vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 17 (M)",
+  "loc": "Estádio Municipal de Arouca",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1800108000000,
+  "title": "Leixões SC vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 18 (M)",
+  "loc": "Estádio do Mar",
+  "sport": "Futebol"
  },
  {
   "t": 1800111600000,
