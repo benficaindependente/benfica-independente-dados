@@ -1352,6 +1352,17 @@
  {
   "s": "Futebol",
   "c": "Segunda Liga 26/27",
+  "h": "FC Penafiel",
+  "a": "SL Benfica B",
+  "hg": 0,
+  "ag": 0,
+  "v": "Estádio Municipal 25 de Abril",
+  "d": "domingo 29 novembro",
+  "k": "Equipa B"
+ },
+ {
+  "s": "Futebol",
+  "c": "Segunda Liga 26/27",
   "h": "SC Farense",
   "a": "SL Benfica B",
   "hg": 2,
@@ -1446,17 +1457,6 @@
   "ag": 2,
   "v": "Dr. Magalhães Pessoa",
   "d": "sábado 15 agosto",
-  "k": "Equipa B"
- },
- {
-  "s": "Futebol",
-  "c": "Segunda Liga 26/27",
-  "h": "SL Benfica B",
-  "a": "Leixões SC",
-  "hg": 1,
-  "ag": 0,
-  "v": "Benfica Campus",
-  "d": "segunda-feira 10 agosto",
   "k": "Equipa B"
  },
  {

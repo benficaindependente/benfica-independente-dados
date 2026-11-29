@@ -2485,12 +2485,11 @@
    ]
   ],
   "src": "clube-liga",
-  "n": 10,
-  "ult": "domingo 08 novembro|SC Farense|SL Benfica B",
+  "n": 11,
+  "ult": "domingo 29 novembro|FC Penafiel|SL Benfica B",
   "j": 10,
-  "ok": true,
-  "u": "domingo 08 novembro|SC Farense|SL Benfica B",
-  "verificado": "2026-11-26T00:35:36Z",
+  "ok": false,
+  "u": null,
   "at": "2026-11-29T07:53:26Z"
  },
  {
