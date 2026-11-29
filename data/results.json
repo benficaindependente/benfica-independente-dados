@@ -1572,6 +1572,17 @@
  {
   "s": "Futebol",
   "c": "Campeonato Sub-19 26/27",
+  "h": "SL Benfica",
+  "a": "FC Alverca",
+  "hg": 3,
+  "ag": 1,
+  "v": "Benfica Campus (campo 1)",
+  "d": "domingo 29 novembro",
+  "k": "Sub-19"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Sub-19 26/27",
   "h": "UD Leiria",
   "a": "SL Benfica",
   "hg": 1,
@@ -1666,17 +1677,6 @@
   "ag": 0,
   "v": "Campo de Jogos Bom Jesus",
   "d": "domingo 11 outubro",
-  "k": "Sub-19"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Sub-19 26/27",
-  "h": "CD Mafra",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 1,
-  "v": "Estadio Municipal Venda Do Pinheiro",
-  "d": "sábado 19 setembro",
   "k": "Sub-19"
  },
  {
