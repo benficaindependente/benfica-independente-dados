@@ -36,13 +36,6 @@
  },
  {
   "t": 1795968000000,
-  "title": "SL Benfica vs UD Oliveirense",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 4 (M)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1795968000000,
   "title": "SL Benfica vs FC Barreirense",
   "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Jornada 10 (M)",
   "loc": "Benfica Campus (campo 5)",
@@ -816,6 +809,13 @@
   "title": "Académico Viseu FC vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 18 (M)",
   "loc": "Estádio do Fontelo",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1800553500000,
+  "title": "NEC Nijmegen vs SL Benfica",
+  "detail": "Liga Europa UEFA 26/27 - Jornada 7 (M)",
+  "loc": "Estádio de Goffert",
   "sport": "Futebol"
  },
  {
