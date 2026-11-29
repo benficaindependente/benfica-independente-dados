@@ -1102,6 +1102,16 @@
  {
   "s": "Voleibol Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "FC Porto",
+  "a": "SL Benfica",
+  "hg": 3,
+  "ag": 1,
+  "v": "Dragão Arena",
+  "d": "domingo 29 novembro"
+ },
+ {
+  "s": "Voleibol Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SL Benfica",
   "a": "Vitória SC",
   "hg": 3,
@@ -1188,16 +1198,6 @@
   "ag": 3,
   "v": "Pavilhão do Colégio Efanor",
   "d": "domingo 18 outubro"
- },
- {
-  "s": "Voleibol Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "Clube K",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 3,
-  "v": "(menos uma hora nos Açores) Complexo Desportivo das Laranjeiras",
-  "d": "domingo 11 outubro"
  },
  {
   "s": "Rugby",

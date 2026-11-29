@@ -29,13 +29,6 @@
  },
  {
   "t": 1795968000000,
-  "title": "FC Porto vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino | 26/27 - Grupo I Jornada 9 (F)",
-  "loc": "Dragão Arena",
-  "sport": "Voleibol"
- },
- {
-  "t": 1795968000000,
   "title": "SL Benfica vs FC Barreirense",
   "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Jornada 10 (M)",
   "loc": "Benfica Campus (campo 5)",
@@ -817,6 +810,13 @@
   "detail": "Liga Europa UEFA 26/27 - Jornada 7 (M)",
   "loc": "Estádio de Goffert",
   "sport": "Futebol"
+ },
+ {
+  "t": 1800561600000,
+  "title": "SL Benfica vs Hockey Bassano",
+  "detail": "WSE Champions League Men | 26/27 - Jornada 4 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Hóquei em Patins"
  },
  {
   "t": 1800718200000,
