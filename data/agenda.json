@@ -21,13 +21,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1795964400000,
-  "title": "SL Benfica vs FC Alverca",
-  "detail": "Campeonato Sub-19 26/27 - Jornada 13 (M)",
-  "loc": "Benfica Campus (campo 1)",
-  "sport": "Futebol"
- },
- {
   "t": 1795968000000,
   "title": "SL Benfica vs Louletano DC",
   "detail": "Campeonato Nacional Sub-17 II Divisão | 26/27 - Jornada 10 (M)",
@@ -817,6 +810,13 @@
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
   "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
+ },
+ {
+  "t": 1800208800000,
+  "title": "Académico Viseu FC vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 18 (M)",
+  "loc": "Estádio do Fontelo",
+  "sport": "Futebol"
  },
  {
   "t": 1800718200000,
