@@ -22,6 +22,13 @@
  },
  {
   "t": 1795968000000,
+  "title": "SL Benfica vs Louletano DC",
+  "detail": "Campeonato Nacional Sub-17 II Divisão | 26/27 - Jornada 10 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1795968000000,
   "title": "SL Benfica vs FC Barreirense",
   "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Jornada 10 (M)",
   "loc": "Benfica Campus (campo 5)",
@@ -817,13 +824,6 @@
   "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
   "loc": "MUN. Alto Moinho",
   "sport": "Andebol"
- },
- {
-  "t": 1800727200000,
-  "title": "UD Oliveirense vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
-  "loc": "Simoldes Arena",
-  "sport": "Basquetebol"
  },
  {
   "t": 1800729000000,
