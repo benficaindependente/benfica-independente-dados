@@ -1683,6 +1683,17 @@
   "s": "Futebol",
   "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
   "h": "SL Benfica",
+  "a": "Louletano DC",
+  "hg": 3,
+  "ag": 0,
+  "v": "Benfica Campus (campo 7)",
+  "d": "domingo 29 novembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
+  "h": "SL Benfica",
   "a": "AD Almada",
   "hg": 3,
   "ag": 1,
@@ -1775,17 +1786,6 @@
   "hg": 6,
   "ag": 1,
   "v": "Benfica Campus (campo 7)",
-  "d": "domingo 18 outubro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Sub 17 | 26/27",
-  "h": "Real SC",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 2,
-  "v": "Complexo Desportivo do Real SC",
   "d": "domingo 18 outubro",
   "k": "Sub-17"
  },
