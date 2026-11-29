@@ -14,13 +14,6 @@
   "sport": "Judo"
  },
  {
-  "t": 1795950000000,
-  "title": "FC Penafiel vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 12 (M)",
-  "loc": "Estádio Municipal 25 de Abril",
-  "sport": "Futebol"
- },
- {
   "t": 1795951800000,
   "title": "SL Benfica vs GDESSA Barreiro",
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Grupo I Jornada 8 (F)",
@@ -795,6 +788,13 @@
   "title": "Leixões SC vs SL Benfica B",
   "detail": "Segunda Liga 26/27 - Jornada 18 (M)",
   "loc": "Estádio do Mar",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1800111600000,
+  "title": "SL Benfica vs Casa Pia AC",
+  "detail": "Campeonato Sub-19 26/27 - Jornada 18 (M)",
+  "loc": "",
   "sport": "Futebol"
  },
  {
