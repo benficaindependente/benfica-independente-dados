@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": 13,
-  "ult": "domingo 22 novembro|CD Nacional|SL Benfica",
   "j": 13,
   "ok": null,
   "u": null,
@@ -743,11 +741,11 @@
    ]
   ],
   "src": "clube",
-  "n": 13,
-  "ult": "sábado 28 novembro|SL Benfica|GD Estoril Praia",
   "j": 13,
   "ok": true,
   "u": "sábado 28 novembro|SL Benfica|GD Estoril Praia",
+  "n": 13,
+  "ult": "sábado 28 novembro|SL Benfica|GD Estoril Praia",
   "verificado": "2026-11-28T13:03:43Z",
   "at": "2026-11-29T17:03:40Z"
  },
@@ -1560,11 +1558,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 7,
-  "ult": "sábado 28 novembro|SL Benfica|Vitória SC",
   "j": 7,
   "ok": true,
   "u": "sábado 28 novembro|SL Benfica|Vitória SC",
+  "n": 7,
+  "ult": "sábado 28 novembro|SL Benfica|Vitória SC",
   "verificado": "2026-11-28T21:53:38Z",
   "at": "2026-11-28T22:24:03Z"
  },
@@ -1707,11 +1705,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "domingo 29 novembro|FC Porto|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "domingo 29 novembro|FC Porto|SL Benfica",
+  "n": 9,
+  "ult": "domingo 29 novembro|FC Porto|SL Benfica",
   "verificado": "2026-11-29T18:23:54Z",
   "at": "2026-11-29T20:24:13Z"
  },
@@ -1979,11 +1977,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "sábado 28 novembro|SL Benfica|GD Árvore",
   "j": 9,
   "ok": true,
   "u": "sábado 28 novembro|SL Benfica|GD Árvore",
+  "n": 9,
+  "ult": "sábado 28 novembro|SL Benfica|GD Árvore",
   "verificado": "2026-11-28T16:53:35Z",
   "at": "2026-11-28T17:03:37Z"
  },
@@ -2126,8 +2124,6 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "domingo 22 novembro|SL Benfica|Ovarense",
   "j": 9,
   "ok": null,
   "u": null,
