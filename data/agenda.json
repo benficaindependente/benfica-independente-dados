@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796069700000,
-  "title": "SL Benfica vs FC Famalicão",
-  "detail": "Liga Portugal 26/27 - Jornada 12 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
   "t": 1796121000000,
   "title": "“Bemfica” – As Ruas de Um Clube",
   "detail": "Passeio guiado por Benfica Marcação prévia obrigatória | mais informações em slbenfica.pt",
@@ -873,6 +866,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 9 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1801166400000,
+  "title": "SL Benfica vs AZ Alkmaar",
+  "detail": "Liga Europa UEFA 26/27 - Jornada 8 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
  },
  {
   "t": 1801325700000,
