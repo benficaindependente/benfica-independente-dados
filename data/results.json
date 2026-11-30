@@ -1462,6 +1462,17 @@
  {
   "s": "Futebol",
   "c": "Liga Next Gen | 26/27",
+  "h": "SL Benfica",
+  "a": "FC Famalicão",
+  "hg": 3,
+  "ag": 2,
+  "v": "Benfica Campus (campo 1)",
+  "d": "segunda-feira 30 novembro",
+  "k": "Sub-23"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Next Gen | 26/27",
   "h": "Estoril Praia",
   "a": "SL Benfica",
   "hg": 0,
@@ -1556,17 +1567,6 @@
   "ag": 1,
   "v": "Benfica Campus (campo 1)",
   "d": "quarta-feira 09 setembro",
-  "k": "Sub-23"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Next Gen | 26/27",
-  "h": "SL Benfica",
-  "a": "Académico Sad",
-  "hg": 1,
-  "ag": 2,
-  "v": "Benfica Campus (campo 1)",
-  "d": "quarta-feira 02 setembro",
   "k": "Sub-23"
  },
  {
