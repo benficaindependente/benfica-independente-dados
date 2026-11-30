@@ -1791,6 +1791,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
+  "h": "SL Benfica",
+  "a": "FC Barreirense",
+  "hg": 0,
+  "ag": 0,
+  "v": "Benfica Campus (campo 5)",
+  "d": "domingo 29 novembro",
+  "k": "Sub-15"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
   "h": "SL Benfica",
   "a": "GD Estoril Praia",
@@ -1886,17 +1897,6 @@
   "ag": 3,
   "v": "Parque Desportivo de Ança",
   "d": "sábado 31 outubro",
-  "k": "Sub-15"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
-  "h": "SL Benfica",
-  "a": "AA Santarém",
-  "hg": 2,
-  "ag": 1,
-  "v": "Benfica Campus (campo 7)",
-  "d": "domingo 25 outubro",
   "k": "Sub-15"
  }
 ]
