@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796052600000,
-  "title": "SL Benfica vs FC Famalicão",
-  "detail": "Liga Next Gen | 26/27 - Jornada 13 (M)",
-  "loc": "Benfica Campus (campo 1)",
-  "sport": "Futebol"
- },
- {
   "t": 1796069700000,
   "title": "SL Benfica vs FC Famalicão",
   "detail": "Liga Portugal 26/27 - Jornada 12 (M)",
@@ -858,6 +851,13 @@
   "title": "SL Benfica vs Casa Pia AC",
   "detail": "Liga Portugal 26/27 - Jornada 19 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1800792000000,
+  "title": "SL Benfica B vs União de Leiria",
+  "detail": "Segunda Liga 26/27 - Jornada 19 (M)",
+  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
