@@ -1,6 +1,16 @@
 [
  {
   "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "FC Famalicão",
+  "hg": 4,
+  "ag": 0,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "segunda-feira 30 novembro"
+ },
+ {
+  "s": "Futebol",
   "c": "Liga Europa UEFA 26/27",
   "h": "Viktoria Plzen",
   "a": "SL Benfica",
@@ -88,16 +98,6 @@
   "ag": 1,
   "v": "Estádio do Sport Lisboa e Benfica",
   "d": "quinta-feira 15 outubro"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Portugal 26/27",
-  "h": "SL Benfica",
-  "a": "Vitória SC",
-  "hg": 2,
-  "ag": 0,
-  "v": "Estádio do Sport Lisboa e Benfica",
-  "d": "domingo 11 outubro"
  },
  {
   "s": "Futebol Feminino",
