@@ -357,6 +357,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1797087600000,
+  "title": "Almada AC vs SL Benfica",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "Adelino Moura",
+  "sport": "Andebol"
+ },
+ {
   "t": 1797091200000,
   "title": "SRBU Parchalense vs SL Benfica",
   "detail": "Taça de Portugal Feminina | 26/27 - Fase 3 Jornada (F)",
@@ -376,13 +383,6 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
- },
- {
-  "t": 1797094800000,
-  "title": "Almada AC vs SL Benfica",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "Adelino Moura",
-  "sport": "Andebol"
  },
  {
   "t": 1797098400000,
