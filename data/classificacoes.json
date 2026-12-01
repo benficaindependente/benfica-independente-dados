@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
+  "n": 13,
+  "ult": "domingo 29 novembro|SL Benfica|FC Alverca",
   "j": 13,
   "ok": true,
   "u": "domingo 29 novembro|SL Benfica|FC Alverca",
-  "n": 13,
-  "ult": "domingo 29 novembro|SL Benfica|FC Alverca",
   "verificado": "2026-11-29T17:03:40Z",
   "at": "2026-11-29T17:03:40Z"
  },
@@ -2342,14 +2342,14 @@
    ],
    [
     6,
-    "Académica",
+    "SC Farense",
     18,
     12,
     5,
     3,
     4,
-    16,
-    13
+    18,
+    16
    ],
    [
     7,
@@ -2364,14 +2364,14 @@
    ],
    [
     8,
-    "SC Farense",
-    18,
-    12,
+    "Académica",
+    17,
+    11,
     5,
-    3,
+    2,
     4,
-    18,
-    16
+    16,
+    13
    ],
    [
     9,
@@ -2420,10 +2420,10 @@
    [
     13,
     "SCU Torreense",
-    11,
-    11,
+    10,
+    10,
     2,
-    5,
+    4,
     4,
     10,
     13
@@ -2491,7 +2491,7 @@
   "ok": true,
   "u": "domingo 29 novembro|FC Penafiel|SL Benfica B",
   "verificado": "2026-11-30T07:23:53Z",
-  "at": "2026-12-01T01:53:40Z"
+  "at": "2026-12-01T02:23:50Z"
  },
  {
   "s": "Futebol Feminino",
