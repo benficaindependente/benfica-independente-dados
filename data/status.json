@@ -37,7 +37,7 @@
   "europeia": "Liga Europa",
   "podcasts_com_video": 774,
   "podcasts_total": 981,
-  "comunidade": 4,
+  "comunidade": 5,
   "jogos_reais": 3,
   "chat": {
    "ok": true,
@@ -46,7 +46,8 @@
   "alertas": []
  },
  "agente": {
-  "ativo": true
+  "ativo": true,
+  "erro": "TimeoutError"
  },
- "atualizado": "2026-12-01T10:47:14Z"
+ "atualizado": "2026-12-01T11:00:30Z"
 }
