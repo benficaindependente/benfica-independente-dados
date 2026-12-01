@@ -21,6 +21,13 @@
   "sport": "Bilhar"
  },
  {
+  "t": 1796160600000,
+  "title": "SL Benfica vs Futsal Feijó",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 9 (F)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Futsal"
+ },
+ {
   "t": 1796202000000,
   "title": "UEFA Futsal Champions League",
   "detail": "::09h00 t reino aberto à Comunicação Social nos primeiros 15 minutos ::10h40 declarações com treinador e um atleta após o final do treino",
@@ -935,13 +942,6 @@
   "title": "Estoril Praia vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 21 (M)",
   "loc": "Estádio António Coimbra da Mota",
-  "sport": "Futebol"
- },
- {
-  "t": 1802001600000,
-  "title": "SL Benfica B vs Amarante FC",
-  "detail": "Segunda Liga 26/27 - Jornada 21 (M)",
-  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
