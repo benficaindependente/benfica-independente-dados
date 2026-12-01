@@ -503,6 +503,16 @@
   "s": "Futsal Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SL Benfica",
+  "a": "Futsal Feijó",
+  "hg": 3,
+  "ag": 1,
+  "v": "Pavilhão Fidelidade",
+  "d": "terça-feira 01 dezembro"
+ },
+ {
+  "s": "Futsal Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SL Benfica",
   "a": "GD Árvore",
   "hg": 5,
   "ag": 0,
@@ -588,16 +598,6 @@
   "ag": 6,
   "v": "Pavilhão Escola Sec. Romeu Correia",
   "d": "domingo 13 setembro"
- },
- {
-  "s": "Futsal Feminino",
-  "c": "Supertaça Futsal Feminino| 26/27",
-  "h": "SL Benfica",
-  "a": "GCR Nun'álvares",
-  "hg": 3,
-  "ag": 1,
-  "v": "Pavilhão Municipal de Vila do Conde",
-  "d": "sábado 05 setembro"
  },
  {
   "s": "Hóquei em Patins",
