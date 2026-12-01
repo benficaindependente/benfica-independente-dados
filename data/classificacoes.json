@@ -1560,12 +1560,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 8,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "j": 7,
-  "ok": true,
-  "u": "sábado 28 novembro|SL Benfica|Vitória SC",
-  "n": 7,
-  "ult": "sábado 28 novembro|SL Benfica|Vitória SC",
-  "verificado": "2026-11-28T21:53:38Z",
+  "ok": false,
+  "u": null,
   "at": "2026-11-28T22:24:03Z"
  },
  {
