@@ -801,6 +801,16 @@
  },
  {
   "s": "Andebol",
+  "c": "EHF European League | 26/27",
+  "h": "SL Benfica",
+  "a": "TTH Holstebro",
+  "hg": 29,
+  "ag": 38,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "terça-feira 01 dezembro"
+ },
+ {
+  "s": "Andebol",
   "c": "Campeonato Nacional Masculino | 26/27",
   "h": "FC Porto",
   "a": "SL Benfica",
@@ -888,16 +898,6 @@
   "ag": 35,
   "v": "Hala STaRS",
   "d": "terça-feira 13 outubro"
- },
- {
-  "s": "Andebol",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "SL Benfica",
-  "a": "Belenenses",
-  "hg": 35,
-  "ag": 31,
-  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "d": "sábado 10 outubro"
  },
  {
   "s": "Andebol Feminino",
