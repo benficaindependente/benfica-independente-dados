@@ -7,13 +7,6 @@
   "sport": "Museu Benfica – Cosme Damião"
  },
  {
-  "t": 1796146200000,
-  "title": "SL Benfica vs Leixões SC",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Grupo I Jornada 8 (M)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Voleibol"
- },
- {
   "t": 1796154300000,
   "title": "SL Benfica vs TTH Holstebro",
   "detail": "EHF European League | 26/27 - Grupo F Jornada 5 (M)",
@@ -914,6 +907,13 @@
   "title": "SL Benfica vs Moreirense FC",
   "detail": "Liga Portugal 26/27 - Jornada 20 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1801396800000,
+  "title": "Portimonense vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 20 (M)",
+  "loc": "Estádio Municipal de Portimão",
   "sport": "Futebol"
  },
  {
