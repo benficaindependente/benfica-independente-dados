@@ -47,7 +47,8 @@
  },
  "agente": {
   "ativo": true,
-  "erro": "TimeoutError"
+  "modelo": "gemini-3.8-flash",
+  "ok": true
  },
- "atualizado": "2026-12-01T11:00:30Z"
+ "atualizado": "2026-12-01T11:17:22Z"
 }
