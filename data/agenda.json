@@ -8,13 +8,6 @@
  },
  {
   "t": 1796137200000,
-  "title": "FC Alverca vs SL Benfica",
-  "detail": "Campeonato Nacional de Iniciados Sub 15 | 26/27 - Jornada 14 (M)",
-  "loc": "Complexo Desportivo FC Alverca",
-  "sport": "Futebol"
- },
- {
-  "t": 1796137200000,
   "title": "SL Benfica 'B' vs Sporting CP 'B'",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
   "loc": "ESC. QTA. Marrocos",
@@ -901,6 +894,13 @@
   "detail": "Campeonato Nacional Feminino - Jornada 15 (F)",
   "loc": "MUN. Fernando Gomes",
   "sport": "Andebol"
+ },
+ {
+  "t": 1801332000000,
+  "title": "C. Fluvial Portuense vs SL Benfica",
+  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 5 (F)",
+  "loc": "Piscina do Clube Fluvial Portuense",
+  "sport": "Polo Aquático"
  },
  {
   "t": 1801335600000,

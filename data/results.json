@@ -1791,6 +1791,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
+  "h": "FC Alverca",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 5,
+  "v": "Complexo Desportivo FC Alverca",
+  "d": "terça-feira 01 dezembro",
+  "k": "Sub-15"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
   "h": "SL Benfica",
   "a": "FC Barreirense",
@@ -1886,17 +1897,6 @@
   "ag": 2,
   "v": "Estádio Pina Manique (Campo 3)",
   "d": "domingo 01 novembro",
-  "k": "Sub-15"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
-  "h": "Ançã FC",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 3,
-  "v": "Parque Desportivo de Ança",
-  "d": "sábado 31 outubro",
   "k": "Sub-15"
  }
 ]
