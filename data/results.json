@@ -1681,6 +1681,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional de Sub 17 | 26/27",
+  "h": "SL Benfica",
+  "a": "GD Estoril Praia",
+  "hg": 6,
+  "ag": 0,
+  "v": "Benfica Campus (campo 7)",
+  "d": "terça-feira 01 dezembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
   "h": "SL Benfica",
   "a": "Louletano DC",
@@ -1776,17 +1787,6 @@
   "ag": 3,
   "v": "Campo Major David Neto",
   "d": "sexta-feira 23 outubro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
-  "h": "SL Benfica",
-  "a": "Despertar SC",
-  "hg": 6,
-  "ag": 1,
-  "v": "Benfica Campus (campo 7)",
-  "d": "domingo 18 outubro",
   "k": "Sub-17"
  },
  {
