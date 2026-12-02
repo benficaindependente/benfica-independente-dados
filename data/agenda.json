@@ -567,13 +567,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1798572600000,
-  "title": "Sporting CP vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
-  "loc": "Pavilhão João Rocha",
-  "sport": "Basquetebol"
- },
- {
   "t": 1798577100000,
   "title": "SL Benfica vs Sporting CP",
   "detail": "Liga Portugal 26/27 - Jornada 16 (M)",
@@ -590,8 +583,8 @@
  {
   "t": 1798659000000,
   "title": "Sporting CP vs SL Benfica",
-  "detail": "Liga Betclic Masculina (M)",
-  "loc": "Pavilhão João Rocha ,Lisboa",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
+  "loc": "Pavilhão João Rocha",
   "sport": "Basquetebol"
  },
  {
