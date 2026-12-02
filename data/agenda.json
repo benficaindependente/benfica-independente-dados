@@ -210,6 +210,13 @@
   "sport": "Voleibol"
  },
  {
+  "t": 1796749200000,
+  "title": "TSV Raiffeisen Hartberg vs SL Benfica",
+  "detail": "CEV Volleyball Cup | 26/27 - 16 avos (M)",
+  "loc": "Stadtwerke-Hartberg-Halle",
+  "sport": "Voleibol"
+ },
+ {
   "t": 1796751900000,
   "title": "SC Coimbrões vs SL Benfica",
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 9 (F)",
@@ -637,6 +644,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1799265600000,
+  "title": "SL Benfica vs TSV Raiffeisen Hartberg",
+  "detail": "CEV Volleyball Cup | 26/27 - 16 avos (M)",
+  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "sport": "Voleibol"
+ },
+ {
   "t": 1799352000000,
   "title": "SL Benfica vs FC Barcelona",
   "detail": "WSE Champions League Men | 26/27 - Jornada 3 (M)",
@@ -882,13 +896,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1801396800000,
-  "title": "Portimonense vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 20 (M)",
-  "loc": "Estádio Municipal de Portimão",
-  "sport": "Futebol"
- },
- {
   "t": 1801684800000,
   "title": "SL Benfica vs Alavarium",
   "detail": "Campeonato Nacional Feminino - Jornada 16 (F)",
@@ -915,13 +922,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 11 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1802001600000,
-  "title": "Estoril Praia vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 21 (M)",
-  "loc": "Estádio António Coimbra da Mota",
-  "sport": "Futebol"
  },
  {
   "t": 1802023200000,
