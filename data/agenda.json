@@ -644,13 +644,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1799265600000,
-  "title": "SL Benfica vs TSV Raiffeisen Hartberg",
-  "detail": "CEV Volleyball Cup | 26/27 - 16 avos (M)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "sport": "Voleibol"
- },
- {
   "t": 1799352000000,
   "title": "SL Benfica vs FC Barcelona",
   "detail": "WSE Champions League Men | 26/27 - Jornada 3 (M)",
@@ -893,6 +886,13 @@
   "title": "SL Benfica vs Moreirense FC",
   "detail": "Liga Portugal 26/27 - Jornada 20 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1801396800000,
+  "title": "Portimonense vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 20 (M)",
+  "loc": "Estádio Municipal de Portimão",
   "sport": "Futebol"
  },
  {
