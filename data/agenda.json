@@ -1,26 +1,5 @@
 [
  {
-  "t": 1796121000000,
-  "title": "“Bemfica” – As Ruas de Um Clube",
-  "detail": "Passeio guiado por Benfica Marcação prévia obrigatória | mais informações em slbenfica.pt",
-  "loc": "Museu Benfica - Cosme Damião",
-  "sport": "Museu Benfica – Cosme Damião"
- },
- {
-  "t": 1796158800000,
-  "title": "BBC Odivelas vs SL Benfica-A",
-  "detail": "Campeonato Regional Sul de Carambola | 26/27 - Jornada 6 (M)",
-  "loc": "Sala de Bilhar BBC Odivelas",
-  "sport": "Bilhar"
- },
- {
-  "t": 1796158800000,
-  "title": "SL Benfica-B vs CB Amadora",
-  "detail": "Campeonato Regional Sul de Carambola | 26/27 - Jornada 6 (M)",
-  "loc": "Sala de Bilhar SL Benfica",
-  "sport": "Bilhar"
- },
- {
   "t": 1796202000000,
   "title": "UEFA Futsal Champions League",
   "detail": "::09h00 t reino aberto à Comunicação Social nos primeiros 15 minutos ::10h40 declarações com treinador e um atleta após o final do treino",
@@ -841,16 +820,16 @@
  },
  {
   "t": 1801328400000,
-  "title": "SL Benfica vs C Naval Setubalense",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Batalha AC vs SL Benfica 'B'",
+  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
+  "loc": "MUN. Batalha",
   "sport": "Andebol"
  },
  {
   "t": 1801328400000,
-  "title": "Batalha AC vs SL Benfica 'B'",
-  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
-  "loc": "MUN. Batalha",
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
