@@ -7,13 +7,6 @@
   "sport": "Futsal"
  },
  {
-  "t": 1796234400000,
-  "title": "SL Benfica B vs AFS",
-  "detail": "Segunda Liga 26/27 - Jornada 11 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1796247000000,
   "title": "Juventude Pacense vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 5 (M)",
@@ -893,6 +886,13 @@
   "title": "SL Benfica vs Moreirense FC",
   "detail": "Liga Portugal 26/27 - Jornada 20 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1801396800000,
+  "title": "Portimonense vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 20 (M)",
+  "loc": "Estádio Municipal de Portimão",
   "sport": "Futebol"
  },
  {

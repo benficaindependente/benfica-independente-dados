@@ -1352,6 +1352,17 @@
  {
   "s": "Futebol",
   "c": "Segunda Liga 26/27",
+  "h": "SL Benfica B",
+  "a": "AFS",
+  "hg": 2,
+  "ag": 0,
+  "v": "Benfica Campus",
+  "d": "quarta-feira 02 dezembro",
+  "k": "Equipa B"
+ },
+ {
+  "s": "Futebol",
+  "c": "Segunda Liga 26/27",
   "h": "FC Penafiel",
   "a": "SL Benfica B",
   "hg": 0,
@@ -1446,17 +1457,6 @@
   "ag": 1,
   "v": "Benfica Campus",
   "d": "sexta-feira 21 agosto",
-  "k": "Equipa B"
- },
- {
-  "s": "Futebol",
-  "c": "Segunda Liga 26/27",
-  "h": "União de Leiria",
-  "a": "SL Benfica B",
-  "hg": 1,
-  "ag": 2,
-  "v": "Dr. Magalhães Pessoa",
-  "d": "sábado 15 agosto",
   "k": "Equipa B"
  },
  {
