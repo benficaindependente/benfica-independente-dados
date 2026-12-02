@@ -301,6 +301,16 @@
  },
  {
   "s": "Basquetebol Feminino",
+  "c": "Euro Cup Women | 26/27",
+  "h": "Sopron Basket",
+  "a": "SL Benfica",
+  "hg": 71,
+  "ag": 62,
+  "v": "Arena Sopron",
+  "d": "quarta-feira 02 dezembro"
+ },
+ {
+  "s": "Basquetebol Feminino",
   "c": "Campeonato Nacional Liga Feminina | 26/27",
   "h": "SL Benfica",
   "a": "GDESSA Barreiro",
@@ -388,16 +398,6 @@
   "ag": 88,
   "v": "Pavilhão Francisco Franco",
   "d": "domingo 18 outubro"
- },
- {
-  "s": "Basquetebol Feminino",
-  "c": "Campeonato Nacional Liga Feminina | 26/27",
-  "h": "CAB Madeira",
-  "a": "SL Benfica",
-  "hg": 83,
-  "ag": 73,
-  "v": "Pavilhão do CAB",
-  "d": "sábado 17 outubro"
  },
  {
   "s": "Futsal",
