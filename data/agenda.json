@@ -266,6 +266,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1797010200000,
+  "title": "SL Benfica vs Valadares Gaia",
+  "detail": "Taça de Portugal Feminina | 26/27 - Jornada 4 (F)",
+  "loc": "Benfica Campus (campo 1)",
+  "sport": "Futebol Feminino"
+ },
+ {
   "t": 1797087600000,
   "title": "SL Benfica vs Casa do Povo de Serpa",
   "detail": "Campeonato Nacional de Ténis de Mesa, Div. Honra | 26/27 - Jornada 8 (M)",
@@ -914,13 +921,6 @@
   "title": "Estoril Praia vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 21 (M)",
   "loc": "Estádio António Coimbra da Mota",
-  "sport": "Futebol"
- },
- {
-  "t": 1802001600000,
-  "title": "SL Benfica B vs Amarante FC",
-  "detail": "Segunda Liga 26/27 - Jornada 21 (M)",
-  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
