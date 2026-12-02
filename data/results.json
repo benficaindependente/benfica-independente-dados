@@ -602,6 +602,16 @@
  {
   "s": "Hóquei em Patins",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "Juventude Pacense",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 4,
+  "v": "Pavilhão Municipal de Paços de Ferreira",
+  "d": "quarta-feira 02 dezembro"
+ },
+ {
+  "s": "Hóquei em Patins",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SL Benfica",
   "a": "UD Oliveirense",
   "hg": 7,
@@ -688,16 +698,6 @@
   "ag": 0,
   "v": "Pavilhão Municipal Patrícia Sampaio",
   "d": "sábado 24 outubro"
- },
- {
-  "s": "Hóquei em Patins",
-  "c": "Taça Jesus Correia | 26/27",
-  "h": "Sporting CP",
-  "a": "SL Benfica",
-  "hg": 6,
-  "ag": 4,
-  "v": "Pavilhão AE Física ",
-  "d": "sábado 17 outubro"
  },
  {
   "s": "Hóquei em Patins Feminino",
