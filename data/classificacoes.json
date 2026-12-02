@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "segunda-feira 30 novembro|SL Benfica|FC Famalicão",
   "j": 12,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-11-30T19:23:42Z"
  },
@@ -473,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "terça-feira 01 dezembro|SL Benfica|GD Estoril Praia",
   "j": 14,
   "ok": null,
   "u": null,
@@ -739,11 +743,11 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "j": 14,
   "ok": true,
   "u": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
-  "n": 14,
-  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "verificado": "2026-12-01T18:23:31Z",
   "at": "2026-12-01T18:23:31Z"
  },
@@ -1556,11 +1560,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "j": 8,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
+  "n": 8,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "verificado": "2026-12-01T21:13:52Z",
   "at": "2026-12-01T21:13:52Z"
  },
