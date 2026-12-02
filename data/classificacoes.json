@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "segunda-feira 30 novembro|SL Benfica|FC Famalicão",
   "j": 12,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-11-30T19:23:42Z"
  },
@@ -2124,8 +2126,6 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "domingo 22 novembro|SL Benfica|Ovarense",
   "j": 9,
   "ok": null,
   "u": null,
