@@ -7,13 +7,6 @@
   "sport": "Futsal"
  },
  {
-  "t": 1796230800000,
-  "title": "Sopron Basket vs SL Benfica",
-  "detail": "Euro Cup Women | 26/27 - Grupo I Jornada 6 (F)",
-  "loc": "Arena Sopron",
-  "sport": "Basquetebol"
- },
- {
   "t": 1796234400000,
   "title": "SL Benfica B vs AFS",
   "detail": "Segunda Liga 26/27 - Jornada 11 (M)",
@@ -894,6 +887,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "MUN. STº Tirso",
   "sport": "Andebol"
+ },
+ {
+  "t": 1801396800000,
+  "title": "SL Benfica vs Moreirense FC",
+  "detail": "Liga Portugal 26/27 - Jornada 20 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
  },
  {
   "t": 1801684800000,
