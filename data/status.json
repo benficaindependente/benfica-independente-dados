@@ -29,8 +29,8 @@
   "resultados_Futebol_Sub-17": 10,
   "resultados_Futebol_Sub-15": 10,
   "resultados_incoerentes": 0,
-  "classificacoes": 18,
-  "classificacoes_confirmadas": 13,
+  "classificacoes": 20,
+  "classificacoes_confirmadas": 14,
   "live": "none",
   "cronicas": 24,
   "europeia": "Liga Europa",
@@ -42,10 +42,15 @@
    "ok": true,
    "conversas": 1
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futebol Feminino Sub-19. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-03T23:17:15Z"
+ "atualizado": "2026-12-03T23:28:06Z"
 }
