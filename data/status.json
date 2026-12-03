@@ -42,15 +42,10 @@
    "ok": true,
    "conversas": 1
   },
-  "alertas": [
-   {
-    "mau": true,
-    "texto": "Não consegui ler os resultados de: Futebol Feminino Sub-19. Ficam os anteriores."
-   }
-  ]
+  "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-03T23:28:06Z"
+ "atualizado": "2026-12-03T23:36:46Z"
 }
