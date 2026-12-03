@@ -14,7 +14,6 @@
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
   "resultados_Futsal": 10,
-  "resultados_Futsal Feminino": 10,
   "resultados_Hóquei em Patins": 10,
   "resultados_Hóquei em Patins Feminino": 10,
   "resultados_Andebol": 10,
@@ -42,10 +41,15 @@
    "ok": true,
    "conversas": 0
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futsal Feminino. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-03T00:07:33Z"
+ "atualizado": "2026-12-03T00:19:05Z"
 }
