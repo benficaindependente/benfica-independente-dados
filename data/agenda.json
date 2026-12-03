@@ -182,13 +182,6 @@
   "sport": "Andebol"
  },
  {
-  "t": 1796742000000,
-  "title": "GC Santo Tirso vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 18 (M)",
-  "loc": "Pavilhão Municipal de Santo Tirso",
-  "sport": "Andebol"
- },
- {
   "t": 1796745600000,
   "title": "CD Fiães vs SL Benfica",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 11 (F)",
@@ -886,6 +879,13 @@
   "title": "SL Benfica 'B' vs SC Horta",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
   "loc": "ESC. QTA. Marrocos",
+  "sport": "Andebol"
+ },
+ {
+  "t": 1801342800000,
+  "title": "GC Santo Tirso vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 18 (M)",
+  "loc": "Pavilhão Municipal de Santo Tirso",
   "sport": "Andebol"
  },
  {
