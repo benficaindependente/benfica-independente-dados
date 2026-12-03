@@ -1979,11 +1979,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "j": 10,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
-  "n": 10,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "verificado": "2026-12-01T23:14:22Z",
   "at": "2026-12-01T23:14:22Z"
  },
@@ -2132,6 +2132,153 @@
   "ok": null,
   "u": null,
   "at": "2026-11-25T23:19:04Z"
+ },
+ {
+  "s": "Basquetebol Feminino",
+  "k": "",
+  "c": "Liga Betclic Feminina de Basquetebol",
+  "t": [
+   [
+    1,
+    "SL Benfica",
+    15,
+    8,
+    7,
+    0,
+    1,
+    678,
+    505
+   ],
+   [
+    2,
+    "CAB Madeira",
+    14,
+    7,
+    7,
+    0,
+    0,
+    570,
+    472
+   ],
+   [
+    3,
+    "Sporting",
+    14,
+    8,
+    6,
+    0,
+    2,
+    564,
+    515
+   ],
+   [
+    4,
+    "União Sportiva",
+    13,
+    8,
+    5,
+    0,
+    3,
+    562,
+    595
+   ],
+   [
+    5,
+    "Quinta dos Lombos",
+    12,
+    7,
+    5,
+    0,
+    2,
+    517,
+    453
+   ],
+   [
+    6,
+    "BC Barcelos",
+    11,
+    8,
+    3,
+    0,
+    5,
+    618,
+    604
+   ],
+   [
+    7,
+    "Francisco Franco",
+    11,
+    8,
+    3,
+    0,
+    5,
+    556,
+    579
+   ],
+   [
+    8,
+    "GDESSA",
+    11,
+    8,
+    3,
+    0,
+    5,
+    568,
+    601
+   ],
+   [
+    9,
+    "CP Esgueira",
+    11,
+    8,
+    3,
+    0,
+    5,
+    572,
+    606
+   ],
+   [
+    10,
+    "AD Sanjoanense",
+    11,
+    8,
+    3,
+    0,
+    5,
+    575,
+    658
+   ],
+   [
+    11,
+    "GDR André de Resende",
+    10,
+    8,
+    2,
+    0,
+    6,
+    547,
+    604
+   ],
+   [
+    12,
+    "SC Coimbrões",
+    8,
+    8,
+    0,
+    0,
+    8,
+    501,
+    636
+   ]
+  ],
+  "src": "clube-mod",
+  "n": 8,
+  "ult": "domingo 29 novembro|SL Benfica|GDESSA Barreiro",
+  "j": 8,
+  "ok": true,
+  "u": "domingo 29 novembro|SL Benfica|GDESSA Barreiro",
+  "verificado": "2026-12-03T15:16:09Z",
+  "at": "2026-12-03T15:16:09Z"
  },
  {
   "s": "Futebol",
