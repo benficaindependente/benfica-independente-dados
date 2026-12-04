@@ -743,11 +743,11 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "j": 14,
   "ok": true,
   "u": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
-  "n": 14,
-  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "verificado": "2026-12-01T18:23:31Z",
   "at": "2026-12-01T18:23:31Z"
  },
@@ -1854,11 +1854,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "j": 8,
   "ok": true,
   "u": "sábado 28 novembro|Eléctrico FC|SL Benfica",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "verificado": "2026-11-28T23:09:36Z",
   "at": "2026-11-29T19:53:48Z"
  },
@@ -2485,11 +2485,11 @@
    ]
   ],
   "src": "clube-liga",
-  "n": 12,
-  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 02 dezembro|SL Benfica B|AFS",
+  "n": 12,
+  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "verificado": "2026-12-03T02:43:36Z",
   "at": "2026-12-03T02:43:36Z"
  },
@@ -2610,11 +2610,11 @@
    ]
   ],
   "src": "clube-fem",
-  "n": 6,
-  "ult": "segunda-feira 23 novembro|SC Braga|SL Benfica",
   "j": 6,
   "ok": true,
   "u": "segunda-feira 23 novembro|SC Braga|SL Benfica",
+  "n": 6,
+  "ult": "segunda-feira 23 novembro|SC Braga|SL Benfica",
   "verificado": "2026-11-26T00:35:36Z",
   "at": "2026-11-25T23:33:12Z"
  },
