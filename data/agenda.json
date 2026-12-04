@@ -450,8 +450,8 @@
  {
   "t": 1797696000000,
   "title": "Valença HC vs SL Benfica",
-  "detail": "Taça de Portugal Masculina - 32 Avos de Final (M)",
-  "loc": "",
+  "detail": "Taça de Portugal Masculina | 26/27 - round (M)",
+  "loc": "Pavilhão Municipal de Valença",
   "sport": "Hóquei em Patins"
  },
  {
@@ -929,13 +929,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 11 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1802001600000,
-  "title": "Estoril Praia vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 21 (M)",
-  "loc": "Estádio António Coimbra da Mota",
-  "sport": "Futebol"
  },
  {
   "t": 1802023200000,
