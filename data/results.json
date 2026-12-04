@@ -401,6 +401,16 @@
  },
  {
   "s": "Futsal",
+  "c": "UEFA Futsal Champions League | 26/27",
+  "h": "SL Benfica",
+  "a": "Kauno Zalgiris",
+  "hg": 6,
+  "ag": 1,
+  "v": "Pavilhão Fidelidade",
+  "d": "sexta-feira 04 dezembro"
+ },
+ {
+  "s": "Futsal",
   "c": "Campeonato Nacional Masculino | 26/27",
   "h": "Eléctrico FC",
   "a": "SL Benfica",
@@ -488,16 +498,6 @@
   "ag": 2,
   "v": "Pavilhão Fidelidade",
   "d": "sábado 03 outubro"
- },
- {
-  "s": "Futsal",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "Sporting CP",
-  "a": "SL Benfica",
-  "hg": 3,
-  "ag": 3,
-  "v": "Pavilhão João Rocha",
-  "d": "domingo 27 setembro"
  },
  {
   "s": "Futsal Feminino",
