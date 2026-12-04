@@ -7,13 +7,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1796414400000,
-  "title": "SL Benfica vs Kauno Zalgiris",
-  "detail": "UEFA Futsal Champions League | 26/27 - Oitavos de Final Jornada 2 (M)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Futsal"
- },
- {
   "t": 1796466600000,
   "title": "Vitória, Vitória, Conta-me Uma História... de Natal!",
   "detail": "Hora do conto marcação prévia obrigatória | mais informações em slbenfica.pt",
@@ -929,6 +922,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 11 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1802001600000,
+  "title": "Estoril Praia vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 21 (M)",
+  "loc": "Estádio António Coimbra da Mota",
+  "sport": "Futebol"
  },
  {
   "t": 1802023200000,
