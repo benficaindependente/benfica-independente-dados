@@ -582,6 +582,13 @@
  },
  {
   "t": 1798659000000,
+  "title": "UP Venda Nova vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
+  "loc": "Pavilhão António Ferreira",
+  "sport": "Futsal"
+ },
+ {
+  "t": 1798659000000,
   "title": "Sporting CP vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
   "loc": "Pavilhão João Rocha",
@@ -593,13 +600,6 @@
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 13 (F)",
   "loc": "Pavilhão Paulo Pinto",
   "sport": "Basquetebol"
- },
- {
-  "t": 1798909200000,
-  "title": "UP Venda Nova vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
-  "loc": "Pavilhão António Ferreira",
-  "sport": "Futsal"
  },
  {
   "t": 1798988400000,
