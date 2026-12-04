@@ -226,10 +226,8 @@
    ]
   ],
   "src": "clube",
-  "n": 14,
-  "ult": "segunda-feira 30 novembro|SL Benfica|FC Famalicão",
   "j": 12,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-03T23:25:06Z"
  },
@@ -350,11 +348,11 @@
    ]
   ],
   "src": "clube",
-  "n": 13,
-  "ult": "domingo 29 novembro|SL Benfica|FC Alverca",
   "j": 13,
   "ok": true,
   "u": "domingo 29 novembro|SL Benfica|FC Alverca",
+  "n": 13,
+  "ult": "domingo 29 novembro|SL Benfica|FC Alverca",
   "verificado": "2026-12-03T23:25:06Z",
   "at": "2026-12-03T23:25:06Z"
  },
@@ -475,8 +473,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "terça-feira 01 dezembro|SL Benfica|GD Estoril Praia",
   "j": 14,
   "ok": null,
   "u": null,
@@ -743,11 +739,11 @@
    ]
   ],
   "src": "clube",
-  "n": 14,
-  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "j": 14,
   "ok": true,
   "u": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
+  "n": 14,
+  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "verificado": "2026-12-01T18:23:31Z",
   "at": "2026-12-01T18:23:31Z"
  },
@@ -1560,11 +1556,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "j": 8,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
+  "n": 8,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "verificado": "2026-12-01T21:13:52Z",
   "at": "2026-12-01T21:13:52Z"
  },
@@ -1707,11 +1703,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "domingo 29 novembro|FC Porto|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "domingo 29 novembro|FC Porto|SL Benfica",
+  "n": 9,
+  "ult": "domingo 29 novembro|FC Porto|SL Benfica",
   "verificado": "2026-11-29T18:23:54Z",
   "at": "2026-11-29T20:24:13Z"
  },
@@ -1854,11 +1850,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "j": 8,
   "ok": true,
   "u": "sábado 28 novembro|Eléctrico FC|SL Benfica",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "verificado": "2026-11-28T23:09:36Z",
   "at": "2026-11-29T19:53:48Z"
  },
@@ -1979,11 +1975,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "j": 10,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
+  "n": 10,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "verificado": "2026-12-03T21:45:06Z",
   "at": "2026-12-03T21:45:06Z"
  },
@@ -2126,8 +2122,6 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "domingo 22 novembro|SL Benfica|Ovarense",
   "j": 9,
   "ok": null,
   "u": null,
@@ -2485,11 +2479,11 @@
    ]
   ],
   "src": "clube-liga",
-  "n": 12,
-  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 02 dezembro|SL Benfica B|AFS",
+  "n": 12,
+  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "verificado": "2026-12-03T02:43:36Z",
   "at": "2026-12-03T02:43:36Z"
  },
