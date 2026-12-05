@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "terça-feira 01 dezembro|SL Benfica|GD Estoril Praia",
   "j": 14,
   "ok": null,
   "u": null,
@@ -1163,9 +1161,8 @@
   "ult": "2026-11-28 18:00|FC PORTO |SL BENFICA",
   "j": 14,
   "prova": true,
-  "ok": true,
-  "u": "2026-11-28 18:00|FC PORTO |SL BENFICA",
-  "verificado": "2026-11-28T20:13:24Z",
+  "ok": false,
+  "u": null,
   "at": "2026-11-28T20:13:24Z"
  },
  {
@@ -1559,11 +1556,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "j": 8,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
+  "n": 8,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Leixões SC",
   "verificado": "2026-12-01T21:13:52Z",
   "at": "2026-12-01T21:13:52Z"
  },
@@ -2609,11 +2606,11 @@
    ]
   ],
   "src": "clube-fem",
-  "n": 6,
-  "ult": "segunda-feira 23 novembro|SC Braga|SL Benfica",
   "j": 6,
   "ok": true,
   "u": "segunda-feira 23 novembro|SC Braga|SL Benfica",
+  "n": 6,
+  "ult": "segunda-feira 23 novembro|SC Braga|SL Benfica",
   "verificado": "2026-11-26T00:35:36Z",
   "at": "2026-11-25T23:33:12Z"
  },
