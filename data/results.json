@@ -1692,6 +1692,17 @@
  {
   "s": "Futebol",
   "c": "Campeonato Nacional de Sub 17 | 26/27",
+  "h": "SCU Torreense",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 2,
+  "v": "Academia Torreense ",
+  "d": "sábado 05 dezembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Nacional de Sub 17 | 26/27",
   "h": "SL Benfica",
   "a": "GD Estoril Praia",
   "hg": 6,
@@ -1786,17 +1797,6 @@
   "ag": 3,
   "v": "Estádio CGD Aurélio Pereira",
   "d": "sábado 24 outubro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
-  "h": "Portimonense SC",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 3,
-  "v": "Campo Major David Neto",
-  "d": "sexta-feira 23 outubro",
   "k": "Sub-17"
  },
  {
