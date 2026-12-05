@@ -1016,9 +1016,8 @@
   "ult": "2026-11-21 17:15|JUVE LIS|SL BENFICA",
   "j": 11,
   "prova": true,
-  "ok": true,
-  "u": "2026-11-21 17:15|JUVE LIS|SL BENFICA",
-  "verificado": "2026-11-26T00:35:36Z",
+  "ok": false,
+  "u": null,
   "at": "2026-11-25T20:06:17Z"
  },
  {
