@@ -602,6 +602,16 @@
  {
   "s": "Hóquei em Patins",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "AJ Viana",
+  "hg": 6,
+  "ag": 3,
+  "v": "Pavilhão Fidelidade",
+  "d": "sábado 05 dezembro"
+ },
+ {
+  "s": "Hóquei em Patins",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "Juventude Pacense",
   "a": "SL Benfica",
   "hg": 1,
@@ -688,16 +698,6 @@
   "ag": 1,
   "v": "Pavilhão Municipal de Santo Tirso",
   "d": "quinta-feira 29 outubro"
- },
- {
-  "s": "Hóquei em Patins",
-  "c": "Jogo Amigável 26/27",
-  "h": "SC Tomar",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 0,
-  "v": "Pavilhão Municipal Patrícia Sampaio",
-  "d": "sábado 24 outubro"
  },
  {
   "s": "Hóquei em Patins Feminino",
