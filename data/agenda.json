@@ -15,13 +15,6 @@
  },
  {
   "t": 1796479200000,
-  "title": "Santa Clara vs SL Benfica",
-  "detail": "Liga Next Gen | 26/27 - Jornada 14 (M)",
-  "loc": "(menos uma hora nos Açores) Complexo Desportivo das Laranjeiras",
-  "sport": "Futebol"
- },
- {
-  "t": 1796479200000,
   "title": "CSS Pinhal Frades vs SL Benfica",
   "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
   "loc": "PAV. CSS Pinhal Frades",
@@ -922,6 +915,13 @@
   "detail": "Segunda Liga 26/27 - Jornada 21 (M)",
   "loc": "Benfica Campus",
   "sport": "Futebol"
+ },
+ {
+  "t": 1802010600000,
+  "title": "SL Benfica vs Cascais WP",
+  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 7 (F)",
+  "loc": "Piscina Algés e Dafundo",
+  "sport": "Polo Aquático"
  },
  {
   "t": 1802023200000,
