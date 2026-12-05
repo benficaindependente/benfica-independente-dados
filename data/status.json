@@ -32,6 +32,7 @@
   "classificacoes": 20,
   "classificacoes_confirmadas": 14,
   "live": "none",
+  "cronicas": 24,
   "europeia": "Liga Europa",
   "podcasts_com_video": 775,
   "podcasts_total": 982,
@@ -46,5 +47,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-05T12:18:12Z"
+ "atualizado": "2026-12-05T12:47:22Z"
 }
