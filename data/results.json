@@ -202,6 +202,16 @@
  {
   "s": "Basquetebol",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SC Braga",
+  "a": "SL Benfica",
+  "hg": 82,
+  "ag": 103,
+  "v": "AMCO Arena",
+  "d": "sábado 05 dezembro"
+ },
+ {
+  "s": "Basquetebol",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SL Benfica",
   "a": "Ovarense",
   "hg": 88,
@@ -288,16 +298,6 @@
   "ag": 89,
   "v": "Pavilhão Henrique Miranda",
   "d": "sábado 24 outubro"
- },
- {
-  "s": "Basquetebol",
-  "c": "Fiba Europe Cup | 26/27",
-  "h": "SL Benfica",
-  "a": "BC Prievidza",
-  "hg": 98,
-  "ag": 83,
-  "v": "Pavilhão Fidelidade",
-  "d": "quarta-feira 21 outubro"
  },
  {
   "s": "Basquetebol Feminino",
