@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "segunda-feira 30 novembro|SL Benfica|FC Famalicão",
   "j": 12,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-03T23:25:06Z"
  },
