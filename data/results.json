@@ -1801,6 +1801,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
+  "h": "GUS Montemor",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 7,
+  "v": "Campo Major Baptista Silva",
+  "d": "sábado 05 dezembro",
+  "k": "Sub-15"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
   "h": "FC Alverca",
   "a": "SL Benfica",
@@ -1815,7 +1826,7 @@
   "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
   "h": "SL Benfica",
   "a": "FC Barreirense",
-  "hg": 0,
+  "hg": 6,
   "ag": 0,
   "v": "Benfica Campus (campo 5)",
   "d": "domingo 29 novembro",
@@ -1896,17 +1907,6 @@
   "ag": 0,
   "v": "Campo Sanches Miranda",
   "d": "sábado 07 novembro",
-  "k": "Sub-15"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
-  "h": "Casa Pia AC",
-  "a": "SL Benfica",
-  "hg": 2,
-  "ag": 2,
-  "v": "Estádio Pina Manique (Campo 3)",
-  "d": "domingo 01 novembro",
   "k": "Sub-15"
  }
 ]
