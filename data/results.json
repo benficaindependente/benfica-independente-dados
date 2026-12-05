@@ -2,6 +2,16 @@
  {
   "s": "Futebol",
   "c": "Liga Portugal 26/27",
+  "h": "CD Nacional",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 4,
+  "v": "Estádio da Madeira",
+  "d": "sábado 05 dezembro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
   "h": "SL Benfica",
   "a": "FC Famalicão",
   "hg": 4,
@@ -88,16 +98,6 @@
   "ag": 4,
   "v": "Estádio GSP",
   "d": "quinta-feira 22 outubro"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Europa UEFA 26/27",
-  "h": "SL Benfica",
-  "a": "Celtic Glasgow",
-  "hg": 4,
-  "ag": 1,
-  "v": "Estádio do Sport Lisboa e Benfica",
-  "d": "quinta-feira 15 outubro"
  },
  {
   "s": "Futebol Feminino",

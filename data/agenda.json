@@ -21,13 +21,6 @@
   "sport": "Ténis de Mesa"
  },
  {
-  "t": 1796484600000,
-  "title": "CD Nacional vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 13 (M)",
-  "loc": "Estádio da Madeira",
-  "sport": "Futebol"
- },
- {
   "t": 1796490000000,
   "title": "SC Espinho vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Grupo I Jornada 9 (M)",
@@ -921,6 +914,13 @@
   "title": "SL Benfica vs HC Sintra",
   "detail": "Campeonato Nacional Feminino - Jornada 10 (F)",
   "loc": "",
+  "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1802287800000,
+  "title": "Igualada HC vs SL Benfica",
+  "detail": "WSE Champions League Men | 26/27 - Jornada 5 (M)",
+  "loc": "Complex Esportiu de Les Comes",
   "sport": "Hóquei em Patins"
  },
  {
