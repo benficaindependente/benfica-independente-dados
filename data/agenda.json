@@ -21,20 +21,6 @@
   "sport": "Ténis de Mesa"
  },
  {
-  "t": 1796490000000,
-  "title": "SC Espinho vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Grupo I Jornada 9 (M)",
-  "loc": "Nave Desportiva de Espinho",
-  "sport": "Voleibol"
- },
- {
-  "t": 1796491800000,
-  "title": "Sporting Clube Farense vs SL Benfica",
-  "detail": "Campeonato Sub-19 26/27 - Jornada 14 (M)",
-  "loc": "Estádio de São Luís",
-  "sport": "Futebol"
- },
- {
   "t": 1796493600000,
   "title": "SCU Torreense vs SL Benfica",
   "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 15 (M)",
@@ -950,6 +936,20 @@
   "detail": "Liga Portugal 26/27 - Jornada 22 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
   "sport": "Futebol"
+ },
+ {
+  "t": 1802606400000,
+  "title": "SCU Torreense vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 22 (M)",
+  "loc": "Estádio Manuel Marques",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1803132000000,
+  "title": "SL Benfica vs Lousada Século XXI",
+  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 3 (F)",
+  "loc": "Piscina Algés e Dafundo",
+  "sport": "Polo Aquático"
  },
  {
   "t": 1803135600000,

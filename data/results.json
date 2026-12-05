@@ -1002,6 +1002,16 @@
  {
   "s": "Voleibol",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SC Espinho",
+  "a": "SL Benfica",
+  "hg": 3,
+  "ag": 2,
+  "v": "Nave Desportiva de Espinho",
+  "d": "sábado 05 dezembro"
+ },
+ {
+  "s": "Voleibol",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SL Benfica",
   "a": "Leixões SC",
   "hg": 3,
@@ -1088,16 +1098,6 @@
   "ag": 0,
   "v": "Pavilhão Cidade de Viseu",
   "d": "sábado 17 outubro"
- },
- {
-  "s": "Voleibol",
-  "c": "Taça Ibérica | 2026",
-  "h": "CV Melilla",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 3,
-  "v": "Gran Canaria Arena",
-  "d": "domingo 11 outubro"
  },
  {
   "s": "Voleibol Feminino",
