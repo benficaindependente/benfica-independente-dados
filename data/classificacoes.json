@@ -1196,6 +1196,17 @@
    ],
    [
     3,
+    "SL Benfica",
+    11,
+    6,
+    3,
+    2,
+    1,
+    29,
+    20
+   ],
+   [
+    4,
     "Sporting CP",
     10,
     4,
@@ -1206,7 +1217,7 @@
     9
    ],
    [
-    4,
+    5,
     "FC Porto",
     10,
     4,
@@ -1215,17 +1226,6 @@
     0,
     17,
     7
-   ],
-   [
-    5,
-    "SL Benfica",
-    8,
-    5,
-    2,
-    2,
-    1,
-    23,
-    17
    ],
    [
     6,
@@ -1297,12 +1297,12 @@
     12,
     "AJ Viana",
     3,
-    5,
+    6,
     1,
     0,
-    4,
-    15,
-    23
+    5,
+    18,
+    29
    ],
    [
     13,
@@ -1328,14 +1328,14 @@
    ]
   ],
   "src": "fpp",
-  "n": 5,
-  "ult": "2026-12-02 21:30|J. Pacense / Des Compagnons|SL Benfica",
-  "j": 5,
+  "n": 6,
+  "ult": "2026-12-05 17:00|SL Benfica|AJ Viana",
+  "j": 6,
   "prova": true,
   "ok": true,
-  "u": "2026-12-02 21:30|J. Pacense / Des Compagnons|SL Benfica",
-  "verificado": "2026-12-02T23:03:35Z",
-  "at": "2026-12-02T23:03:35Z"
+  "u": "2026-12-05 17:00|SL Benfica|AJ Viana",
+  "verificado": "2026-12-05T18:34:07Z",
+  "at": "2026-12-05T18:34:07Z"
  },
  {
   "s": "Hóquei em Patins Feminino",
