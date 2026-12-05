@@ -14,6 +14,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1796468400000,
+  "title": "GUS Montemor vs SL Benfica",
+  "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Jornada 11 (M)",
+  "loc": "Campo Major Baptista Silva",
+  "sport": "Futebol"
+ },
+ {
   "t": 1796479200000,
   "title": "Santa Clara vs SL Benfica",
   "detail": "Liga Next Gen | 26/27 - Jornada 14 (M)",
@@ -914,13 +921,6 @@
   "title": "Estoril Praia vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 21 (M)",
   "loc": "Estádio António Coimbra da Mota",
-  "sport": "Futebol"
- },
- {
-  "t": 1802001600000,
-  "title": "SL Benfica B vs Amarante FC",
-  "detail": "Segunda Liga 26/27 - Jornada 21 (M)",
-  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
