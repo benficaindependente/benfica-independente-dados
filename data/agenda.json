@@ -22,13 +22,6 @@
  },
  {
   "t": 1796493600000,
-  "title": "SCU Torreense vs SL Benfica",
-  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 15 (M)",
-  "loc": "Academia Torreense",
-  "sport": "Futebol"
- },
- {
-  "t": 1796493600000,
   "title": "SRBU Parchalense vs SL Benfica",
   "detail": "Taça da Liga Feminina de Futsal | 26/27 - round (F)",
   "loc": "Pavilhão Escola Eb 2/3 Parchal",
@@ -978,6 +971,13 @@
   "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 9 (F)",
   "loc": "Paços de Ferreira",
   "sport": "Polo Aquático"
+ },
+ {
+  "t": 1803211200000,
+  "title": "Gil Vicente FC vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 23 (M)",
+  "loc": "Estádio Cidade de Barcelos",
+  "sport": "Futebol"
  },
  {
   "t": 1803236400000,

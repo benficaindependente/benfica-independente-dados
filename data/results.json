@@ -501,6 +501,16 @@
  },
  {
   "s": "Futsal Feminino",
+  "c": "Taça da Liga Feminina de Futsal | 26/27",
+  "h": "SRBU Parchalense",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 8,
+  "v": "Pavilhão Escola Eb 2/3 Parchal",
+  "d": "sábado 05 dezembro"
+ },
+ {
+  "s": "Futsal Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SL Benfica",
   "a": "Futsal Feijó",
@@ -588,16 +598,6 @@
   "ag": 0,
   "v": "Pavilhão Fidelidade",
   "d": "sábado 19 setembro"
- },
- {
-  "s": "Futsal Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "Futsal Feijó",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 6,
-  "v": "Pavilhão Escola Sec. Romeu Correia",
-  "d": "domingo 13 setembro"
  },
  {
   "s": "Hóquei em Patins",
