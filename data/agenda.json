@@ -37,8 +37,8 @@
  {
   "t": 1796493600000,
   "title": "SC Braga vs SL Benfica",
-  "detail": "Liga Betclic Masculina (M)",
-  "loc": "AMCO Arena ,Braga",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Grupo F Jornada 9 (M)",
+  "loc": "AMCO Arena",
   "sport": "Basquetebol"
  },
  {
@@ -971,13 +971,6 @@
   "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
   "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
- },
- {
-  "t": 1803152400000,
-  "title": "CA Pacense vs SL Benfica",
-  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 9 (F)",
-  "loc": "Paços de Ferreira",
-  "sport": "Polo Aquático"
  },
  {
   "t": 1803236400000,
