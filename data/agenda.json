@@ -21,20 +21,6 @@
   "sport": "Ténis de Mesa"
  },
  {
-  "t": 1796493600000,
-  "title": "SRBU Parchalense vs SL Benfica",
-  "detail": "Taça da Liga Feminina de Futsal | 26/27 - round (F)",
-  "loc": "Pavilhão Escola Eb 2/3 Parchal",
-  "sport": "Futsal"
- },
- {
-  "t": 1796493600000,
-  "title": "SC Braga vs SL Benfica",
-  "detail": "Liga Betclic Masculina (M)",
-  "loc": "AMCO Arena ,Braga",
-  "sport": "Basquetebol"
- },
- {
   "t": 1796499000000,
   "title": "SL Benfica 'B' vs FC Gaia / Empril",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
@@ -977,6 +963,13 @@
   "title": "Gil Vicente FC vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 23 (M)",
   "loc": "Estádio Cidade de Barcelos",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1803211200000,
+  "title": "SL Benfica B vs Académica",
+  "detail": "Segunda Liga 26/27 - Jornada 23 (M)",
+  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
