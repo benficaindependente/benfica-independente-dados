@@ -1582,6 +1582,17 @@
  {
   "s": "Futebol",
   "c": "Campeonato Sub-19 26/27",
+  "h": "Sporting Clube Farense",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 0,
+  "v": "Estádio de São Luís",
+  "d": "sábado 05 dezembro",
+  "k": "Sub-19"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Sub-19 26/27",
   "h": "SL Benfica",
   "a": "FC Alverca",
   "hg": 3,
@@ -1676,17 +1687,6 @@
   "ag": 0,
   "v": "Benfica Campus (campo 1)",
   "d": "sábado 17 outubro",
-  "k": "Sub-19"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Sub-19 26/27",
-  "h": "Santa Clara SAD",
-  "a": "SL Benfica",
-  "hg": 2,
-  "ag": 0,
-  "v": "Campo de Jogos Bom Jesus",
-  "d": "domingo 11 outubro",
   "k": "Sub-19"
  },
  {
