@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "mau": true,
+  "texto": "Não consegui ler a agenda no site do clube: a app fica com a agenda anterior."
+ },
+ {
+  "mau": true,
+  "texto": "Não consegui ler os resultados no site do clube: a app fica com os resultados anteriores."
+ }
+]
