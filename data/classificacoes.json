@@ -1230,6 +1230,17 @@
    ],
    [
     6,
+    "HC Braga SAD/SPORMEX",
+    9,
+    5,
+    3,
+    0,
+    2,
+    20,
+    19
+   ],
+   [
+    7,
     "AD Sanjoanense",
     7,
     5,
@@ -1240,7 +1251,7 @@
     22
    ],
    [
-    7,
+    8,
     "AD Valongo / Colquímica",
     7,
     6,
@@ -1251,7 +1262,7 @@
     18
    ],
    [
-    8,
+    9,
     "J. Pacense / Des Compagnons",
     7,
     6,
@@ -1262,7 +1273,7 @@
     22
    ],
    [
-    9,
+    10,
     "Riba d' Ave HC / CSJ Group",
     7,
     6,
@@ -1273,26 +1284,15 @@
     22
    ],
    [
-    10,
-    "HC Braga SAD/SPORMEX",
-    6,
-    4,
-    2,
-    0,
-    2,
-    16,
-    16
-   ],
-   [
     11,
     "Candelária SC",
     3,
-    4,
+    5,
     1,
     0,
-    3,
-    8,
-    15
+    4,
+    11,
+    19
    ],
    [
     12,
@@ -1336,7 +1336,7 @@
   "ok": true,
   "u": "2026-12-05 17:00|SL Benfica|AJ Viana",
   "verificado": "2026-12-05T18:34:07Z",
-  "at": "2026-12-05T23:33:25Z"
+  "at": "2026-12-05T23:53:30Z"
  },
  {
   "s": "Hóquei em Patins Feminino",
@@ -1853,11 +1853,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "j": 8,
   "ok": true,
   "u": "sábado 28 novembro|Eléctrico FC|SL Benfica",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "verificado": "2026-12-05T16:24:07Z",
   "at": "2026-12-05T16:24:07Z"
  },
