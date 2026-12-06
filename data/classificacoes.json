@@ -1414,8 +1414,9 @@
   "ult": "2026-11-25 21:45|Parede FC|SL Benfica",
   "j": 3,
   "prova": true,
-  "ok": false,
-  "u": null,
+  "ok": true,
+  "u": "2026-11-25 21:45|Parede FC|SL Benfica",
+  "verificado": "2026-12-06T19:44:02Z",
   "at": "2026-12-06T19:33:42Z"
  },
  {
