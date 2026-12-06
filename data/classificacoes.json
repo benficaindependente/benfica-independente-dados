@@ -1011,13 +1011,12 @@
    ]
   ],
   "src": "fpa",
-  "n": 11,
-  "ult": "2026-11-21 17:15|JUVE LIS|SL BENFICA",
+  "n": 12,
+  "ult": "2026-12-06 13:00|SL BENFICA|CALE",
   "j": 11,
   "prova": true,
-  "ok": true,
-  "u": "2026-11-21 17:15|JUVE LIS|SL BENFICA",
-  "verificado": "2026-12-05T16:34:04Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-05T16:34:04Z"
  },
  {
