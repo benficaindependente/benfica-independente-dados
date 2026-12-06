@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796580000000,
-  "title": "SL Benfica B vs Lusitania FC Lourosa",
-  "detail": "Segunda Liga 26/27 - Jornada 13 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1796583600000,
   "title": "SL Benfica vs Stuart Massamá",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 4 (F)",
@@ -992,6 +985,13 @@
   "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 8 (F)",
   "loc": "Piscina de Lousada",
   "sport": "Polo Aquático"
+ },
+ {
+  "t": 1804950000000,
+  "title": "Casa do Povo de Serpa vs SL Benfica",
+  "detail": "Campeonato Nacional de Ténis de Mesa, Div. Honra | 26/27 - Jornada 6 (M)",
+  "loc": "Instituto Pupilos do Exército",
+  "sport": "Ténis de Mesa"
  },
  {
   "t": 1805554800000,
