@@ -1363,6 +1363,17 @@
   "s": "Futebol",
   "c": "Segunda Liga 26/27",
   "h": "SL Benfica B",
+  "a": "Lusitania FC Lourosa",
+  "hg": 2,
+  "ag": 2,
+  "v": "Benfica Campus",
+  "d": "domingo 06 dezembro",
+  "k": "Equipa B"
+ },
+ {
+  "s": "Futebol",
+  "c": "Segunda Liga 26/27",
+  "h": "SL Benfica B",
   "a": "AFS",
   "hg": 2,
   "ag": 0,
@@ -1456,17 +1467,6 @@
   "ag": 0,
   "v": "Municipal de Amarante",
   "d": "domingo 30 agosto",
-  "k": "Equipa B"
- },
- {
-  "s": "Futebol",
-  "c": "Segunda Liga 26/27",
-  "h": "SL Benfica B",
-  "a": "Portimonense",
-  "hg": 1,
-  "ag": 1,
-  "v": "Benfica Campus",
-  "d": "sexta-feira 21 agosto",
   "k": "Equipa B"
  },
  {

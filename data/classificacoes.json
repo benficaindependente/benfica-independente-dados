@@ -2484,12 +2484,11 @@
    ]
   ],
   "src": "clube-liga",
-  "n": 12,
-  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
+  "n": 13,
+  "ult": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
   "j": 12,
-  "ok": true,
-  "u": "quarta-feira 02 dezembro|SL Benfica B|AFS",
-  "verificado": "2026-12-03T02:43:36Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-06T03:43:56Z"
  },
  {
