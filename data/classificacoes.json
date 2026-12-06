@@ -1366,25 +1366,25 @@
    ],
    [
     3,
-    "HC Sintra",
+    "Criar-T Grupo Desportivo",
     6,
-    3,
+    4,
     2,
     0,
-    1,
-    5,
-    6
+    2,
+    7,
+    31
    ],
    [
     4,
-    "Criar-T Grupo Desportivo",
-    3,
-    3,
-    1,
+    "HC Sintra",
+    6,
+    4,
+    2,
     0,
     2,
-    3,
-    28
+    8,
+    10
    ],
    [
     5,
@@ -1414,10 +1414,9 @@
   "ult": "2026-11-25 21:45|Parede FC|SL Benfica",
   "j": 3,
   "prova": true,
-  "ok": true,
-  "u": "2026-11-25 21:45|Parede FC|SL Benfica",
-  "verificado": "2026-11-26T00:35:36Z",
-  "at": "2026-12-06T17:53:32Z"
+  "ok": false,
+  "u": null,
+  "at": "2026-12-06T19:33:42Z"
  },
  {
   "s": "Voleibol",
