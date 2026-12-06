@@ -2,8 +2,8 @@
  {
   "t": 1796590800000,
   "title": "SL Benfica vs Sporting CP",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Grupo I Jornada 15 (M)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "detail": "Campeonato Nacional Masculino - 1a Fase (M)",
+  "loc": "PAV. LUZ 2",
   "sport": "Andebol"
  },
  {
@@ -991,6 +991,13 @@
   "title": "SL Benfica vs Santa Clara",
   "detail": "Liga Portugal 26/27 - Jornada 26 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1805025600000,
+  "title": "GD Chaves vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 26 (M)",
+  "loc": "Estádio Municipal Eng. Manuel Branco Teixeira",
   "sport": "Futebol"
  },
  {

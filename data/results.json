@@ -801,6 +801,16 @@
  },
  {
   "s": "Andebol",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "Sporting CP",
+  "hg": 26,
+  "ag": 33,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "domingo 06 dezembro"
+ },
+ {
+  "s": "Andebol",
   "c": "EHF European League | 26/27",
   "h": "SL Benfica",
   "a": "TTH Holstebro",
@@ -888,16 +898,6 @@
   "ag": 35,
   "v": "Pavilhão Municipal de Vila Nova de Gaia",
   "d": "segunda-feira 19 outubro"
- },
- {
-  "s": "Andebol",
-  "c": "EHF European League | 26/27",
-  "h": "HCB Karvina",
-  "a": "SL Benfica",
-  "hg": 26,
-  "ag": 35,
-  "v": "Hala STaRS",
-  "d": "terça-feira 13 outubro"
  },
  {
   "s": "Andebol Feminino",
