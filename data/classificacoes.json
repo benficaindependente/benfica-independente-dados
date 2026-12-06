@@ -2140,60 +2140,115 @@
    [
     1,
     "SL Benfica",
-    15,
+    17,
+    9,
     8,
-    7,
     0,
     1,
-    678,
-    505
+    745,
+    560
    ],
    [
     2,
     "CAB Madeira",
-    14,
-    7,
-    7,
+    16,
+    8,
+    8,
     0,
     0,
-    570,
-    472
+    676,
+    545
    ],
    [
     3,
     "Sporting",
-    14,
-    8,
-    6,
+    16,
+    9,
+    7,
     0,
     2,
-    564,
-    515
+    638,
+    576
    ],
    [
     4,
     "União Sportiva",
-    13,
-    8,
-    5,
+    16,
+    10,
+    6,
     0,
-    3,
-    562,
-    595
+    4,
+    711,
+    728
    ],
    [
     5,
     "Quinta dos Lombos",
-    12,
-    7,
-    5,
+    15,
+    9,
+    6,
     0,
-    2,
-    517,
-    453
+    3,
+    637,
+    576
    ],
    [
     6,
+    "Francisco Franco",
+    14,
+    10,
+    4,
+    0,
+    6,
+    731,
+    748
+   ],
+   [
+    7,
+    "CP Esgueira",
+    14,
+    10,
+    4,
+    0,
+    6,
+    731,
+    792
+   ],
+   [
+    8,
+    "GDR André de Resende",
+    13,
+    10,
+    3,
+    0,
+    7,
+    688,
+    745
+   ],
+   [
+    9,
+    "GDESSA",
+    12,
+    9,
+    3,
+    0,
+    6,
+    651,
+    696
+   ],
+   [
+    10,
+    "AD Sanjoanense",
+    12,
+    9,
+    3,
+    0,
+    6,
+    634,
+    746
+   ],
+   [
+    11,
     "BC Barcelos",
     11,
     8,
@@ -2204,80 +2259,25 @@
     604
    ],
    [
-    7,
-    "Francisco Franco",
-    11,
-    8,
-    3,
-    0,
-    5,
-    556,
-    579
-   ],
-   [
-    8,
-    "GDESSA",
-    11,
-    8,
-    3,
-    0,
-    5,
-    568,
-    601
-   ],
-   [
-    9,
-    "CP Esgueira",
-    11,
-    8,
-    3,
-    0,
-    5,
-    572,
-    606
-   ],
-   [
-    10,
-    "AD Sanjoanense",
-    11,
-    8,
-    3,
-    0,
-    5,
-    575,
-    658
-   ],
-   [
-    11,
-    "GDR André de Resende",
-    10,
-    8,
-    2,
-    0,
-    6,
-    547,
-    604
-   ],
-   [
     12,
     "SC Coimbrões",
-    8,
-    8,
+    9,
+    9,
     0,
     0,
-    8,
-    501,
-    636
+    9,
+    577,
+    721
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "domingo 29 novembro|SL Benfica|GDESSA Barreiro",
-  "j": 8,
+  "n": 9,
+  "ult": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
+  "j": 9,
   "ok": true,
-  "u": "domingo 29 novembro|SL Benfica|GDESSA Barreiro",
-  "verificado": "2026-12-05T16:24:07Z",
-  "at": "2026-12-05T16:24:07Z"
+  "u": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
+  "verificado": "2026-12-06T17:04:02Z",
+  "at": "2026-12-06T17:04:02Z"
  },
  {
   "s": "Futebol",

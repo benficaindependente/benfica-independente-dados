@@ -301,6 +301,16 @@
  },
  {
   "s": "Basquetebol Feminino",
+  "c": "Campeonato Nacional Liga Feminina | 26/27",
+  "h": "SL Benfica",
+  "a": "Quinta dos Lombos",
+  "hg": 67,
+  "ag": 55,
+  "v": "Pavilhão Fidelidade",
+  "d": "domingo 06 dezembro"
+ },
+ {
+  "s": "Basquetebol Feminino",
   "c": "Euro Cup Women | 26/27",
   "h": "Sopron Basket",
   "a": "SL Benfica",
@@ -388,16 +398,6 @@
   "ag": 82,
   "v": "Sports Centre Cair",
   "d": "quinta-feira 22 outubro"
- },
- {
-  "s": "Basquetebol Feminino",
-  "c": "Campeonato Nacional Liga Feminina | 26/27",
-  "h": "CDE Francisco Franco",
-  "a": "SL Benfica",
-  "hg": 63,
-  "ag": 88,
-  "v": "Pavilhão Francisco Franco",
-  "d": "domingo 18 outubro"
  },
  {
   "s": "Futsal",
