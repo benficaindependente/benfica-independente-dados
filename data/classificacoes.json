@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "sábado 05 dezembro|Santa Clara|SL Benfica",
   "j": 13,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-05T17:53:38Z"
  },
@@ -473,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "sábado 05 dezembro|SCU Torreense|SL Benfica",
   "j": 15,
   "ok": null,
   "u": null,
@@ -623,6 +627,274 @@
   "at": "2026-12-06T16:04:04Z"
  },
  {
+  "s": "Futebol",
+  "k": "Sub-15",
+  "c": "Campeonato Nacional Futebol Sub-15 1.ª fase | Série Sul",
+  "t": [
+   [
+    1,
+    "SL Benfica",
+    42,
+    15,
+    14,
+    0,
+    1,
+    54,
+    15
+   ],
+   [
+    2,
+    "Sporting",
+    35,
+    14,
+    11,
+    2,
+    1,
+    44,
+    14
+   ],
+   [
+    3,
+    "Belenenses",
+    29,
+    15,
+    9,
+    2,
+    4,
+    43,
+    21
+   ],
+   [
+    4,
+    "Académica de Santarém",
+    22,
+    15,
+    7,
+    1,
+    7,
+    30,
+    21
+   ],
+   [
+    5,
+    "FC Alverca",
+    21,
+    15,
+    5,
+    6,
+    4,
+    19,
+    23
+   ],
+   [
+    6,
+    "Estoril",
+    17,
+    14,
+    5,
+    2,
+    7,
+    22,
+    27
+   ],
+   [
+    7,
+    "Vitória FC",
+    14,
+    15,
+    4,
+    2,
+    9,
+    11,
+    26
+   ],
+   [
+    8,
+    "Farense",
+    13,
+    14,
+    3,
+    4,
+    7,
+    10,
+    24
+   ],
+   [
+    9,
+    "Portimonense",
+    12,
+    15,
+    4,
+    0,
+    11,
+    15,
+    46
+   ],
+   [
+    10,
+    "Ançã",
+    4,
+    14,
+    1,
+    1,
+    12,
+    9,
+    40
+   ]
+  ],
+  "src": "clube",
+  "n": 5,
+  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
+  "j": 15,
+  "ok": null,
+  "u": null,
+  "at": "2026-12-06T22:53:36Z"
+ },
+ {
+  "s": "Futebol",
+  "k": "Sub-15",
+  "c": "Campeonato Nacional Futebol Sub-15 2.ª Divisão | 1.ª fase | Série D",
+  "t": [
+   [
+    1,
+    "SL Benfica B",
+    29,
+    11,
+    9,
+    2,
+    0,
+    53,
+    7
+   ],
+   [
+    2,
+    "Col. Atlântico",
+    29,
+    11,
+    9,
+    2,
+    0,
+    49,
+    9
+   ],
+   [
+    3,
+    "Casa Pia AC",
+    26,
+    11,
+    8,
+    2,
+    1,
+    37,
+    4
+   ],
+   [
+    4,
+    "Belenenses B",
+    22,
+    11,
+    7,
+    1,
+    3,
+    25,
+    16
+   ],
+   [
+    5,
+    "EFBO",
+    20,
+    11,
+    6,
+    2,
+    3,
+    21,
+    16
+   ],
+   [
+    6,
+    "Despertar SC",
+    11,
+    11,
+    2,
+    5,
+    4,
+    9,
+    22
+   ],
+   [
+    7,
+    "Grupo União Sport",
+    11,
+    11,
+    3,
+    2,
+    6,
+    13,
+    36
+   ],
+   [
+    8,
+    "Olhanense",
+    9,
+    11,
+    2,
+    3,
+    6,
+    13,
+    34
+   ],
+   [
+    9,
+    "Odiáxere",
+    8,
+    11,
+    2,
+    2,
+    7,
+    12,
+    28
+   ],
+   [
+    10,
+    "Barreirense",
+    8,
+    11,
+    2,
+    2,
+    7,
+    10,
+    27
+   ],
+   [
+    11,
+    "GD EB D. João I",
+    6,
+    11,
+    0,
+    6,
+    5,
+    12,
+    40
+   ],
+   [
+    12,
+    "Juventude SC",
+    4,
+    11,
+    1,
+    1,
+    9,
+    10,
+    25
+   ]
+  ],
+  "src": "clube",
+  "j": 11,
+  "ok": null,
+  "u": null,
+  "at": "2026-12-06T22:53:36Z"
+ },
+ {
   "s": "Andebol Feminino",
   "k": "",
   "c": "Campeonato Nacional Feminino",
@@ -755,6 +1027,17 @@
   "t": [
    [
     1,
+    "Sporting CP",
+    43,
+    15,
+    14,
+    0,
+    1,
+    601,
+    404
+   ],
+   [
+    2,
     "FC Porto",
     42,
     14,
@@ -763,17 +1046,6 @@
     0,
     574,
     376
-   ],
-   [
-    2,
-    "Sporting CP",
-    40,
-    14,
-    13,
-    0,
-    1,
-    568,
-    378
    ],
    [
     3,
@@ -788,6 +1060,17 @@
    ],
    [
     4,
+    "SL Benfica",
+    33,
+    15,
+    9,
+    0,
+    6,
+    490,
+    430
+   ],
+   [
+    5,
     "Póvoa AC /Bodegão/CCR/Proteu",
     33,
     15,
@@ -796,17 +1079,6 @@
     6,
     470,
     468
-   ],
-   [
-    5,
-    "SL Benfica",
-    32,
-    14,
-    9,
-    0,
-    5,
-    464,
-    397
    ],
    [
     6,
@@ -889,11 +1161,11 @@
   "src": "fpa",
   "n": 15,
   "ult": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
-  "j": 14,
+  "j": 15,
   "prova": true,
   "ok": false,
   "u": null,
-  "at": "2026-12-05T20:04:11Z"
+  "at": "2026-12-06T22:53:36Z"
  },
  {
   "s": "Hóquei em Patins",
@@ -1148,6 +1420,153 @@
   "at": "2026-12-06T20:23:58Z"
  },
  {
+  "s": "Voleibol",
+  "k": "",
+  "c": "Campeonato Nacional Voleibol",
+  "t": [
+   [
+    1,
+    "Sporting",
+    27,
+    9,
+    9,
+    0,
+    0,
+    27,
+    6
+   ],
+   [
+    2,
+    "SL Benfica",
+    24,
+    9,
+    8,
+    0,
+    1,
+    26,
+    7
+   ],
+   [
+    3,
+    "Vitória SC",
+    20,
+    9,
+    7,
+    0,
+    2,
+    24,
+    15
+   ],
+   [
+    4,
+    "Leixões",
+    19,
+    9,
+    7,
+    0,
+    2,
+    22,
+    11
+   ],
+   [
+    5,
+    "SC Espinho",
+    16,
+    9,
+    6,
+    0,
+    3,
+    19,
+    15
+   ],
+   [
+    6,
+    "AA São Mamede",
+    13,
+    9,
+    4,
+    0,
+    5,
+    16,
+    18
+   ],
+   [
+    7,
+    "Ala Nun'Álvares",
+    11,
+    9,
+    4,
+    0,
+    5,
+    17,
+    20
+   ],
+   [
+    8,
+    "AA Espinho",
+    9,
+    9,
+    3,
+    0,
+    6,
+    13,
+    19
+   ],
+   [
+    9,
+    "VC Viana",
+    9,
+    9,
+    2,
+    0,
+    7,
+    14,
+    21
+   ],
+   [
+    10,
+    "Castêlo da Maia",
+    7,
+    9,
+    2,
+    0,
+    7,
+    12,
+    22
+   ],
+   [
+    11,
+    "Clube K",
+    7,
+    9,
+    2,
+    0,
+    7,
+    11,
+    24
+   ],
+   [
+    12,
+    "CA Madalena",
+    0,
+    9,
+    0,
+    0,
+    9,
+    4,
+    27
+   ]
+  ],
+  "src": "clube-mod",
+  "n": 9,
+  "ult": "sábado 05 dezembro|SC Espinho|SL Benfica",
+  "j": 9,
+  "ok": true,
+  "u": "sábado 05 dezembro|SC Espinho|SL Benfica",
+  "verificado": "2026-12-06T22:53:36Z",
+  "at": "2026-12-06T22:53:36Z"
+ },
+ {
   "s": "Voleibol Feminino",
   "k": "",
   "c": "Campeonato Nacional Feminino Voleibol",
@@ -1293,6 +1712,153 @@
   "u": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-06T19:03:57Z",
   "at": "2026-12-06T19:03:57Z"
+ },
+ {
+  "s": "Futsal",
+  "k": "",
+  "c": "Liga Placard Futsal",
+  "t": [
+   [
+    1,
+    "Sporting",
+    20,
+    8,
+    6,
+    2,
+    0,
+    39,
+    10
+   ],
+   [
+    2,
+    "SL Benfica",
+    18,
+    8,
+    5,
+    3,
+    0,
+    29,
+    12
+   ],
+   [
+    3,
+    "SC Braga",
+    17,
+    9,
+    5,
+    2,
+    2,
+    38,
+    27
+   ],
+   [
+    4,
+    "Leões Porto Salvo",
+    17,
+    9,
+    5,
+    2,
+    2,
+    32,
+    29
+   ],
+   [
+    5,
+    "AD Fundão",
+    15,
+    8,
+    5,
+    0,
+    3,
+    22,
+    22
+   ],
+   [
+    6,
+    "Eléctrico",
+    14,
+    9,
+    4,
+    2,
+    3,
+    26,
+    25
+   ],
+   [
+    7,
+    "Ferreira do Zêzere",
+    12,
+    8,
+    3,
+    3,
+    2,
+    21,
+    20
+   ],
+   [
+    8,
+    "Portimonense",
+    8,
+    9,
+    2,
+    2,
+    5,
+    28,
+    32
+   ],
+   [
+    9,
+    "Rio Ave",
+    8,
+    8,
+    1,
+    5,
+    2,
+    23,
+    27
+   ],
+   [
+    10,
+    "UPVN",
+    6,
+    9,
+    2,
+    0,
+    7,
+    23,
+    37
+   ],
+   [
+    11,
+    "Famalicão",
+    4,
+    9,
+    1,
+    1,
+    7,
+    16,
+    41
+   ],
+   [
+    12,
+    "Torreense",
+    3,
+    8,
+    1,
+    0,
+    7,
+    11,
+    26
+   ]
+  ],
+  "src": "clube-mod",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
+  "j": 8,
+  "ok": true,
+  "u": "sábado 28 novembro|Eléctrico FC|SL Benfica",
+  "verificado": "2026-12-06T22:53:36Z",
+  "at": "2026-12-06T22:53:36Z"
  },
  {
   "s": "Futsal Feminino",
@@ -1918,8 +2484,10 @@
    ]
   ],
   "src": "clube-liga",
+  "n": 13,
+  "ult": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
   "j": 12,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-06T03:43:56Z"
  },
