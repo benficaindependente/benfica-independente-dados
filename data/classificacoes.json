@@ -1978,11 +1978,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "j": 10,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
-  "n": 10,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "verificado": "2026-12-05T19:53:28Z",
   "at": "2026-12-05T19:53:28Z"
  },
@@ -1993,17 +1993,6 @@
   "t": [
    [
     1,
-    "FC Porto",
-    17,
-    9,
-    8,
-    0,
-    1,
-    814,
-    728
-   ],
-   [
-    2,
     "SL Benfica",
     17,
     9,
@@ -2012,6 +2001,17 @@
     1,
     809,
     682
+   ],
+   [
+    2,
+    "FC Porto",
+    17,
+    9,
+    8,
+    0,
+    1,
+    814,
+    728
    ],
    [
     3,
@@ -2037,14 +2037,14 @@
    ],
    [
     5,
-    "CA Queluz",
+    "UD Oliveirense",
     13,
     8,
     5,
     0,
     3,
-    699,
-    705
+    718,
+    693
    ],
    [
     6,
@@ -2059,25 +2059,25 @@
    ],
    [
     7,
-    "CD Póvoa",
-    12,
+    "CA Queluz",
+    13,
     8,
-    4,
+    5,
     0,
-    4,
-    599,
-    610
+    3,
+    699,
+    705
    ],
    [
     8,
-    "Vitória SC",
-    12,
+    "CD Póvoa",
+    13,
     9,
-    3,
+    4,
     0,
-    6,
-    645,
-    761
+    5,
+    667,
+    691
    ],
    [
     9,
@@ -2092,14 +2092,14 @@
    ],
    [
     10,
-    "UD Oliveirense",
-    11,
-    7,
-    4,
-    0,
+    "Vitória SC",
+    12,
+    9,
     3,
-    637,
-    625
+    0,
+    6,
+    645,
+    761
    ],
    [
     11,
@@ -2131,7 +2131,7 @@
   "ok": true,
   "u": "sábado 05 dezembro|SC Braga|SL Benfica",
   "verificado": "2026-12-05T20:43:52Z",
-  "at": "2026-12-05T21:13:55Z"
+  "at": "2026-12-06T12:03:58Z"
  },
  {
   "s": "Basquetebol Feminino",
