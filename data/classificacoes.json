@@ -1159,8 +1159,8 @@
    ]
   ],
   "src": "fpa",
-  "n": 14,
-  "ult": "2026-11-28 18:00|FC PORTO |SL BENFICA",
+  "n": 15,
+  "ult": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
   "j": 14,
   "prova": true,
   "ok": false,
@@ -1705,11 +1705,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 10,
   "ok": true,
   "u": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
+  "n": 10,
+  "ult": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-06T19:03:57Z",
   "at": "2026-12-06T19:03:57Z"
  },
