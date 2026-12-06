@@ -902,6 +902,16 @@
  {
   "s": "Andebol Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SL Benfica",
+  "a": "CA Leça",
+  "hg": 42,
+  "ag": 28,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "domingo 06 dezembro"
+ },
+ {
+  "s": "Andebol Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "Juve Lis",
   "a": "SL Benfica",
   "hg": 19,
@@ -988,16 +998,6 @@
   "ag": 41,
   "v": "Graditeljska Skola Cakovec",
   "d": "sábado 10 outubro"
- },
- {
-  "s": "Andebol Feminino",
-  "c": "EHF European League Women | 26/27",
-  "h": "SL Benfica",
-  "a": "ZRK Zrinski Cakovec",
-  "hg": 31,
-  "ag": 16,
-  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "d": "sábado 03 outubro"
  },
  {
   "s": "Voleibol",
