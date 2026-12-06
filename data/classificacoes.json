@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "sábado 05 dezembro|Sporting Clube Farense|SL Benfica",
   "j": 14,
   "ok": true,
   "u": "sábado 05 dezembro|Sporting Clube Farense|SL Benfica",
-  "n": 14,
-  "ult": "sábado 05 dezembro|Sporting Clube Farense|SL Benfica",
   "verificado": "2026-12-05T20:13:53Z",
   "at": "2026-12-06T17:23:39Z"
  },
@@ -743,6 +743,8 @@
    ]
   ],
   "src": "clube",
+  "n": 5,
+  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
   "j": 15,
   "ok": null,
   "u": null,
@@ -1974,11 +1976,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "j": 10,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
-  "n": 10,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "verificado": "2026-12-05T19:53:28Z",
   "at": "2026-12-05T19:53:28Z"
  },
@@ -2481,11 +2483,11 @@
    ]
   ],
   "src": "clube-liga",
+  "n": 12,
+  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 02 dezembro|SL Benfica B|AFS",
-  "n": 12,
-  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "verificado": "2026-12-03T02:43:36Z",
   "at": "2026-12-06T03:43:56Z"
  },
