@@ -1691,6 +1691,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
+  "h": "CF Belenenses",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 3,
+  "v": "Campo Major Baptista Silva",
+  "d": "domingo 06 dezembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional de Sub 17 | 26/27",
   "h": "SCU Torreense",
   "a": "SL Benfica",
@@ -1786,17 +1797,6 @@
   "ag": 3,
   "v": "Benfica Campus (campo 1)",
   "d": "domingo 01 novembro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Sub 17 | 26/27",
-  "h": "Sporting CP",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 3,
-  "v": "Estádio CGD Aurélio Pereira",
-  "d": "sábado 24 outubro",
   "k": "Sub-17"
  },
  {

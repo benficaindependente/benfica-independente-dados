@@ -7,13 +7,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1796554800000,
-  "title": "VRAC vs SL Benfica",
-  "detail": "Taça Ibérica 26/27 - round (M)",
-  "loc": "Campos de Rugby Pepe Rojo",
-  "sport": "Rugby"
- },
- {
   "t": 1796562000000,
   "title": "SL Benfica vs Cale",
   "detail": "Campeonato Nacional Feminino - 1a fase (F)",
@@ -963,6 +956,13 @@
   "title": "SL Benfica vs FC Porto",
   "detail": "Liga Portugal 26/27 - Jornada 24 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1803816000000,
+  "title": "FC Felgueiras 1932 vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 24 (M)",
+  "loc": "Estádio Dr. Machado de Matos",
   "sport": "Futebol"
  },
  {
