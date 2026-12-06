@@ -1163,9 +1163,8 @@
   "ult": "2026-11-28 18:00|FC PORTO |SL BENFICA",
   "j": 14,
   "prova": true,
-  "ok": true,
-  "u": "2026-11-28 18:00|FC PORTO |SL BENFICA",
-  "verificado": "2026-12-05T20:04:11Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-05T20:04:11Z"
  },
  {
@@ -2485,11 +2484,11 @@
    ]
   ],
   "src": "clube-liga",
-  "n": 12,
-  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 02 dezembro|SL Benfica B|AFS",
+  "n": 12,
+  "ult": "quarta-feira 02 dezembro|SL Benfica B|AFS",
   "verificado": "2026-12-03T02:43:36Z",
   "at": "2026-12-06T03:43:56Z"
  },
