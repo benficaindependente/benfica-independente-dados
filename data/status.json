@@ -46,7 +46,10 @@
  },
  "agente": {
   "ativo": true,
-  "erro": 503
+  "erro": 503,
+  "modelo": "gemini-3.6-flash",
+  "ok": true,
+  "videos": 1
  },
- "atualizado": "2026-12-06T18:39:58Z"
+ "atualizado": "2026-12-06T18:48:49Z"
 }
