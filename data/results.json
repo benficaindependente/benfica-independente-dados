@@ -1201,6 +1201,16 @@
  },
  {
   "s": "Rugby",
+  "c": "Taça Ibérica 26/27",
+  "h": "VRAC",
+  "a": "SL Benfica",
+  "hg": 17,
+  "ag": 13,
+  "v": "Campos de Rugby Pepe Rojo",
+  "d": "domingo 06 dezembro"
+ },
+ {
+  "s": "Rugby",
   "c": "Super XV | 26/27",
   "h": "SL Benfica",
   "a": "CR São Miguel",
@@ -1288,16 +1298,6 @@
   "ag": 7,
   "v": "Estádio Universitário",
   "d": "domingo 03 maio"
- },
- {
-  "s": "Rugby",
-  "c": "Campeonato Nacional de Honra | 25/26",
-  "h": "CF Belenenses",
-  "a": "SL Benfica",
-  "hg": 15,
-  "ag": 21,
-  "v": "Belém Rugby Park",
-  "d": "sábado 25 abril"
  },
  {
   "s": "Rugby Feminino",
