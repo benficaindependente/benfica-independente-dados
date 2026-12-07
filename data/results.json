@@ -1801,6 +1801,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
+  "h": "SL Benfica",
+  "a": "Belenenses",
+  "hg": 3,
+  "ag": 0,
+  "v": "Benfica Campus (campo 7)",
+  "d": "sábado 05 dezembro",
+  "k": "Sub-15"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
   "h": "GUS Montemor",
   "a": "SL Benfica",
@@ -1885,17 +1896,6 @@
   "ag": 1,
   "v": "Benfica Campus (campo 1)",
   "d": "domingo 15 novembro",
-  "k": "Sub-15"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
-  "h": "Portimonense SC",
-  "a": "SL Benfica",
-  "hg": 2,
-  "ag": 4,
-  "v": "Campo Major David Neto",
-  "d": "domingo 08 novembro",
   "k": "Sub-15"
  }
 ]

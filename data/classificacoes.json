@@ -744,7 +744,7 @@
   ],
   "src": "clube",
   "n": 5,
-  "ult": "terça-feira 01 dezembro|FC Alverca|SL Benfica",
+  "ult": "sábado 05 dezembro|SL Benfica|Belenenses",
   "j": 15,
   "ok": null,
   "u": null,
@@ -2287,39 +2287,28 @@
   "t": [
    [
     1,
-    "Lusitania FC Lourosa",
-    26,
-    13,
-    7,
-    5,
-    1,
-    21,
-    13
-   ],
-   [
-    2,
     "Sporting CP B",
     26,
-    13,
+    12,
     8,
     2,
-    3,
-    21,
-    13
-   ],
-   [
-    3,
-    "SL Benfica",
-    25,
-    13,
-    7,
-    4,
     2,
-    18,
+    19,
     10
    ],
    [
+    2,
+    "Lusitania FC Lourosa",
+    25,
+    12,
+    7,
     4,
+    1,
+    19,
+    11
+   ],
+   [
+    3,
     "FC Penafiel",
     24,
     13,
@@ -2328,6 +2317,17 @@
     3,
     24,
     13
+   ],
+   [
+    4,
+    "SL Benfica",
+    24,
+    12,
+    7,
+    3,
+    2,
+    16,
+    8
    ],
    [
     5,
@@ -2354,27 +2354,16 @@
    [
     7,
     "SC Farense",
-    21,
-    13,
-    6,
+    18,
+    12,
+    5,
     3,
     4,
-    19,
+    18,
     16
    ],
    [
     8,
-    "Portimonense",
-    19,
-    13,
-    5,
-    4,
-    4,
-    9,
-    11
-   ],
-   [
-    9,
     "União de Leiria",
     18,
     12,
@@ -2385,15 +2374,26 @@
     15
    ],
    [
+    9,
+    "Portimonense",
+    18,
+    12,
+    5,
+    3,
+    4,
+    9,
+    11
+   ],
+   [
     10,
     "FC Vizela",
     16,
-    13,
+    12,
     4,
     4,
-    5,
+    4,
     15,
-    16
+    15
    ],
    [
     11,
@@ -2420,21 +2420,21 @@
    [
     13,
     "SCU Torreense",
-    14,
-    12,
-    3,
+    11,
+    11,
+    2,
     5,
     4,
-    13,
-    15
+    10,
+    13
    ],
    [
     14,
     "FC Felgueiras 1932",
-    11,
-    13,
+    10,
+    12,
     1,
-    8,
+    7,
     4,
     16,
     19
@@ -2487,11 +2487,10 @@
   "src": "clube-liga",
   "n": 13,
   "ult": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
-  "j": 13,
-  "ok": true,
-  "u": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
-  "verificado": "2026-12-07T00:43:37Z",
-  "at": "2026-12-07T00:43:37Z"
+  "j": 12,
+  "ok": false,
+  "u": null,
+  "at": "2026-12-07T00:53:40Z"
  },
  {
   "s": "Futebol Feminino",
