@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "sábado 05 dezembro|Santa Clara|SL Benfica",
   "j": 13,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-05T17:53:38Z"
  },
