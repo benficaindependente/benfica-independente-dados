@@ -226,10 +226,8 @@
    ]
   ],
   "src": "clube",
-  "n": 15,
-  "ult": "sábado 05 dezembro|Santa Clara|SL Benfica",
   "j": 13,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-05T17:53:38Z"
  },
@@ -2125,11 +2123,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "sábado 05 dezembro|SC Braga|SL Benfica",
+  "n": 9,
+  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "verificado": "2026-12-05T20:43:52Z",
   "at": "2026-12-06T12:03:58Z"
  },
