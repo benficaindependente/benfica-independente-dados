@@ -56,6 +56,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1796848200000,
+  "title": "SL Benfica vs Vitória FC",
+  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 16 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
+ },
+ {
   "t": 1796931000000,
   "title": "HC Liceo vs SL Benfica",
   "detail": "WSE Champions League Men | 26/27 - Jornada 2 (M)",
@@ -91,6 +98,13 @@
   "sport": "Museu Benfica – Cosme Damião"
  },
  {
+  "t": 1797073200000,
+  "title": "SL Benfica vs CD Mafra",
+  "detail": "Campeonato Sub-19 26/27 - Jornada 15 (M)",
+  "loc": "",
+  "sport": "Futebol"
+ },
+ {
   "t": 1797087600000,
   "title": "SL Benfica vs Casa do Povo de Serpa",
   "detail": "Campeonato Nacional de Ténis de Mesa, Div. Honra | 26/27 - Jornada 8 (M)",
@@ -103,13 +117,6 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
   "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "sport": "Voleibol"
- },
- {
-  "t": 1797087600000,
-  "title": "SL Benfica vs CD Mafra",
-  "detail": "Campeonato Sub-19 26/27 - Grupo South Jornada 15 (M)",
-  "loc": "",
-  "sport": "Futebol"
  },
  {
   "t": 1797087600000,
@@ -984,13 +991,6 @@
   "title": "SL Benfica vs Santa Clara",
   "detail": "Liga Portugal 26/27 - Jornada 26 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1805025600000,
-  "title": "GD Chaves vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 26 (M)",
-  "loc": "Estádio Municipal Eng. Manuel Branco Teixeira",
   "sport": "Futebol"
  },
  {
