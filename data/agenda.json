@@ -7,13 +7,6 @@
   "sport": "Basquetebol"
  },
  {
-  "t": 1796752800000,
-  "title": "BC Prievidza vs SL Benfica",
-  "detail": "Fiba Europe Cup | 26/27 - Jornada 8 (M)",
-  "loc": "Sportová hala Prievidza",
-  "sport": "Basquetebol"
- },
- {
   "t": 1796754600000,
   "title": "SL Benfica 'B' vs AC Cacém",
   "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
@@ -1026,6 +1019,13 @@
   "title": "FC Alverca vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
   "loc": "Complexo Desportivo FC Alverca",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1805630400000,
+  "title": "SL Benfica B vs SC Farense",
+  "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
+  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
