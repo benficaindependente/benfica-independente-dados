@@ -2271,12 +2271,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
+  "n": 10,
+  "ult": "terça-feira 08 dezembro|SC Coimbrões|SL Benfica",
   "j": 9,
-  "ok": true,
-  "u": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
-  "verificado": "2026-12-06T17:04:02Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-06T20:23:58Z"
  },
  {

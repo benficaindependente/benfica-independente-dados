@@ -302,6 +302,16 @@
  {
   "s": "Basquetebol Feminino",
   "c": "Campeonato Nacional Liga Feminina | 26/27",
+  "h": "SC Coimbrões",
+  "a": "SL Benfica",
+  "hg": 70,
+  "ag": 85,
+  "v": "Pavilhão Municipal de Coimbrões",
+  "d": "terça-feira 08 dezembro"
+ },
+ {
+  "s": "Basquetebol Feminino",
+  "c": "Campeonato Nacional Liga Feminina | 26/27",
   "h": "SL Benfica",
   "a": "Quinta dos Lombos",
   "hg": 67,
@@ -388,16 +398,6 @@
   "ag": 62,
   "v": "Pavilhão Fidelidade",
   "d": "quinta-feira 29 outubro"
- },
- {
-  "s": "Basquetebol Feminino",
-  "c": "Euro Cup Women | 26/27",
-  "h": "UZKK Student Nis",
-  "a": "SL Benfica",
-  "hg": 75,
-  "ag": 82,
-  "v": "Sports Centre Cair",
-  "d": "quinta-feira 22 outubro"
  },
  {
   "s": "Futsal",
