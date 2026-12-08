@@ -2,8 +2,8 @@
  {
   "t": 1796751900000,
   "title": "SC Coimbrões vs SL Benfica",
-  "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 9 (F)",
-  "loc": "Pavilhão Municipal de Coimbrões",
+  "detail": "Liga Betclic Feminina (F)",
+  "loc": "Pavilhão Municipal de Coimbrões ,Vila Nova de Gaia",
   "sport": "Basquetebol"
  },
  {
@@ -1020,6 +1020,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 17 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1805630400000,
+  "title": "FC Alverca vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
+  "loc": "Complexo Desportivo FC Alverca",
+  "sport": "Futebol"
  },
  {
   "t": 1806775200000,
