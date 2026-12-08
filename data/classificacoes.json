@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 05 dezembro|SCU Torreense|SL Benfica",
   "j": 15,
   "ok": null,
   "u": null,
@@ -1977,11 +1975,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "j": 10,
   "ok": true,
   "u": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
+  "n": 10,
+  "ult": "terça-feira 01 dezembro|SL Benfica|Futsal Feijó",
   "verificado": "2026-12-05T19:53:28Z",
   "at": "2026-12-05T19:53:28Z"
  },
@@ -2124,11 +2122,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 9,
+  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "sábado 05 dezembro|SC Braga|SL Benfica",
-  "n": 9,
-  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "verificado": "2026-12-05T20:43:52Z",
   "at": "2026-12-06T12:03:58Z"
  },
@@ -2271,11 +2269,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 9,
+  "ult": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
   "j": 9,
   "ok": true,
   "u": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
-  "n": 9,
-  "ult": "domingo 06 dezembro|SL Benfica|Quinta dos Lombos",
   "verificado": "2026-12-06T17:04:02Z",
   "at": "2026-12-06T20:23:58Z"
  },
@@ -2484,11 +2482,11 @@
    ]
   ],
   "src": "clube-liga",
+  "n": 13,
+  "ult": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
   "j": 13,
   "ok": true,
   "u": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
-  "n": 13,
-  "ult": "domingo 06 dezembro|SL Benfica B|Lusitania FC Lourosa",
   "verificado": "2026-12-07T03:33:43Z",
   "at": "2026-12-08T04:33:36Z"
  },
