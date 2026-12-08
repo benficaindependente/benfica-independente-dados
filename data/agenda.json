@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796749200000,
-  "title": "TSV Raiffeisen Hartberg vs SL Benfica",
-  "detail": "CEV Volleyball Cup | 26/27 - 16 avos (M)",
-  "loc": "Stadtwerke-Hartberg-Halle",
-  "sport": "Voleibol"
- },
- {
   "t": 1796751900000,
   "title": "SC Coimbrões vs SL Benfica",
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 9 (F)",
@@ -1005,6 +998,13 @@
   "title": "SL Benfica vs Santa Clara",
   "detail": "Liga Portugal 26/27 - Jornada 26 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1805025600000,
+  "title": "GD Chaves vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 26 (M)",
+  "loc": "Estádio Municipal Eng. Manuel Branco Teixeira",
   "sport": "Futebol"
  },
  {

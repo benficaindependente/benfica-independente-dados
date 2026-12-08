@@ -1001,6 +1001,16 @@
  },
  {
   "s": "Voleibol",
+  "c": "CEV Volleyball Cup | 26/27",
+  "h": "TSV Raiffeisen Hartberg",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 3,
+  "v": "Stadtwerke-Hartberg-Halle",
+  "d": "terça-feira 08 dezembro"
+ },
+ {
+  "s": "Voleibol",
   "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SC Espinho",
   "a": "SL Benfica",
@@ -1088,16 +1098,6 @@
   "ag": 0,
   "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "d": "sábado 24 outubro"
- },
- {
-  "s": "Voleibol",
-  "c": "Supertaça Masculina 2026",
-  "h": "Sporting CP",
-  "a": "SL Benfica",
-  "hg": 3,
-  "ag": 0,
-  "v": "Pavilhão Cidade de Viseu",
-  "d": "sábado 17 outubro"
  },
  {
   "s": "Voleibol Feminino",
