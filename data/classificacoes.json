@@ -1015,9 +1015,8 @@
   "ult": "2026-12-06 13:00|SL BENFICA|CALE",
   "j": 12,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-06 13:00|SL BENFICA|CALE",
-  "verificado": "2026-12-06T14:44:18Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-06T14:44:18Z"
  },
  {
