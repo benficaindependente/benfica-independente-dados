@@ -1559,11 +1559,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 9,
+  "ult": "sábado 05 dezembro|SC Espinho|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "sábado 05 dezembro|SC Espinho|SL Benfica",
-  "n": 9,
-  "ult": "sábado 05 dezembro|SC Espinho|SL Benfica",
   "verificado": "2026-12-08T00:23:28Z",
   "at": "2026-12-08T00:23:28Z"
  },
@@ -1706,11 +1706,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 10,
   "ok": true,
   "u": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
+  "n": 10,
+  "ult": "domingo 06 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-06T19:03:57Z",
   "at": "2026-12-06T19:03:57Z"
  },
@@ -2125,11 +2125,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 9,
+  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "sábado 05 dezembro|SC Braga|SL Benfica",
-  "n": 9,
-  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "verificado": "2026-12-05T20:43:52Z",
   "at": "2026-12-06T12:03:58Z"
  },
