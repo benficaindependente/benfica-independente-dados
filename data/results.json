@@ -201,6 +201,16 @@
  },
  {
   "s": "Basquetebol",
+  "c": "Fiba Europe Cup | 26/27",
+  "h": "BC Prievidza",
+  "a": "SL Benfica",
+  "hg": 92,
+  "ag": 82,
+  "v": "Sportová hala Prievidza",
+  "d": "terça-feira 08 dezembro"
+ },
+ {
+  "s": "Basquetebol",
   "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SC Braga",
   "a": "SL Benfica",
@@ -288,16 +298,6 @@
   "ag": 90,
   "v": "Centre Sportif de la Queue-d'Arve",
   "d": "quarta-feira 28 outubro"
- },
- {
-  "s": "Basquetebol",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "CA Queluz",
-  "a": "SL Benfica",
-  "hg": 72,
-  "ag": 89,
-  "v": "Pavilhão Henrique Miranda",
-  "d": "sábado 24 outubro"
  },
  {
   "s": "Basquetebol Feminino",
