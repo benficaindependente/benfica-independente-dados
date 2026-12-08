@@ -1102,6 +1102,16 @@
  {
   "s": "Voleibol Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "CD Fiães",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 3,
+  "v": "Pavilhão Municipal Fiães",
+  "d": "terça-feira 08 dezembro"
+ },
+ {
+  "s": "Voleibol Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SL Benfica",
   "a": "Castêlo da Maia GC",
   "hg": 3,
@@ -1188,16 +1198,6 @@
   "ag": 2,
   "v": "Melina Mercouri Rentis",
   "d": "terça-feira 27 outubro"
- },
- {
-  "s": "Voleibol Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "SL Benfica",
-  "a": "SC Braga",
-  "hg": 3,
-  "ag": 0,
-  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "d": "sexta-feira 23 outubro"
  },
  {
   "s": "Rugby",
