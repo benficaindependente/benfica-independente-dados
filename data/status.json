@@ -37,6 +37,7 @@
   "podcasts_com_video": 778,
   "podcasts_total": 985,
   "comunidade": 5,
+  "quiz": 6,
   "jogos_reais": 4,
   "chat": {
    "ok": true,
@@ -45,7 +46,10 @@
   "alertas": []
  },
  "agente": {
-  "ativo": true
+  "ativo": true,
+  "erro": 503,
+  "modelo": "gemini-3.6-flash",
+  "ok": true
  },
- "atualizado": "2026-12-08T09:47:24Z"
+ "atualizado": "2026-12-08T10:07:30Z"
 }
