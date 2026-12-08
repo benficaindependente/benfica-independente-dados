@@ -1803,6 +1803,17 @@
   "s": "Futebol",
   "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
   "h": "SL Benfica",
+  "a": "SC Farense",
+  "hg": 4,
+  "ag": 2,
+  "v": "Benfica Campus (campo 7)",
+  "d": "terça-feira 08 dezembro",
+  "k": "Sub-15"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
+  "h": "SL Benfica",
   "a": "Belenenses",
   "hg": 3,
   "ag": 0,
@@ -1885,17 +1896,6 @@
   "ag": 0,
   "v": "Benfica Campus (campo 7)",
   "d": "quarta-feira 18 novembro",
-  "k": "Sub-15"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
-  "h": "SL Benfica",
-  "a": "Vitória SC",
-  "hg": 4,
-  "ag": 1,
-  "v": "Benfica Campus (campo 1)",
-  "d": "domingo 15 novembro",
   "k": "Sub-15"
  }
 ]
