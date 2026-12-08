@@ -501,6 +501,16 @@
  },
  {
   "s": "Futsal Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SCU Torreense",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 3,
+  "v": "Pavilhão Manuel Luis Santos ",
+  "d": "terça-feira 08 dezembro"
+ },
+ {
+  "s": "Futsal Feminino",
   "c": "Taça da Liga Feminina de Futsal | 26/27",
   "h": "SRBU Parchalense",
   "a": "SL Benfica",
@@ -588,16 +598,6 @@
   "ag": 1,
   "v": "Pavilhão Do Leões Porto Salvo",
   "d": "sábado 26 setembro"
- },
- {
-  "s": "Futsal Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "SL Benfica",
-  "a": "SCU Torreense",
-  "hg": 4,
-  "ag": 0,
-  "v": "Pavilhão Fidelidade",
-  "d": "sábado 19 setembro"
  },
  {
   "s": "Hóquei em Patins",

@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796760900000,
-  "title": "SCU Torreense vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 11 (F)",
-  "loc": "Pavilhão Manuel Luis Santos",
-  "sport": "Futsal"
- },
- {
   "t": 1796763600000,
   "title": "SL Benfica 'B' vs Almada AC",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
@@ -1012,6 +1005,13 @@
   "title": "SL Benfica B vs SC Farense",
   "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
   "loc": "Benfica Campus",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1806753600000,
+  "title": "SL Benfica vs CF Estrela Amadora",
+  "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
   "sport": "Futebol"
  },
  {
