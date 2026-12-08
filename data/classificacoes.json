@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 05 dezembro|SCU Torreense|SL Benfica",
   "j": 15,
   "ok": null,
   "u": null,
@@ -913,13 +911,13 @@
    [
     2,
     "Madeira SAD",
-    27,
-    10,
-    8,
+    30,
+    11,
+    9,
     1,
     1,
-    270,
-    211
+    303,
+    236
    ],
    [
     3,
@@ -946,13 +944,13 @@
    [
     5,
     "Cale",
-    22,
-    11,
+    23,
+    12,
     5,
     1,
-    5,
-    294,
-    301
+    6,
+    319,
+    334
    ],
    [
     6,
@@ -1015,9 +1013,10 @@
   "ult": "2026-12-06 13:00|SL BENFICA|CALE",
   "j": 12,
   "prova": true,
-  "ok": false,
-  "u": null,
-  "at": "2026-12-06T14:44:18Z"
+  "ok": true,
+  "u": "2026-12-06 13:00|SL BENFICA|CALE",
+  "verificado": "2026-12-08T18:34:22Z",
+  "at": "2026-12-08T18:34:22Z"
  },
  {
   "s": "Andebol",
