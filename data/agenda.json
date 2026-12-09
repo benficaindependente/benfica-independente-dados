@@ -21,13 +21,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1796832000000,
-  "title": "SL Benfica vs GNK Dinamo",
-  "detail": "UEFA Liga Jovem 26/27 - round (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1796848200000,
   "title": "SL Benfica vs Vitória FC",
   "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 16 (M)",
@@ -1012,6 +1005,13 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1806753600000,
+  "title": "AFS vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
+  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
