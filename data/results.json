@@ -1691,6 +1691,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Nacional de Sub 17 | 26/27",
+  "h": "SL Benfica",
+  "a": "Vitória FC",
+  "hg": 6,
+  "ag": 0,
+  "v": "Benfica Campus (campo 7)",
+  "d": "quarta-feira 09 dezembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
   "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
   "h": "CF Belenenses",
   "a": "SL Benfica",
@@ -1786,17 +1797,6 @@
   "ag": 1,
   "v": "Benfica Campus (campo 7)",
   "d": "sábado 14 novembro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Sub 17 | 26/27",
-  "h": "SL Benfica",
-  "a": "FC Alverca",
-  "hg": 2,
-  "ag": 3,
-  "v": "Benfica Campus (campo 1)",
-  "d": "domingo 01 novembro",
   "k": "Sub-17"
  },
  {
