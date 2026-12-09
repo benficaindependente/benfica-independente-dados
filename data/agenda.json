@@ -581,18 +581,18 @@
   "sport": "Hóquei em Patins"
  },
  {
+  "t": 1800716400000,
+  "title": "UD Oliveirense vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
+  "loc": "Simoldes Arena",
+  "sport": "Basquetebol"
+ },
+ {
   "t": 1800718200000,
   "title": "CCR Alto Moinho vs SL Benfica",
   "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
   "loc": "MUN. Alto Moinho",
   "sport": "Andebol"
- },
- {
-  "t": 1800727200000,
-  "title": "UD Oliveirense vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
-  "loc": "Simoldes Arena",
-  "sport": "Basquetebol"
  },
  {
   "t": 1800729000000,
