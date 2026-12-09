@@ -9,6 +9,7 @@
    "Ténis de Mesa",
    "Polo Aquático Feminino"
   ],
+  "resultados_Futebol": 10,
   "resultados_Futebol Feminino": 10,
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
@@ -33,23 +34,18 @@
   "live": "none",
   "cronicas": 25,
   "europeia": "Liga Europa",
-  "podcasts_com_video": 758,
-  "podcasts_total": 986,
+  "podcasts_com_video": 778,
+  "podcasts_total": 985,
   "comunidade": 5,
   "jogos_reais": 4,
   "chat": {
    "ok": true,
    "conversas": 3
   },
-  "alertas": [
-   {
-    "mau": true,
-    "texto": "Não consegui ler os resultados de: Futebol. Ficam os anteriores."
-   }
-  ]
+  "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-09T02:08:05Z"
+ "atualizado": "2026-12-09T02:20:29Z"
 }
