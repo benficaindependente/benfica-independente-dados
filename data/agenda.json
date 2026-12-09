@@ -1,10 +1,10 @@
 [
  {
-  "t": 1796763600000,
-  "title": "SL Benfica 'B' vs Almada AC",
-  "detail": "Divisão de Honra Masculina - 1a Fase (M)",
-  "loc": "ESC. QTA. Marrocos",
-  "sport": "Andebol"
+  "t": 1796806800000,
+  "title": "WSE Champions League Women",
+  "detail": "::18h45 declarações com treinador Paulo Almeida e uma atleta ::19h30 treino aberto à Comunicação Social nos primeiros 15 minutos",
+  "loc": "Sala de Imprensa dos Pavilhões e Pavilhão Fidelidade",
+  "sport": "Hóquei em Patins"
  },
  {
   "t": 1796814000000,
@@ -645,16 +645,16 @@
  },
  {
   "t": 1801328400000,
-  "title": "SL Benfica vs C Naval Setubalense",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Batalha AC vs SL Benfica 'B'",
+  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
+  "loc": "MUN. Batalha",
   "sport": "Andebol"
  },
  {
   "t": 1801328400000,
-  "title": "Batalha AC vs SL Benfica 'B'",
-  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
-  "loc": "MUN. Batalha",
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
