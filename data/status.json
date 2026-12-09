@@ -19,7 +19,6 @@
   "resultados_Hóquei em Patins Feminino": 10,
   "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
-  "resultados_Voleibol": 10,
   "resultados_Voleibol Feminino": 10,
   "resultados_Rugby": 10,
   "resultados_Rugby Feminino": 10,
@@ -42,10 +41,15 @@
    "ok": true,
    "conversas": 3
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Voleibol. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-09T11:27:20Z"
+ "atualizado": "2026-12-09T11:47:49Z"
 }
