@@ -1,5 +1,10 @@
 {
  "robo": {
+  "agenda_andebol_feminino": 6,
+  "agenda_andebol_masculino": 5,
+  "agenda_andebol_formacao": 21,
+  "agenda_hoquei": 21,
+  "agenda": 155,
   "sem_resultados": [
    "Ténis de Mesa",
    "Polo Aquático Feminino"
@@ -24,8 +29,8 @@
   "resultados_Futebol_Sub-17": 10,
   "resultados_Futebol_Sub-15": 9,
   "resultados_incoerentes": 0,
-  "classificacoes": 20,
-  "classificacoes_confirmadas": 14,
+  "classificacoes": 19,
+  "classificacoes_confirmadas": 13,
   "live": "none",
   "cronicas": 25,
   "europeia": "Liga Europa",
@@ -37,15 +42,10 @@
    "ok": true,
    "conversas": 3
   },
-  "alertas": [
-   {
-    "mau": true,
-    "texto": "Não consegui ler a agenda no site do clube: a app fica com a agenda anterior."
-   }
-  ]
+  "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-09T10:28:26Z"
+ "atualizado": "2026-12-09T10:42:36Z"
 }
