@@ -21,6 +21,7 @@
   "resultados_Andebol Feminino": 10,
   "resultados_Voleibol": 10,
   "resultados_Voleibol Feminino": 10,
+  "resultados_Rugby": 10,
   "resultados_Rugby Feminino": 10,
   "resultados_Futebol_Equipa B": 10,
   "resultados_Futebol_Sub-23": 10,
@@ -41,15 +42,10 @@
    "ok": true,
    "conversas": 6
   },
-  "alertas": [
-   {
-    "mau": true,
-    "texto": "Não consegui ler os resultados de: Rugby. Ficam os anteriores."
-   }
-  ]
+  "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-09T23:26:28Z"
+ "atualizado": "2026-12-09T23:37:37Z"
 }
