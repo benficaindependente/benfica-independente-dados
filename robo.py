@@ -1707,7 +1707,7 @@ def do_club():
         "competicoes": [team.get("strLeague" + s) for s in ("", "2", "3", "4", "5", "6", "7") if team.get("strLeague" + s)],
         "estadio": venue.get("strVenue") or team.get("strStadium") or "Estádio da Luz",
         "estadioOficial": venue.get("strVenueAlternate", ""),
-        "capacidade": venue.get("intCapacity", ""), "inauguracao": venue.get("intFormedYear", ""),
+        "capacidade": "68100",  # lotação oficial atual (a fonte tinha um número antigo) "inauguracao": venue.get("intFormedYear", ""),
         "local": venue.get("strLocation", ""), "mapa": venue.get("strMap", ""),
         "estadioFoto": venue.get("strThumb", ""), "estadioTexto": stadium_text or (venue.get("strDescriptionEN") or ""),
         "site": team.get("strWebsite", ""), "facebook": team.get("strFacebook", ""),
