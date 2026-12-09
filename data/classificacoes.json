@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "sábado 05 dezembro|Santa Clara|SL Benfica",
   "j": 13,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-08T20:04:43Z"
  },
@@ -1851,11 +1853,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "j": 8,
   "ok": true,
   "u": "sábado 28 novembro|Eléctrico FC|SL Benfica",
-  "n": 8,
-  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "verificado": "2026-12-06T22:53:36Z",
   "at": "2026-12-06T22:53:36Z"
  },
