@@ -21,13 +21,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1796848200000,
-  "title": "SL Benfica vs Vitória FC",
-  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 16 (M)",
-  "loc": "Benfica Campus (campo 7)",
-  "sport": "Futebol"
- },
- {
   "t": 1796931000000,
   "title": "HC Liceo vs SL Benfica",
   "detail": "WSE Champions League Men | 26/27 - Jornada 2 (M)",
@@ -1020,6 +1013,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1807358400000,
+  "title": "FC Famalicão vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 29 (M)",
+  "loc": "Estádio Municipal de Famalicão",
+  "sport": "Futebol"
  },
  {
   "t": 1807389000000,
