@@ -1,5 +1,639 @@
 [
  {
+  "id": "401915491",
+  "t": 1796932800000,
+  "comp": "Liga Europa",
+  "home": "Benfica",
+  "away": "OFI Crete",
+  "hs": 6,
+  "as": 1,
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+  "venue": "Estádio da Luz",
+  "goals": [
+   {
+    "min": "6'",
+    "who": "Vangelis Pavlidis",
+    "team": "Benfica",
+    "how": "Goal"
+   },
+   {
+    "min": "12'",
+    "who": "Claudio Echeverri",
+    "team": "Benfica",
+    "how": "Goal"
+   },
+   {
+    "min": "29'",
+    "who": "Alexander Bah",
+    "team": "Benfica",
+    "how": "Goal"
+   },
+   {
+    "min": "49'",
+    "who": "Fredrik Aursnes",
+    "team": "Benfica",
+    "how": "Goal"
+   },
+   {
+    "min": "52'",
+    "who": "Andreas Schjelderup",
+    "team": "Benfica",
+    "how": "Goal"
+   },
+   {
+    "min": "66'",
+    "who": "Taxiarchis Fountas",
+    "team": "OFI Crete",
+    "how": "Goal"
+   },
+   {
+    "min": "82'",
+    "who": "Dodi Lukébakio",
+    "team": "Benfica",
+    "how": "Goal"
+   }
+  ],
+  "events": [
+   {
+    "min": "6'",
+    "k": "golo",
+    "who": "Vangelis Pavlidis",
+    "side": "h"
+   },
+   {
+    "min": "12'",
+    "k": "golo",
+    "who": "Claudio Echeverri",
+    "side": "h",
+    "ast": "Andreas Schjelderup"
+   },
+   {
+    "min": "29'",
+    "k": "golo",
+    "who": "Alexander Bah",
+    "side": "h",
+    "ast": "Gianluca Prestianni"
+   },
+   {
+    "min": "30'",
+    "k": "troca",
+    "who": "Daniel Banjaqui",
+    "side": "h",
+    "out": "Alexander Bah"
+   },
+   {
+    "min": "32'",
+    "k": "amarelo",
+    "who": "Zisis Karachalios",
+    "side": "a"
+   },
+   {
+    "min": "45'",
+    "k": "troca",
+    "who": "Giannis Apostolakis",
+    "side": "a",
+    "out": "Zisis Karachalios"
+   },
+   {
+    "min": "45'",
+    "k": "troca",
+    "who": "Giannis Theodosoulakis",
+    "side": "a",
+    "out": "Aitor Cantalapiedra"
+   },
+   {
+    "min": "49'",
+    "k": "golo",
+    "who": "Fredrik Aursnes",
+    "side": "h"
+   },
+   {
+    "min": "52'",
+    "k": "golo",
+    "who": "Andreas Schjelderup",
+    "side": "h",
+    "ast": "João Palhinha"
+   },
+   {
+    "min": "60'",
+    "k": "troca",
+    "who": "Georgiy Sudakov",
+    "side": "h",
+    "out": "Claudio Echeverri"
+   },
+   {
+    "min": "60'",
+    "k": "troca",
+    "who": "Anísio Cabral",
+    "side": "h",
+    "out": "Vangelis Pavlidis"
+   },
+   {
+    "min": "61'",
+    "k": "troca",
+    "who": "Dodi Lukébakio",
+    "side": "h",
+    "out": "Gianluca Prestianni"
+   },
+   {
+    "min": "66'",
+    "k": "golo",
+    "who": "Taxiarchis Fountas",
+    "side": "a",
+    "ast": "Nicolaos Athanasiou"
+   },
+   {
+    "min": "73'",
+    "k": "troca",
+    "who": "Souffian El Karouani",
+    "side": "h",
+    "out": "Samuel Dahl"
+   },
+   {
+    "min": "73'",
+    "k": "troca",
+    "who": "Giorgos Kanellopoulos",
+    "side": "a",
+    "out": "Thiago Thomas Nuss"
+   },
+   {
+    "min": "82'",
+    "k": "golo",
+    "who": "Dodi Lukébakio",
+    "side": "h",
+    "ast": "Anísio Cabral"
+   },
+   {
+    "min": "83'",
+    "k": "troca",
+    "who": "Aaron Leya Iseka",
+    "side": "a",
+    "out": "Taxiarchis Fountas"
+   },
+   {
+    "min": "85'",
+    "k": "amarelo",
+    "who": "Anísio Cabral",
+    "side": "h"
+   }
+  ],
+  "stats": [
+   {
+    "n": "Posse de bola (%)",
+    "h": "67.4",
+    "a": "32.6"
+   },
+   {
+    "n": "Remates",
+    "h": "25",
+    "a": "4"
+   },
+   {
+    "n": "Remates à baliza",
+    "h": "14",
+    "a": "2"
+   },
+   {
+    "n": "Cantos",
+    "h": "3",
+    "a": "1"
+   },
+   {
+    "n": "Faltas",
+    "h": "16",
+    "a": "6"
+   },
+   {
+    "n": "Foras de jogo",
+    "h": "2",
+    "a": "1"
+   },
+   {
+    "n": "Defesas",
+    "h": "1",
+    "a": "7"
+   },
+   {
+    "n": "Cartões amarelos",
+    "h": "1",
+    "a": "1"
+   },
+   {
+    "n": "Cartões vermelhos",
+    "h": "0",
+    "a": "0"
+   },
+   {
+    "n": "Passes",
+    "h": "749",
+    "a": "359"
+   },
+   {
+    "n": "Passes certos",
+    "h": "694",
+    "a": "293"
+   },
+   {
+    "n": "Desarmes",
+    "h": "13",
+    "a": "24"
+   },
+   {
+    "n": "Interceções",
+    "h": "10",
+    "a": "7"
+   }
+  ],
+  "lineups": [
+   {
+    "side": "h",
+    "formation": "4-2-3-1",
+    "players": [
+     {
+      "n": "Anatoliy Trubin",
+      "no": "1",
+      "pos": "G",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Tomás Araújo",
+      "no": "44",
+      "pos": "CD-L",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Alessandro Circati",
+      "no": "3",
+      "pos": "CD-R",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Samuel Dahl",
+      "no": "26",
+      "pos": "LB",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Alexander Bah",
+      "no": "6",
+      "pos": "RB",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Claudio Echeverri",
+      "no": "30",
+      "pos": "AM",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "João Palhinha",
+      "no": "36",
+      "pos": "LM",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Fredrik Aursnes",
+      "no": "8",
+      "pos": "RM",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Vangelis Pavlidis",
+      "no": "14",
+      "pos": "F",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Gianluca Prestianni",
+      "no": "25",
+      "pos": "AM-L",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Andreas Schjelderup",
+      "no": "21",
+      "pos": "AM-R",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Rafa Silva",
+      "no": "27",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Daniel Banjaqui",
+      "no": "58",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Tiago Dias Freitas",
+      "no": "88",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Georgiy Sudakov",
+      "no": "10",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Enzo Barrenechea",
+      "no": "5",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Anísio Cabral",
+      "no": "72",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "João Fonseca",
+      "no": "55",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Samuel Soares",
+      "no": "24",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Dodi Lukébakio",
+      "no": "11",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Manu Silva",
+      "no": "16",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Jakub Kaminski",
+      "no": "13",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Souffian El Karouani",
+      "no": "34",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     }
+    ]
+   },
+   {
+    "side": "a",
+    "formation": "3-4-2-1",
+    "players": [
+     {
+      "n": "Nikos Christogeorgos",
+      "no": "31",
+      "pos": "G",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Christos Shelis",
+      "no": "16",
+      "pos": "CD",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Kresimir Krizmanic",
+      "no": "2",
+      "pos": "CD-L",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Zisis Karachalios",
+      "no": "6",
+      "pos": "CD-R",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Andreas Bouchalakis",
+      "no": "41",
+      "pos": "CM-L",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Thanasis Androutsos",
+      "no": "14",
+      "pos": "CM-R",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Nicolaos Athanasiou",
+      "no": "3",
+      "pos": "LM",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Konstantinos Kostoulas",
+      "no": "5",
+      "pos": "RM",
+      "s": true,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Taxiarchis Fountas",
+      "no": "11",
+      "pos": "F",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Thiago Thomas Nuss",
+      "no": "18",
+      "pos": "CF-L",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Aitor Cantalapiedra",
+      "no": "10",
+      "pos": "CF-R",
+      "s": true,
+      "in": false,
+      "out": true
+     },
+     {
+      "n": "Aaron Leya Iseka",
+      "no": "9",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Thanasis Sitmalidis",
+      "no": "71",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Pavlos Kainourgiakis",
+      "no": "90",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Panagiotis Katsikas",
+      "no": "13",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Kenan Kodro",
+      "no": "19",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Georgios Kozyrakis",
+      "no": "82",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Giorgos Kanellopoulos",
+      "no": "8",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Giannis Theodosoulakis",
+      "no": "46",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Klidman Lilo",
+      "no": "1",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Giannis Apostolakis",
+      "no": "21",
+      "pos": "SUB",
+      "s": false,
+      "in": true,
+      "out": false
+     },
+     {
+      "n": "Thiago Romano",
+      "no": "30",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     },
+     {
+      "n": "Dimitris Nikolaou",
+      "no": "43",
+      "pos": "SUB",
+      "s": false,
+      "in": false,
+      "out": false
+     }
+    ]
+   }
+  ],
+  "title": "",
+  "text": "",
+  "agent": false,
+  "v": 2,
+  "video": ""
+ },
+ {
   "id": "401885379",
   "t": 1796484600000,
   "comp": "Liga Portugal",
