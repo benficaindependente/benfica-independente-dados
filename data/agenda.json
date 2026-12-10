@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796931000000,
-  "title": "HC Liceo vs SL Benfica",
-  "detail": "WSE Champions League Men | 26/27 - Jornada 2 (M)",
-  "loc": "Palácio dos Desportos de Riazor",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1796932800000,
   "title": "SL Benfica vs OFI Crete FC",
   "detail": "Liga Europa UEFA 26/27 - Jornada 6 (M)",
@@ -1005,6 +998,13 @@
   "title": "FC Famalicão vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 29 (M)",
   "loc": "Estádio Municipal de Famalicão",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1807358400000,
+  "title": "SL Benfica B vs FC Penafiel",
+  "detail": "Segunda Liga 26/27 - Jornada 29 (M)",
+  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
