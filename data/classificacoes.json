@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "sábado 05 dezembro|Santa Clara|SL Benfica",
   "j": 13,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-08T20:04:43Z"
  },
@@ -348,11 +350,11 @@
    ]
   ],
   "src": "clube",
+  "n": 14,
+  "ult": "sábado 05 dezembro|Sporting Clube Farense|SL Benfica",
   "j": 14,
   "ok": true,
   "u": "sábado 05 dezembro|Sporting Clube Farense|SL Benfica",
-  "n": 14,
-  "ult": "sábado 05 dezembro|Sporting Clube Farense|SL Benfica",
   "verificado": "2026-12-05T20:13:53Z",
   "at": "2026-12-06T17:23:39Z"
  },
@@ -741,8 +743,6 @@
    ]
   ],
   "src": "clube",
-  "n": 5,
-  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
   "j": 16,
   "ok": null,
   "u": null,
@@ -1976,11 +1976,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-08T22:34:19Z",
   "at": "2026-12-08T22:34:19Z"
  },
