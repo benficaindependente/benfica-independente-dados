@@ -56,6 +56,13 @@
   "sport": "Voleibol"
  },
  {
+  "t": 1797087600000,
+  "title": "Almada AC vs SL Benfica",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "Adelino Moura",
+  "sport": "Andebol"
+ },
+ {
   "t": 1797091200000,
   "title": "SRBU Parchalense vs SL Benfica",
   "detail": "Taça de Portugal Feminina | 26/27 - Fase 3 Jornada (F)",
@@ -497,6 +504,13 @@
   "sport": "Andebol"
  },
  {
+  "t": 1800118800000,
+  "title": "SL Benfica vs CF OS Belenenses / Esfera AM",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
+  "sport": "Andebol"
+ },
+ {
   "t": 1800194400000,
   "title": "SL Benfica vs Madeira SAD",
   "detail": "Campeonato Nacional Feminino - Jornada 14 (F)",
@@ -532,11 +546,25 @@
   "sport": "Hóquei em Patins"
  },
  {
+  "t": 1800662400000,
+  "title": "ARC Alpendorada vs SL Benfica",
+  "detail": "Taça de Portugal Feminina - Jornada 1 (F)",
+  "loc": "PAV. Alpendorada",
+  "sport": "Andebol"
+ },
+ {
   "t": 1800716400000,
   "title": "UD Oliveirense vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
   "loc": "Simoldes Arena",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1800718200000,
+  "title": "CCR Alto Moinho vs SL Benfica",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "MUN. Alto Moinho",
+  "sport": "Andebol"
  },
  {
   "t": 1800729000000,
@@ -592,6 +620,13 @@
   "title": "Batalha AC vs SL Benfica 'B'",
   "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
   "loc": "MUN. Batalha",
+  "sport": "Andebol"
+ },
+ {
+  "t": 1801328400000,
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
