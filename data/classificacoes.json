@@ -475,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "quarta-feira 09 dezembro|SL Benfica|Vitória FC",
   "j": 16,
   "ok": null,
   "u": null,
@@ -2270,11 +2272,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "terça-feira 08 dezembro|SC Coimbrões|SL Benfica",
   "j": 10,
   "ok": true,
   "u": "terça-feira 08 dezembro|SC Coimbrões|SL Benfica",
+  "n": 10,
+  "ult": "terça-feira 08 dezembro|SC Coimbrões|SL Benfica",
   "verificado": "2026-12-08T19:54:25Z",
   "at": "2026-12-08T19:54:25Z"
  },
