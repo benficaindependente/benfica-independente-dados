@@ -628,6 +628,128 @@
  },
  {
   "s": "Futebol",
+  "k": "Sub-17",
+  "c": "Campeonato Nacional Futebol Sub-17 2.ª Divisão Apuramento de campeão",
+  "t": [
+   [
+    1,
+    "FC Porto B",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    "SL Benfica B",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    "Gil Vicente",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    "UD Leiria",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    "SC Braga B",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    "Tondela",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    "Belenenses",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    8,
+    "Académica de Santarém",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    9,
+    "Representante RAA",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    9,
+    "Representante RAM",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "src": "clube",
+  "j": 0,
+  "ok": null,
+  "u": null,
+  "at": "2026-12-10T09:23:49Z"
+ },
+ {
+  "s": "Futebol",
   "k": "Sub-15",
   "c": "Campeonato Nacional Futebol Sub-15 1.ª fase | Série Sul",
   "t": [
@@ -743,6 +865,8 @@
    ]
   ],
   "src": "clube",
+  "n": 5,
+  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
   "j": 16,
   "ok": null,
   "u": null,
@@ -1976,11 +2100,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-08T22:34:19Z",
   "at": "2026-12-08T22:34:19Z"
  },
