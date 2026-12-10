@@ -49,13 +49,6 @@
   "sport": "Andebol"
  },
  {
-  "t": 1797091200000,
-  "title": "SRBU Parchalense vs SL Benfica",
-  "detail": "Taça de Portugal Feminina | 26/27 - Fase 3 Jornada (F)",
-  "loc": "Pavilhão Escola Eb 2/3 Parchal",
-  "sport": "Futsal"
- },
- {
   "t": 1797093000000,
   "title": "SL Benfica vs Sport Rugby Porto",
   "detail": "Campeonato Nacional de Rugby Feminino | 26/27 - Jornada 7 (F)",
@@ -68,6 +61,13 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1797098400000,
+  "title": "SRBU Parchalense vs SL Benfica",
+  "detail": "Taça de Portugal Feminina | 26/27 - Fase 3 Jornada (F)",
+  "loc": "Pavilhão Escola Eb 2/3 Parchal",
+  "sport": "Futsal"
  },
  {
   "t": 1797098400000,

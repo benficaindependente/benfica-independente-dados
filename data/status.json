@@ -40,12 +40,12 @@
   "jogos_reais": 5,
   "chat": {
    "ok": true,
-   "conversas": 10
+   "conversas": 12
   },
   "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-10T22:37:11Z"
+ "atualizado": "2026-12-10T23:17:45Z"
 }
