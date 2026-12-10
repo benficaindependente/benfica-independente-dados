@@ -1,6 +1,16 @@
 [
  {
   "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "SL Benfica",
+  "a": "OFI Crete FC",
+  "hg": 6,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 10 dezembro"
+ },
+ {
+  "s": "Futebol",
   "c": "Liga Portugal 26/27",
   "h": "CD Nacional",
   "a": "SL Benfica",
@@ -88,16 +98,6 @@
   "ag": 2,
   "v": "Estádio de Sao Miguel",
   "d": "segunda-feira 26 outubro"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Europa UEFA 26/27",
-  "h": "Omonia FC",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 4,
-  "v": "Estádio GSP",
-  "d": "quinta-feira 22 outubro"
  },
  {
   "s": "Futebol Feminino",
