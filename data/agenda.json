@@ -49,13 +49,6 @@
   "sport": "Andebol"
  },
  {
-  "t": 1797091200000,
-  "title": "SRBU Parchalense vs SL Benfica",
-  "detail": "Taça de Portugal Feminina | 26/27 - Fase 3 Jornada (F)",
-  "loc": "Pavilhão Escola Eb 2/3 Parchal",
-  "sport": "Futsal"
- },
- {
   "t": 1797093000000,
   "title": "SL Benfica vs Sport Rugby Porto",
   "detail": "Campeonato Nacional de Rugby Feminino | 26/27 - Jornada 7 (F)",
@@ -68,6 +61,13 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1797098400000,
+  "title": "SRBU Parchalense vs SL Benfica",
+  "detail": "Taça de Portugal Feminina | 26/27 - Fase 3 Jornada (F)",
+  "loc": "Pavilhão Escola Eb 2/3 Parchal",
+  "sport": "Futsal"
  },
  {
   "t": 1797098400000,
@@ -144,6 +144,13 @@
   "title": "SL Benfica vs SC Braga",
   "detail": "Liga Portugal 26/27 - Jornada 14 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1797343200000,
+  "title": "SL Benfica vs Portimonense",
+  "detail": "Liga Next Gen | 26/27 - Jornada 15 (M)",
+  "loc": "Benfica Campus (campo 1)",
   "sport": "Futebol"
  },
  {
@@ -312,6 +319,13 @@
   "title": "Rio Ave FC vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 15 (M)",
   "loc": "Estádio dos Arcos",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1797951600000,
+  "title": "Gil Vicente FC vs SL Benfica",
+  "detail": "Liga Next Gen | 26/27 - Jornada 16 (M)",
+  "loc": "Centro Treinos Adelino Ribeiro Novo",
   "sport": "Futebol"
  },
  {
@@ -994,25 +1008,11 @@
   "sport": "Futebol"
  },
  {
-  "t": 1807358400000,
-  "title": "SL Benfica B vs FC Penafiel",
-  "detail": "Segunda Liga 26/27 - Jornada 29 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1807389000000,
   "title": "AJ Viana vs SL Benfica",
   "detail": "Campeonato Nacional Masculino - Jornada 19 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1807963200000,
-  "title": "SL Benfica vs CD Nacional",
-  "detail": "Liga Portugal 26/27 - Jornada 30 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
  },
  {
   "t": 1807970400000,
