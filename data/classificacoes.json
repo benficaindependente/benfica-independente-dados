@@ -743,8 +743,6 @@
    ]
   ],
   "src": "clube",
-  "n": 5,
-  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
   "j": 16,
   "ok": null,
   "u": null,
@@ -1706,11 +1704,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|CD Fiães|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|CD Fiães|SL Benfica",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|CD Fiães|SL Benfica",
   "verificado": "2026-12-09T10:54:19Z",
   "at": "2026-12-09T10:54:19Z"
  },
@@ -1853,11 +1851,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 8,
-  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "j": 8,
   "ok": true,
   "u": "sábado 28 novembro|Eléctrico FC|SL Benfica",
+  "n": 8,
+  "ult": "sábado 28 novembro|Eléctrico FC|SL Benfica",
   "verificado": "2026-12-06T22:53:36Z",
   "at": "2026-12-06T22:53:36Z"
  },
@@ -2125,11 +2123,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "j": 9,
   "ok": true,
   "u": "sábado 05 dezembro|SC Braga|SL Benfica",
+  "n": 9,
+  "ult": "sábado 05 dezembro|SC Braga|SL Benfica",
   "verificado": "2026-12-05T20:43:52Z",
   "at": "2026-12-06T12:03:58Z"
  },
