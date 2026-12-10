@@ -31,7 +31,7 @@
   "resultados_incoerentes": 0,
   "classificacoes": 21,
   "classificacoes_confirmadas": 14,
-  "live": "none",
+  "live": "upcoming",
   "cronicas": 25,
   "europeia": "Liga Europa",
   "podcasts_com_video": 780,
@@ -47,5 +47,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-10T15:47:10Z"
+ "atualizado": "2026-12-10T15:57:15Z"
 }
