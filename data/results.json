@@ -1494,17 +1494,6 @@
  {
   "s": "Futebol",
   "c": "Liga Next Gen | 26/27",
-  "h": "Estoril Praia",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 0,
-  "v": "",
-  "d": "",
-  "k": "Sub-23"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Next Gen | 26/27",
   "h": "SL Benfica",
   "a": "SC Farense",
   "hg": 2,
@@ -1577,6 +1566,17 @@
   "ag": 2,
   "v": "Estádio Municipal Pombal",
   "d": "segunda-feira 14 setembro",
+  "k": "Sub-23"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Next Gen | 26/27",
+  "h": "SL Benfica",
+  "a": "FC Vizela",
+  "hg": 0,
+  "ag": 1,
+  "v": "Benfica Campus (campo 1)",
+  "d": "quarta-feira 09 setembro",
   "k": "Sub-23"
  },
  {
