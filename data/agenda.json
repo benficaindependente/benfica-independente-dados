@@ -218,6 +218,13 @@
  },
  {
   "t": 1797696000000,
+  "title": "SCU Torreense vs SL Benfica",
+  "detail": "Taça da Liga Feminina de Futsal | 26/27 - Fase 2 Jornada (F)",
+  "loc": "Pavilhão Desportivo do Externato de Penafirme",
+  "sport": "Futsal"
+ },
+ {
+  "t": 1797696000000,
   "title": "Valença HC vs SL Benfica",
   "detail": "Taça de Portugal Masculina | 26/27 - round (M)",
   "loc": "Pavilhão Municipal de Valença",
@@ -999,13 +1006,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1807358400000,
-  "title": "FC Famalicão vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 29 (M)",
-  "loc": "Estádio Municipal de Famalicão",
-  "sport": "Futebol"
  },
  {
   "t": 1807389000000,
