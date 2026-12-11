@@ -196,6 +196,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1797678000000,
+  "title": "SL Benfica vs Santa Clara SAD",
+  "detail": "Campeonato Sub-19 26/27 - Jornada 16 (M)",
+  "loc": "Benfica Campus (campo 1)",
+  "sport": "Futebol"
+ },
+ {
   "t": 1797688800000,
   "title": "GD Direito vs SL Benfica",
   "detail": "Super XV | 26/27 - Jornada 8 (M)",
@@ -264,13 +271,6 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 6 (F)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1797764400000,
-  "title": "SL Benfica vs Santa Clara SAD",
-  "detail": "Campeonato Sub-19 26/27 - Grupo South Jornada 16 (M)",
-  "loc": "",
-  "sport": "Futebol"
  },
  {
   "t": 1797778800000,
