@@ -693,6 +693,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1801591200000,
+  "title": "SL Benfica vs Slavia Praga",
+  "detail": "UEFA Liga Jovem 26/27 - 16 avos (M)",
+  "loc": "Benfica Campus",
+  "sport": "Futebol"
+ },
+ {
   "t": 1801684800000,
   "title": "SL Benfica vs Alavarium",
   "detail": "Campeonato Nacional Feminino - Jornada 16 (F)",
@@ -991,13 +998,6 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "AFS vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
