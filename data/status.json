@@ -11,7 +11,6 @@
   ],
   "resultados_Futebol": 10,
   "resultados_Futebol Feminino": 10,
-  "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
   "resultados_Futsal": 10,
   "resultados_Futsal Feminino": 10,
@@ -40,12 +39,17 @@
   "jogos_reais": 5,
   "chat": {
    "ok": true,
-   "conversas": 13
+   "conversas": 14
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Basquetebol. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-11T08:16:43Z"
+ "atualizado": "2026-12-11T09:09:14Z"
 }
