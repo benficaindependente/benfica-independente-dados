@@ -4,8 +4,7 @@
   "agenda_andebol_masculino": 5,
   "agenda_andebol_formacao": 21,
   "agenda_hoquei": 21,
-  "agenda_basquetebol": 1,
-  "agenda": 152,
+  "agenda": 151,
   "sem_resultados": [
    "Ténis de Mesa",
    "Polo Aquático Feminino"
@@ -48,5 +47,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-12T20:18:00Z"
+ "atualizado": "2026-12-12T20:26:55Z"
 }
