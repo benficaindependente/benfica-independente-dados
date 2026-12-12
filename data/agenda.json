@@ -7,13 +7,6 @@
   "sport": "Museu Benfica – Cosme Damião"
  },
  {
-  "t": 1797073200000,
-  "title": "SL Benfica vs CD Mafra",
-  "detail": "Campeonato Sub-19 26/27 - Jornada 15 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1797087600000,
   "title": "SL Benfica vs Casa do Povo de Serpa",
   "detail": "Campeonato Nacional de Ténis de Mesa, Div. Honra | 26/27 - Jornada 8 (M)",
@@ -991,6 +984,13 @@
   "title": "FC Alverca vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
   "loc": "Complexo Desportivo FC Alverca",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1805630400000,
+  "title": "SL Benfica B vs SC Farense",
+  "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
+  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
