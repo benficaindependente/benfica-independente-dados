@@ -1284,9 +1284,8 @@
   "ult": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
   "j": 15,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
-  "verificado": "2026-12-06T23:02:47Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-06T23:02:47Z"
  },
  {
