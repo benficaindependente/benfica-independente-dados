@@ -201,6 +201,16 @@
  },
  {
   "s": "Basquetebol",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "Vitória SC",
+  "hg": 87,
+  "ag": 72,
+  "v": "Pavilhão Fidelidade",
+  "d": "sábado 12 dezembro"
+ },
+ {
+  "s": "Basquetebol",
   "c": "Fiba Europe Cup | 26/27",
   "h": "BC Prievidza",
   "a": "SL Benfica",
@@ -288,16 +298,6 @@
   "ag": 86,
   "v": "Pavilhão Desportivo da Boavista",
   "d": "sábado 31 outubro"
- },
- {
-  "s": "Basquetebol",
-  "c": "Fiba Europe Cup | 26/27",
-  "h": "Lions de Geneve",
-  "a": "SL Benfica",
-  "hg": 93,
-  "ag": 90,
-  "v": "Centre Sportif de la Queue-d'Arve",
-  "d": "quarta-feira 28 outubro"
  },
  {
   "s": "Basquetebol Feminino",
@@ -1001,6 +1001,16 @@
  },
  {
   "s": "Voleibol",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "CA Madalena",
+  "hg": 3,
+  "ag": 0,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "sábado 12 dezembro"
+ },
+ {
+  "s": "Voleibol",
   "c": "CEV Volleyball Cup | 26/27",
   "h": "TSV Raiffeisen Hartberg",
   "a": "SL Benfica",
@@ -1088,16 +1098,6 @@
   "ag": 0,
   "v": "Pavilhão Fidelidade",
   "d": "sábado 31 outubro"
- },
- {
-  "s": "Voleibol",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "SL Benfica",
-  "a": "AA São Mamede",
-  "hg": 3,
-  "ag": 0,
-  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "d": "sábado 24 outubro"
  },
  {
   "s": "Voleibol Feminino",

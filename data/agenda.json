@@ -23,8 +23,8 @@
  {
   "t": 1797094800000,
   "title": "SL Benfica vs Vitória SC",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
-  "loc": "Pavilhão Fidelidade",
+  "detail": "Liga Betclic Masculina (M)",
+  "loc": "Pavilhão Fidelidade ,Lisboa",
   "sport": "Basquetebol"
  },
  {
@@ -984,6 +984,13 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1806753600000,
+  "title": "AFS vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
+  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
