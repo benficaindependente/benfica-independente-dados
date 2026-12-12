@@ -280,6 +280,13 @@
   "sport": "Hóquei em Patins"
  },
  {
+  "t": 1797764400000,
+  "title": "AA Santarém vs SL Benfica",
+  "detail": "Campeonato Nacional de Iniciados Sub 15 | 26/27 - Jornada 11 (M)",
+  "loc": "Campo Escola Superior Agrária",
+  "sport": "Futebol"
+ },
+ {
   "t": 1797778800000,
   "title": "SL Benfica vs PV Colégio Efanor",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 13 (F)",
@@ -984,13 +991,6 @@
   "title": "FC Alverca vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
   "loc": "Complexo Desportivo FC Alverca",
-  "sport": "Futebol"
- },
- {
-  "t": 1805630400000,
-  "title": "SL Benfica B vs SC Farense",
-  "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
-  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
