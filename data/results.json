@@ -1581,6 +1581,17 @@
  },
  {
   "s": "Futebol",
+  "c": "Campeonato Sub-19 26/27",
+  "h": "SL Benfica",
+  "a": "CD Mafra",
+  "hg": 2,
+  "ag": 3,
+  "v": "Benfica Campus",
+  "d": "sábado 12 dezembro",
+  "k": "Sub-19"
+ },
+ {
+  "s": "Futebol",
   "c": "UEFA Liga Jovem 26/27",
   "h": "SL Benfica",
   "a": "GNK Dinamo",
@@ -1676,17 +1687,6 @@
   "ag": 0,
   "v": "Benfica Campus",
   "d": "quarta-feira 28 outubro",
-  "k": "Sub-19"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Sub-19 26/27",
-  "h": "Casa Pia AC",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 0,
-  "v": "Estádio Pina Manique (Campo 3)",
-  "d": "sábado 24 outubro",
   "k": "Sub-19"
  },
  {
