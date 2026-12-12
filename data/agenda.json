@@ -14,13 +14,6 @@
   "sport": "Ténis de Mesa"
  },
  {
-  "t": 1797098400000,
-  "title": "GDRAR REMAX Évora vs SL Benfica",
-  "detail": "Liga Betclic Feminina 13 DEZ 2026 (F)",
-  "loc": "Pavilhão Municipal Montemor o Novo ,Montemor o Novo",
-  "sport": "Basquetebol"
- },
- {
   "t": 1797102000000,
   "title": "SL Benfica vs ABC de Braga /OBO Bettermann",
   "detail": "Campeonato Nacional Feminino - 1a fase (F)",
@@ -1005,6 +998,13 @@
   "title": "SL Benfica vs CD Nacional",
   "detail": "Liga Portugal 26/27 - Jornada 30 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1807963200000,
+  "title": "Lusitania FC Lourosa vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 30 (M)",
+  "loc": "Estádio do Lusitânia FC",
   "sport": "Futebol"
  },
  {
