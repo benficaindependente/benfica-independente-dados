@@ -189,6 +189,20 @@
   "sport": "Futebol"
  },
  {
+  "t": 1797616800000,
+  "title": "Estoril Praia vs SL Benfica",
+  "detail": "Liga Next Gen | 26/27 - Jornada 12 (M)",
+  "loc": "Estádio António Coimbra da Mota",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1797678000000,
+  "title": "SL Benfica vs Real SC",
+  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 18 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
+ },
+ {
   "t": 1797678000000,
   "title": "SL Benfica vs Santa Clara SAD",
   "detail": "Campeonato Sub-19 26/27 - Jornada 16 (M)",
@@ -977,20 +991,6 @@
   "title": "SL Benfica B vs SC Farense",
   "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
   "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "SL Benfica vs CF Estrela Amadora",
-  "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "AFS vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
