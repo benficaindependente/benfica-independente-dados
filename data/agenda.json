@@ -1,12 +1,5 @@
 [
  {
-  "t": 1796985000000,
-  "title": "Estás On?",
-  "detail": "Visitas ao Museu e Rádio (E scolas e Universidades) no âmbito do 1º Aniversário da Benfica FM às 10h30 e 15h30 marcação prévia obrigatória | mais informações em slbenfica.pt",
-  "loc": "Museu Benfica e Benfica FM",
-  "sport": "Museu Benfica – Cosme Damião"
- },
- {
   "t": 1797071400000,
   "title": "A Rádio Vista Por Dentro",
   "detail": "Visitas ao Museu e Rádio (p úblico geral ) no âmbito do 1.º Aniversário da Benfica FM marcação prévia obrigatória | mais informações em slbenfica.pt às 10h30 e 15h30",
@@ -617,16 +610,16 @@
  },
  {
   "t": 1801328400000,
-  "title": "SL Benfica vs C Naval Setubalense",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Batalha AC vs SL Benfica 'B'",
+  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
+  "loc": "MUN. Batalha",
   "sport": "Andebol"
  },
  {
   "t": 1801328400000,
-  "title": "Batalha AC vs SL Benfica 'B'",
-  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
-  "loc": "MUN. Batalha",
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
