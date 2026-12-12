@@ -15,9 +15,9 @@
  },
  {
   "t": 1797098400000,
-  "title": "GDRAR vs SL Benfica",
-  "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 11 (F)",
-  "loc": "Pavilhão Municipal Montemor-o-Novo",
+  "title": "GDRAR REMAX Évora vs SL Benfica",
+  "detail": "Liga Betclic Feminina 13 DEZ 2026 (F)",
+  "loc": "Pavilhão Municipal Montemor o Novo ,Montemor o Novo",
   "sport": "Basquetebol"
  },
  {
@@ -999,6 +999,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 19 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1807963200000,
+  "title": "SL Benfica vs CD Nacional",
+  "detail": "Liga Portugal 26/27 - Jornada 30 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
  },
  {
   "t": 1807970400000,

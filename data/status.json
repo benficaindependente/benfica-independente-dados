@@ -4,7 +4,8 @@
   "agenda_andebol_masculino": 5,
   "agenda_andebol_formacao": 21,
   "agenda_hoquei": 21,
-  "agenda": 151,
+  "agenda_basquetebol": 1,
+  "agenda": 152,
   "sem_resultados": [
    "Ténis de Mesa",
    "Polo Aquático Feminino"
@@ -30,7 +31,7 @@
   "resultados_Futebol_Sub-15": 9,
   "resultados_incoerentes": 0,
   "classificacoes": 21,
-  "classificacoes_confirmadas": 11,
+  "classificacoes_confirmadas": 12,
   "live": "none",
   "cronicas": 26,
   "europeia": "Liga Europa",
@@ -47,5 +48,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-12T20:26:55Z"
+ "atualizado": "2026-12-12T20:36:23Z"
 }
