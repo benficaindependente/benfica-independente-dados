@@ -501,6 +501,16 @@
  },
  {
   "s": "Futsal Feminino",
+  "c": "Taça de Portugal Feminina | 26/27",
+  "h": "SRBU Parchalense",
+  "a": "SL Benfica",
+  "hg": 2,
+  "ag": 13,
+  "v": "Pavilhão Escola Eb 2/3 Parchal",
+  "d": "sábado 12 dezembro"
+ },
+ {
+  "s": "Futsal Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SCU Torreense",
   "a": "SL Benfica",
@@ -588,16 +598,6 @@
   "ag": 1,
   "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "d": "sábado 17 outubro"
- },
- {
-  "s": "Futsal Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "Leões de Porto Salvo",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 1,
-  "v": "Pavilhão Do Leões Porto Salvo",
-  "d": "sábado 26 setembro"
  },
  {
   "s": "Hóquei em Patins",
