@@ -14,13 +14,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1797177600000,
-  "title": "SL Benfica vs CR Setúbal",
-  "detail": "Super XV | 26/27 - Jornada 7 (M)",
-  "loc": "EUL | Estádio de Honra",
-  "sport": "Rugby"
- },
- {
   "t": 1797190200000,
   "title": "SL Benfica vs SC Braga",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
@@ -1005,6 +998,13 @@
   "title": "SL Benfica vs Rio Ave FC",
   "detail": "Liga Portugal 26/27 - Jornada 32 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1809172800000,
+  "title": "SL Benfica B vs CD Tondela",
+  "detail": "Segunda Liga 26/27 - Jornada 32 (M)",
+  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
