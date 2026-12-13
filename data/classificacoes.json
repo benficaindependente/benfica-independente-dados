@@ -1479,13 +1479,13 @@
    [
     2,
     "A Stuart HC Massamá",
-    9,
+    12,
+    5,
     4,
-    3,
     0,
     1,
-    20,
-    9
+    23,
+    10
    ],
    [
     3,
@@ -1513,12 +1513,12 @@
     5,
     "Parede FC",
     3,
-    4,
+    5,
     1,
     0,
-    3,
-    5,
-    14
+    4,
+    6,
+    17
    ],
    [
     6,
@@ -1537,10 +1537,9 @@
   "ult": "2026-12-06 19:00|SL Benfica|A Stuart HC Massamá",
   "j": 4,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-06 19:00|SL Benfica|A Stuart HC Massamá",
-  "verificado": "2026-12-06T20:23:58Z",
-  "at": "2026-12-13T16:33:37Z"
+  "ok": false,
+  "u": null,
+  "at": "2026-12-13T17:33:45Z"
  },
  {
   "s": "Voleibol",
