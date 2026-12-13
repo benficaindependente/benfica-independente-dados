@@ -1035,13 +1035,13 @@
    [
     2,
     "Madeira SAD",
-    30,
-    11,
-    9,
+    33,
+    12,
+    10,
     1,
     1,
-    303,
-    236
+    333,
+    253
    ],
    [
     3,
@@ -1090,13 +1090,13 @@
    [
     7,
     "AD Academia Andebol SPS /Multisac",
-    21,
-    11,
+    22,
+    12,
     5,
     0,
-    6,
-    253,
-    293
+    7,
+    270,
+    323
    ],
    [
     8,
@@ -1137,9 +1137,10 @@
   "ult": "2026-12-12 19:00|SL BENFICA|ABC DE BRAGA /OBO Bettermann",
   "j": 13,
   "prova": true,
-  "ok": false,
-  "u": null,
-  "at": "2026-12-12T20:33:27Z"
+  "ok": true,
+  "u": "2026-12-12 19:00|SL BENFICA|ABC DE BRAGA /OBO Bettermann",
+  "verificado": "2026-12-13T15:34:06Z",
+  "at": "2026-12-13T15:34:06Z"
  },
  {
   "s": "Andebol",
