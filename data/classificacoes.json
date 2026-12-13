@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
-  "n": 15,
-  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "j": 15,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CD Mafra",
+  "n": 15,
+  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "verificado": "2026-12-12T18:33:32Z",
   "at": "2026-12-12T18:33:32Z"
  },
@@ -865,8 +865,6 @@
    ]
   ],
   "src": "clube",
-  "n": 5,
-  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
   "j": 16,
   "ok": null,
   "u": null,
@@ -1137,9 +1135,8 @@
   "ult": "2026-12-12 19:00|SL BENFICA|ABC DE BRAGA /OBO Bettermann",
   "j": 13,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-12 19:00|SL BENFICA|ABC DE BRAGA /OBO Bettermann",
-  "verificado": "2026-12-12T20:33:27Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-12T20:33:27Z"
  },
  {
@@ -1828,11 +1825,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|CD Fiães|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|CD Fiães|SL Benfica",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|CD Fiães|SL Benfica",
   "verificado": "2026-12-09T10:54:19Z",
   "at": "2026-12-09T10:54:19Z"
  },
@@ -2393,11 +2390,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "sábado 12 dezembro|GDRAR|SL Benfica",
+  "n": 11,
+  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "verificado": "2026-12-12T22:43:46Z",
   "at": "2026-12-12T22:43:46Z"
  },
