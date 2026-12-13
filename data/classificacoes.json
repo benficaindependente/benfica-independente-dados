@@ -1537,8 +1537,9 @@
   "ult": "2026-12-06 19:00|SL Benfica|A Stuart HC Massamá",
   "j": 4,
   "prova": true,
-  "ok": false,
-  "u": null,
+  "ok": true,
+  "u": "2026-12-06 19:00|SL Benfica|A Stuart HC Massamá",
+  "verificado": "2026-12-13T17:44:09Z",
   "at": "2026-12-13T17:33:45Z"
  },
  {
