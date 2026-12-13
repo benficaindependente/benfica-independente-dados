@@ -401,6 +401,16 @@
  },
  {
   "s": "Futsal",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "SC Braga",
+  "hg": 7,
+  "ag": 0,
+  "v": "Pavilhão Fidelidade",
+  "d": "domingo 13 dezembro"
+ },
+ {
+  "s": "Futsal",
   "c": "UEFA Futsal Champions League | 26/27",
   "h": "SL Benfica",
   "a": "Kauno Zalgiris",
@@ -488,16 +498,6 @@
   "ag": 2,
   "v": "Pavilhão Municipal do Fundão",
   "d": "sábado 10 outubro"
- },
- {
-  "s": "Futsal",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "SL Benfica",
-  "a": "Leões de Porto Salvo",
-  "hg": 6,
-  "ag": 2,
-  "v": "Pavilhão Fidelidade",
-  "d": "sábado 03 outubro"
  },
  {
   "s": "Futsal Feminino",
