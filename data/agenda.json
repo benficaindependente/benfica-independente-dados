@@ -21,13 +21,6 @@
   "sport": "Rugby"
  },
  {
-  "t": 1797181200000,
-  "title": "SL Benfica vs Clube K",
-  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 12 (F)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "sport": "Voleibol"
- },
- {
   "t": 1797190200000,
   "title": "SL Benfica vs SC Braga",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
@@ -1006,6 +999,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 22 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1809172800000,
+  "title": "SL Benfica vs Rio Ave FC",
+  "detail": "Liga Portugal 26/27 - Jornada 32 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
  },
  {
   "t": 1809795600000,

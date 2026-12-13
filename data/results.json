@@ -1102,6 +1102,16 @@
  {
   "s": "Voleibol Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SL Benfica",
+  "a": "Clube K",
+  "hg": 3,
+  "ag": 0,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "domingo 13 dezembro"
+ },
+ {
+  "s": "Voleibol Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "CD Fiães",
   "a": "SL Benfica",
   "hg": 0,
@@ -1190,14 +1200,14 @@
   "d": "domingo 01 novembro"
  },
  {
-  "s": "Voleibol Feminino",
-  "c": "CEV Challenge Cup Women | 26/27",
-  "h": "Olympiacos PIRAEUS",
-  "a": "SL Benfica",
-  "hg": 3,
-  "ag": 2,
-  "v": "Melina Mercouri Rentis",
-  "d": "terça-feira 27 outubro"
+  "s": "Rugby",
+  "c": "Super XV | 26/27",
+  "h": "SL Benfica",
+  "a": "CR Setúbal",
+  "hg": 52,
+  "ag": 15,
+  "v": "EUL | Estádio de Honra",
+  "d": "domingo 13 dezembro"
  },
  {
   "s": "Rugby",
@@ -1288,16 +1298,6 @@
   "ag": 27,
   "v": "Estádio Universitário",
   "d": "sábado 09 maio"
- },
- {
-  "s": "Rugby",
-  "c": "Campeonato Nacional de Honra | 25/26",
-  "h": "SL Benfica",
-  "a": "CR São Miguel",
-  "hg": 38,
-  "ag": 7,
-  "v": "Estádio Universitário",
-  "d": "domingo 03 maio"
  },
  {
   "s": "Rugby Feminino",
