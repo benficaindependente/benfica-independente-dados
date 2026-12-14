@@ -1,19 +1,5 @@
 [
  {
-  "t": 1797159600000,
-  "title": "Casa Pia AC vs SL Benfica",
-  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 17 (M)",
-  "loc": "Estádio Pina Manique (Campo 3)",
-  "sport": "Futebol"
- },
- {
-  "t": 1797168600000,
-  "title": "Conferência de Imprensa",
-  "detail": "Marco Silva faz a antevisão do jogo frente ao SC Braga, referente à 14ª jornada da Liga Portugal 26/27",
-  "loc": "Adidas Benfica Campus | BTV",
-  "sport": "Futebol"
- },
- {
   "t": 1797271200000,
   "title": "SL Benfica B vs FC Vizela",
   "detail": "Segunda Liga 26/27 - Jornada 14 (M)",
@@ -526,16 +512,16 @@
  },
  {
   "t": 1801328400000,
-  "title": "Batalha AC vs SL Benfica 'B'",
-  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
-  "loc": "MUN. Batalha",
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
   "t": 1801328400000,
-  "title": "SL Benfica vs C Naval Setubalense",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Batalha AC vs SL Benfica 'B'",
+  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
+  "loc": "MUN. Batalha",
   "sport": "Andebol"
  },
  {
