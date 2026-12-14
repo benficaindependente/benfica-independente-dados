@@ -1702,6 +1702,17 @@
  {
   "s": "Futebol",
   "c": "Campeonato Nacional de Sub 17 | 26/27",
+  "h": "Casa Pia AC",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 0,
+  "v": "Estádio Pina Manique (Campo 3)",
+  "d": "domingo 13 dezembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Nacional de Sub 17 | 26/27",
   "h": "SL Benfica",
   "a": "Vitória FC",
   "hg": 6,
@@ -1796,17 +1807,6 @@
   "ag": 6,
   "v": "Campo Complexo Desportivo Penha",
   "d": "domingo 15 novembro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional de Sub 17 | 26/27",
-  "h": "SL Benfica",
-  "a": "Amora FC",
-  "hg": 2,
-  "ag": 1,
-  "v": "Benfica Campus (campo 7)",
-  "d": "sábado 14 novembro",
   "k": "Sub-17"
  },
  {
