@@ -385,6 +385,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1799872200000,
+  "title": "SL Benfica vs Sporting CP",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Futsal"
+ },
+ {
   "t": 1800108000000,
   "title": "Leixões SC vs SL Benfica B",
   "detail": "Segunda Liga 26/27 - Jornada 18 (M)",
@@ -991,13 +998,6 @@
   "title": "SL Benfica B vs CD Tondela",
   "detail": "Segunda Liga 26/27 - Jornada 32 (M)",
   "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1809777600000,
-  "title": "Sporting CP vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 33 (M)",
-  "loc": "Estádio José Alvalade",
   "sport": "Futebol"
  },
  {
