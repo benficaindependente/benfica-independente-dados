@@ -1,12 +1,5 @@
 [
  {
-  "t": 1797279300000,
-  "title": "SL Benfica vs SC Braga",
-  "detail": "Liga Portugal 26/27 - Jornada 14 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
   "t": 1797343200000,
   "title": "SL Benfica vs Portimonense",
   "detail": "Liga Next Gen | 26/27 - Jornada 15 (M)",
@@ -942,6 +935,13 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1806753600000,
+  "title": "AFS vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
+  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
