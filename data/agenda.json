@@ -301,6 +301,13 @@
   "sport": "Voleibol"
  },
  {
+  "t": 1799002800000,
+  "title": "Leões de Porto Salvo vs SL Benfica",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 12 (F)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Futsal"
+ },
+ {
   "t": 1799096400000,
   "title": "SL Benfica vs CAB Madeira",
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 14 (F)",
@@ -977,13 +984,6 @@
   "title": "SC Braga vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 31 (M)",
   "loc": "Estádio Municipal de Braga",
-  "sport": "Futebol"
- },
- {
-  "t": 1808568000000,
-  "title": "FC Vizela vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 31 (M)",
-  "loc": "Estádio do FC Vizela",
   "sport": "Futebol"
  },
  {
