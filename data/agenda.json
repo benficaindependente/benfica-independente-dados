@@ -295,7 +295,7 @@
  },
  {
   "t": 1799002800000,
-  "title": "Leões de Porto Salvo vs SL Benfica",
+  "title": "SL Benfica vs Leões de Porto Salvo",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 12 (F)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Futsal"
@@ -525,6 +525,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1801321200000,
+  "title": "Novasemente vs SL Benfica",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 14 (F)",
+  "loc": "Pavilhão Municipal Napoleão Guerra",
+  "sport": "Futsal"
+ },
+ {
   "t": 1801325700000,
   "title": "A Stuart HC Massamá vs SL Benfica",
   "detail": "Campeonato Nacional Feminino - Jornada 9 (F)",
@@ -642,6 +649,13 @@
   "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
   "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
+ },
+ {
+  "t": 1801940400000,
+  "title": "SL Benfica vs GCR Nun'álvares",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 15 (F)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Futsal"
  },
  {
   "t": 1802001600000,
@@ -966,25 +980,11 @@
   "sport": "Futebol"
  },
  {
-  "t": 1807963200000,
-  "title": "Lusitania FC Lourosa vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 30 (M)",
-  "loc": "Estádio do Lusitânia FC",
-  "sport": "Futebol"
- },
- {
   "t": 1807970400000,
   "title": "SL Benfica vs AD Sanjoanense",
   "detail": "Campeonato Nacional Masculino - Jornada 20 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1808568000000,
-  "title": "SC Braga vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 31 (M)",
-  "loc": "Estádio Municipal de Braga",
-  "sport": "Futebol"
  },
  {
   "t": 1808596800000,
