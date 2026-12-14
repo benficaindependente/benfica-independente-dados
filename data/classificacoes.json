@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
-  "n": 15,
-  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "j": 15,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CD Mafra",
+  "n": 15,
+  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "verificado": "2026-12-12T18:33:32Z",
   "at": "2026-12-12T18:33:32Z"
  },
@@ -2247,10 +2247,8 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|Vitória SC",
   "j": 9,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-06T12:03:58Z"
  },
