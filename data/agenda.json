@@ -749,6 +749,13 @@
   "sport": "Polo Aquático"
  },
  {
+  "t": 1803153600000,
+  "title": "Leões de Porto Salvo vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 15 (M)",
+  "loc": "Pavilhão Do Leões Porto Salvo",
+  "sport": "Futsal"
+ },
+ {
   "t": 1803211200000,
   "title": "Gil Vicente FC vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 23 (M)",
@@ -992,13 +999,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 22 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1809172800000,
-  "title": "SL Benfica vs Rio Ave FC",
-  "detail": "Liga Portugal 26/27 - Jornada 32 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
  },
  {
   "t": 1809795600000,
