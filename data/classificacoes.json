@@ -226,10 +226,8 @@
    ]
   ],
   "src": "clube",
-  "n": 14,
-  "ult": "sábado 05 dezembro|Santa Clara|SL Benfica",
   "j": 13,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-08T20:04:43Z"
  },
@@ -475,8 +473,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "domingo 13 dezembro|Casa Pia AC|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -1681,11 +1677,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "j": 10,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CA Madalena",
+  "n": 10,
+  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "verificado": "2026-12-12T19:04:14Z",
   "at": "2026-12-13T17:03:30Z"
  },
@@ -1828,11 +1824,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
   "j": 12,
   "ok": true,
   "u": "domingo 13 dezembro|SL Benfica|Clube K",
+  "n": 12,
+  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
   "verificado": "2026-12-13T20:23:48Z",
   "at": "2026-12-13T20:13:49Z"
  },
@@ -2247,10 +2243,8 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|Vitória SC",
   "j": 9,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-06T12:03:58Z"
  },
@@ -2393,11 +2387,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "sábado 12 dezembro|GDRAR|SL Benfica",
+  "n": 11,
+  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "verificado": "2026-12-12T22:43:46Z",
   "at": "2026-12-13T20:04:07Z"
  },
