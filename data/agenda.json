@@ -301,6 +301,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1799254800000,
+  "title": "Sopron Basket vs SL Benfica",
+  "detail": "Euro Cup Women | 26/27 - Grupo I Jornada 7 (F)",
+  "loc": "Arena Sopron",
+  "sport": "Basquetebol"
+ },
+ {
   "t": 1799265600000,
   "title": "SL Benfica vs TSV Raiffeisen Hartberg",
   "detail": "CEV Volleyball Cup | 26/27 - 16 avos (M)",
@@ -935,13 +942,6 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "AFS vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
