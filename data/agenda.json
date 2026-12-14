@@ -1,12 +1,5 @@
 [
  {
-  "t": 1797271200000,
-  "title": "SL Benfica B vs FC Vizela",
-  "detail": "Segunda Liga 26/27 - Jornada 14 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1797279300000,
   "title": "SL Benfica vs SC Braga",
   "detail": "Liga Portugal 26/27 - Jornada 14 (M)",
@@ -348,6 +341,13 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1799506800000,
+  "title": "Santa Luzia FC vs SL Benfica",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 13 (F)",
+  "loc": "Pavilhão Municipal José Natário",
+  "sport": "Futsal"
  },
  {
   "t": 1799506800000,
