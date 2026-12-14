@@ -301,13 +301,6 @@
   "sport": "Futsal"
  },
  {
-  "t": 1799096400000,
-  "title": "SL Benfica vs CAB Madeira",
-  "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 14 (F)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Basquetebol"
- },
- {
   "t": 1799180100000,
   "title": "FC Porto vs SL Benfica",
   "detail": "Taça da Liga 26/27 - Semi Final (M)",
@@ -526,6 +519,13 @@
  },
  {
   "t": 1801321200000,
+  "title": "SL Benfica vs CA Queluz",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 25 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
+ },
+ {
+  "t": 1801321200000,
   "title": "Novasemente vs SL Benfica",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 14 (F)",
   "loc": "Pavilhão Municipal Napoleão Guerra",
@@ -614,6 +614,13 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Futsal"
+ },
+ {
+  "t": 1801515600000,
+  "title": "SL Benfica vs CAB Madeira",
+  "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 14 (F)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
  },
  {
   "t": 1801591200000,
@@ -935,13 +942,6 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "AFS vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {

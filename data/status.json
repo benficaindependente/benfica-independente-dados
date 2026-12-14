@@ -32,12 +32,12 @@
   "classificacoes": 21,
   "classificacoes_confirmadas": 13,
   "live": "upcoming",
-  "cronicas": 26,
+  "cronicas": 27,
   "europeia": "Liga Europa",
   "podcasts_com_video": 782,
   "podcasts_total": 989,
   "comunidade": 5,
-  "jogos_reais": 5,
+  "jogos_reais": 6,
   "chat": {
    "ok": true,
    "conversas": 20
@@ -47,5 +47,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-14T22:09:22Z"
+ "atualizado": "2026-12-14T22:18:19Z"
 }

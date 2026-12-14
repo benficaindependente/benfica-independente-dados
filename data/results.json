@@ -1,6 +1,16 @@
 [
  {
   "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "SC Braga",
+  "hg": 3,
+  "ag": 2,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "segunda-feira 14 dezembro"
+ },
+ {
+  "s": "Futebol",
   "c": "Liga Europa UEFA 26/27",
   "h": "SL Benfica",
   "a": "OFI Crete FC",
@@ -88,16 +98,6 @@
   "ag": 1,
   "v": "Estádio do Sport Lisboa e Benfica",
   "d": "quinta-feira 29 outubro"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Portugal 26/27",
-  "h": "Santa Clara",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 2,
-  "v": "Estádio de Sao Miguel",
-  "d": "segunda-feira 26 outubro"
  },
  {
   "s": "Futebol Feminino",
