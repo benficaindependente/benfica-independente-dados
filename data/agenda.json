@@ -595,6 +595,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1801407600000,
+  "title": "SL Benfica vs Portimonense SC",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Futsal"
+ },
+ {
   "t": 1801591200000,
   "title": "SL Benfica vs Slavia Praga",
   "detail": "UEFA Liga Jovem 26/27 - 16 avos (M)",
@@ -991,13 +998,6 @@
   "title": "SL Benfica vs Rio Ave FC",
   "detail": "Liga Portugal 26/27 - Jornada 32 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1809172800000,
-  "title": "SL Benfica B vs CD Tondela",
-  "detail": "Segunda Liga 26/27 - Jornada 32 (M)",
-  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
