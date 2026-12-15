@@ -392,6 +392,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1799613000000,
+  "title": "SL Benfica vs Leixões SC",
+  "detail": "Taça de Portugal Masculina | 25/26 - 16 avos (M)",
+  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "sport": "Voleibol"
+ },
+ {
   "t": 1799872200000,
   "title": "SL Benfica vs Sporting CP",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
@@ -547,16 +554,16 @@
  },
  {
   "t": 1801328400000,
-  "title": "Batalha AC vs SL Benfica 'B'",
-  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
-  "loc": "MUN. Batalha",
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
   "t": 1801328400000,
-  "title": "SL Benfica vs C Naval Setubalense",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Batalha AC vs SL Benfica 'B'",
+  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
+  "loc": "MUN. Batalha",
   "sport": "Andebol"
  },
  {
@@ -942,13 +949,6 @@
   "title": "SL Benfica B vs SC Farense",
   "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
   "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "SL Benfica vs CF Estrela Amadora",
-  "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
   "sport": "Futebol"
  },
  {
