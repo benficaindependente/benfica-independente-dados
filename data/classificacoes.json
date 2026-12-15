@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "terça-feira 15 dezembro|SL Benfica|Portimonense",
   "j": 13,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-08T20:04:43Z"
  },
