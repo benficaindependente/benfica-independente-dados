@@ -490,6 +490,13 @@
   "sport": "Basquetebol"
  },
  {
+  "t": 1800716400000,
+  "title": "Ala de Nun'Alvares vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 16 (M)",
+  "loc": "Pavilhão do Nun´Álvares",
+  "sport": "Voleibol"
+ },
+ {
   "t": 1800718200000,
   "title": "CCR Alto Moinho vs SL Benfica",
   "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
@@ -558,6 +565,13 @@
   "detail": "Campeonato Nacional Feminino - Jornada 9 (F)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1801328400000,
+  "title": "SL Benfica vs VC Viana",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 17 (M)",
+  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "sport": "Voleibol"
  },
  {
   "t": 1801328400000,
@@ -924,13 +938,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1805025600000,
-  "title": "GD Chaves vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 26 (M)",
-  "loc": "Estádio Municipal Eng. Manuel Branco Teixeira",
-  "sport": "Futebol"
- },
- {
   "t": 1805554800000,
   "title": "Sporting CP 'B' vs SL Benfica 'B'",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
@@ -943,13 +950,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 17 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1805630400000,
-  "title": "FC Alverca vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
-  "loc": "Complexo Desportivo FC Alverca",
-  "sport": "Futebol"
  },
  {
   "t": 1806775200000,
