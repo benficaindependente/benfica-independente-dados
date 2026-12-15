@@ -1,106 +1,842 @@
 [
  {
-  "id": "q202611210340",
-  "quando": 1795232404134,
-  "pergunta": "Em que ano venceu o Benfica a sua primeira Taça dos Campeões Europeus, ao derrotar o Barcelona por 3-2 em Berna?",
+  "id": "q60_01",
+  "tema": "História & Fundação",
+  "quando": 1797292800000,
+  "pergunta": "Em que dia foi fundado o Sport Lisboa e Benfica?",
   "opcoes": [
-   "1960",
-   "1962",
-   "1961",
-   "1963"
+   "15 de fevereiro de 1904",
+   "28 de fevereiro de 1906",
+   "1 de março de 1904",
+   "28 de fevereiro de 1904"
   ],
-  "certa": 2,
-  "explicacao": "Foi no glorioso dia 31 de maio de 1961 que o Sport Lisboa e Benfica conquistou a Europa pela primeira vez, num triunfo épico por 3-2 frente ao Barcelona, no Estádio Wankdorf, em Berna. Sob o comando do genial Béla Guttmann, os golos da sagrada camisola encarnada foram apontados por Águas, um auto-golo de Ramallets e um míssil inesquecível de Coluna. Esta vitória lendária colocou o Glorioso no topo do futebol mundial e iniciou a era dourada das Águias de Ouro."
+  "certa": 3,
+  "explicacao": "O clube nasceu a 28 de fevereiro de 1904, na traseira da Farmácia Franco, na Rua de Belém, em Lisboa. Foram 24 os fundadores que deram origem ao então Sport Lisboa, com Cosme Damião entre os grandes impulsionadores da reunião histórica."
  },
  {
-  "id": "q202611242249",
-  "quando": 1795560598109,
-  "pergunta": "Quem marcou o golo da vitória do Benfica na final da Taça dos Campeões Europeus de 1962, em Amesterdão, selando o 5-3 final contra o Real Madrid?",
+  "id": "q60_02",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292801000,
+  "pergunta": "Em que cidade venceu o Benfica a sua primeira Taça dos Campeões Europeus em 1961?",
+  "opcoes": [
+   "Berna",
+   "Basileia",
+   "Amesterdão",
+   "Viena"
+  ],
+  "certa": 0,
+  "explicacao": "A 31 de maio de 1961, no Estádio Wankdorf, em Berna (Suíça), o Benfica derrotou o Barcelona por 3-2 e sagrou-se campeão europeu pela primeira vez. Foi o fim da hegemonia do Real Madrid e o início de uma era dourada."
+ },
+ {
+  "id": "q60_03",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292802000,
+  "pergunta": "Quantos campeonatos nacionais da Primeira Liga soma o Benfica no seu palmarés?",
+  "opcoes": [
+   "37",
+   "38",
+   "36",
+   "39"
+  ],
+  "certa": 1,
+  "explicacao": "O Sport Lisboa e Benfica é o clube recordista absoluto de campeonatos nacionais em Portugal, com 38 títulos da Primeira Liga. O 38.º campeonato foi conquistado na época 2022/23."
+ },
+ {
+  "id": "q60_04",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292803000,
+  "pergunta": "Por que alcunha lendária era conhecido o capitão Mário Coluna?",
+  "opcoes": [
+   "Homem de Borracha",
+   "Monstro Sagrado",
+   "Pequeno Genial",
+   "Pantera Negra"
+  ],
+  "certa": 1,
+  "explicacao": "Mário Coluna era chamado de «Monstro Sagrado» pela sua autoridade em campo, elegância e poder de remate. Foi o cérebro do meio-campo das Águias de Ouro e marcou nas duas finais europeias ganhas em 1961 e 1962."
+ },
+ {
+  "id": "q60_05",
+  "tema": "História & Fundação",
+  "quando": 1797292804000,
+  "pergunta": "Em que local de Lisboa decorreu a reunião de fundação do clube em 1904?",
+  "opcoes": [
+   "Pastelaria Versalhes",
+   "Farmácia Franco",
+   "Café A Brasileira",
+   "Casa Pia de Lisboa"
+  ],
+  "certa": 1,
+  "explicacao": "A assembleia fundadora realizou-se na Farmácia Franco, na Rua de Belém, em Lisboa. Foi nesse espaço histórico que os 24 fundadores aprovaram os primeiros estatutos, o nome Sport Lisboa e as cores vermelha e branca."
+ },
+ {
+  "id": "q60_06",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292805000,
+  "pergunta": "Qual foi o resultado da final da Taça dos Campeões Europeus de 1961 entre Benfica e Barcelona?",
+  "opcoes": [
+   "4-2",
+   "3-2",
+   "2-1",
+   "3-1"
+  ],
+  "certa": 1,
+  "explicacao": "Na final de Berna, a 31 de maio de 1961, o Benfica bateu o Barcelona por 3-2. José Águas, um autogolo de Ramallets após remate de Cavém e um grande golo de Mário Coluna garantiram a primeira Taça dos Campeões Europeus."
+ },
+ {
+  "id": "q60_07",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292806000,
+  "pergunta": "Quantas Taças de Portugal conquistou o Benfica ao longo da sua história?",
+  "opcoes": [
+   "24",
+   "25",
+   "28",
+   "26"
+  ],
+  "certa": 3,
+  "explicacao": "O Benfica detém também o recorde absoluto na Taça de Portugal, com 26 troféus erguidos no Jamor. A primeira foi conquistada em 1940 e a 26.ª na época 2016/17."
+ },
+ {
+  "id": "q60_08",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292807000,
+  "pergunta": "Qual era a alcunha de Fernando Chalana, um dos maiores extremos da história do Benfica?",
+  "opcoes": [
+   "O Maestro",
+   "A Flecha",
+   "O Mágico",
+   "Pequeno Genial"
+  ],
+  "certa": 3,
+  "explicacao": "Fernando Chalana ficou eternizado como o «Pequeno Genial» graças à sua estatura baixa aliada a um talento fora de série, velocidade de execução e um pé esquerdo temido em toda a Europa."
+ },
+ {
+  "id": "q60_09",
+  "tema": "História & Fundação",
+  "quando": 1797292808000,
+  "pergunta": "Qual é o significado do lema «E Pluribus Unum» inscrito no emblema do Benfica?",
+  "opcoes": [
+   "De muitos, um",
+   "Pela glória eterna",
+   "Sempre mais alto",
+   "Unidos na vitória"
+  ],
+  "certa": 0,
+  "explicacao": "«E Pluribus Unum» é uma expressão em latim que significa «De muitos, um». Escolhida logo na fundação, simboliza a união de todos os sócios e adeptos num só clube, independentemente da sua origem."
+ },
+ {
+  "id": "q60_10",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292809000,
+  "pergunta": "Qual foi o resultado da histórica final da Taça dos Campeões Europeus de 1962 frente ao Real Madrid?",
+  "opcoes": [
+   "5-2",
+   "3-2",
+   "5-3",
+   "4-3"
+  ],
+  "certa": 2,
+  "explicacao": "A 2 de maio de 1962, no Estádio Olímpico de Amesterdão, o Benfica deu a volta a uma desvantagem de 3-2 ao intervalo e venceu o Real Madrid por 5-3. Eusébio bisou na segunda parte para selar o bicampeonato europeu."
+ },
+ {
+  "id": "q60_11",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292810000,
+  "pergunta": "Quantas Taças da Liga fazem parte do palmarés oficial do Benfica?",
+  "opcoes": [
+   "8",
+   "7",
+   "9",
+   "6"
+  ],
+  "certa": 0,
+  "explicacao": "O Benfica é o grande dominador da Taça da Liga desde a sua criação, somando 8 troféus conquistados — mais do que qualquer outro clube português."
+ },
+ {
+  "id": "q60_12",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292811000,
+  "pergunta": "Qual é o nome da célebre águia-de-cabeça-branca que sobrevoa o Estádio da Luz antes dos jogos?",
+  "opcoes": [
+   "Cosme",
+   "Estrela",
+   "Vitória",
+   "Águia Real"
+  ],
+  "certa": 2,
+  "explicacao": "A águia Vitória tornou-se um dos símbolos mais emblemáticos do novo Estádio da Luz desde 2003. O seu voo sobre o relvado antes do pontapé de saída, até pousar no escudo do clube, emociona milhares de adeptos em cada jogo."
+ },
+ {
+  "id": "q60_13",
+  "tema": "História & Fundação",
+  "quando": 1797292812000,
+  "pergunta": "Em que ano ocorreu a fusão entre o Sport Lisboa e o Grupo Sport Benfica?",
+  "opcoes": [
+   "1908",
+   "1912",
+   "1906",
+   "1910"
+  ],
+  "certa": 0,
+  "explicacao": "Em setembro de 1908, o Sport Lisboa uniu-se ao Grupo Sport Benfica, passando a adotar o nome Sport Lisboa e Benfica. Da fusão resultaram também o campo da Feiteira e a roda de bicicleta incorporada no emblema."
+ },
+ {
+  "id": "q60_14",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292813000,
+  "pergunta": "Quem marcou o golo decisivo do Benfica na final da Taça Latina de 1950, frente ao Bordéus?",
+  "opcoes": [
+   "Julinho",
+   "Espírito Santo",
+   "Rogério Pipi",
+   "Arsénio"
+  ],
+  "certa": 0,
+  "explicacao": "Após um empate 3-3 no primeiro jogo, o desempate da Taça Latina de 1950 no Jamor (18 de junho) foi decidido em morte súbita: Julinho marcou aos 146 minutos o golo do 2-1 que deu ao Benfica o seu primeiro troféu internacional."
+ },
+ {
+  "id": "q60_15",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292814000,
+  "pergunta": "Em que período conquistou o Benfica o único tetracampeonato da sua história na Primeira Liga?",
+  "opcoes": [
+   "1960/61 a 1963/64",
+   "1970/71 a 1973/74",
+   "2013/14 a 2016/17",
+   "1980/81 a 1983/84"
+  ],
+  "certa": 2,
+  "explicacao": "Entre 2013/14 e 2016/17, o Benfica alcançou um feito inédito na sua história ao vencer quatro campeonatos consecutivos. Os dois primeiros títulos foram liderados por Jorge Jesus e os dois seguintes por Rui Vitória."
+ },
+ {
+  "id": "q60_16",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292815000,
+  "pergunta": "Que número de camisola foi retirado pelo Benfica em homenagem eterna a Miklós Fehér?",
+  "opcoes": [
+   "19",
+   "21",
+   "27",
+   "29"
+  ],
+  "certa": 3,
+  "explicacao": "O Benfica retirou definitivamente a camisola número 29 após a morte trágica do avançado húngaro Miklós Fehér em campo, a 25 de janeiro de 2004, em Guimarães. O seu sorriso permanece na memória de todos os benfiquistas."
+ },
+ {
+  "id": "q60_17",
+  "tema": "História & Fundação",
+  "quando": 1797292816000,
+  "pergunta": "O que simboliza a roda de bicicleta presente no emblema do Benfica?",
+  "opcoes": [
+   "O transporte dos fundadores até Belém",
+   "A primeira volta a Portugal de 1904",
+   "A velocidade dos avançados do clube",
+   "A secção de ciclismo do Grupo Sport Benfica"
+  ],
+  "certa": 3,
+  "explicacao": "A roda de bicicleta foi integrada no emblema aquando da fusão de 1908 com o Grupo Sport Benfica, clube onde o ciclismo era a modalidade principal. Juntou-se à águia e às cores encarnada e branca do Sport Lisboa."
+ },
+ {
+  "id": "q60_18",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292817000,
+  "pergunta": "Por que resultado goleou o Benfica o Real Madrid na Luz nos quartos-de-final da Taça dos Campeões de 1964/65?",
+  "opcoes": [
+   "4-0",
+   "4-1",
+   "5-1",
+   "6-2"
+  ],
+  "certa": 2,
+  "explicacao": "A 24 de fevereiro de 1965, o Benfica realizou uma das maiores exibições europeias da sua história ao vencer o Real Madrid por 5-1 no Estádio da Luz. Eusébio bisou, acompanhado por golos de José Augusto, Simões e Coluna."
+ },
+ {
+  "id": "q60_19",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292818000,
+  "pergunta": "Em que época foi o Benfica campeão nacional sem perder qualquer jogo, com 28 vitórias e 2 empates?",
+  "opcoes": [
+   "1975/76",
+   "1983/84",
+   "1972/73",
+   "1967/68"
+  ],
+  "certa": 2,
+  "explicacao": "Na época 1972/73, orientado por Jimmy Hagan, o Benfica fez um campeonato lendário: 28 vitórias, 2 empates e 0 derrotas em 30 jornadas, com 101 golos marcados e apenas 13 sofridos."
+ },
+ {
+  "id": "q60_20",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292819000,
+  "pergunta": "Em que cidade nasceu Eusébio da Silva Ferreira?",
+  "opcoes": [
+   "Beira",
+   "Luanda",
+   "Lisboa",
+   "Lourenço Marques (atual Maputo)"
+  ],
+  "certa": 3,
+  "explicacao": "Eusébio nasceu a 25 de janeiro de 1942 no bairro da Mafalala, em Lourenço Marques (hoje Maputo), capital de Moçambique. Chegou a Lisboa no final de 1960 para se tornar o maior símbolo da história do Benfica."
+ },
+ {
+  "id": "q60_21",
+  "tema": "História & Fundação",
+  "quando": 1797292820000,
+  "pergunta": "Quem foi o primeiro presidente da história do Sport Lisboa?",
+  "opcoes": [
+   "Félix Bermudes",
+   "Januário Barreto",
+   "Cosme Damião",
+   "José Rosa Rodrigues"
+  ],
+  "certa": 3,
+  "explicacao": "José Rosa Rodrigues foi eleito o primeiro presidente do clube na assembleia fundadora de 28 de fevereiro de 1904, na Farmácia Franco. Cosme Damião ficou responsável pela condução desportiva como jogador, capitão e treinador."
+ },
+ {
+  "id": "q60_22",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292821000,
+  "pergunta": "Que avançado marcou o golo frente ao Marselha em 1990 que apurou o Benfica para a final de Viena?",
+  "opcoes": [
+   "Vata",
+   "Mats Magnusson",
+   "César Brito",
+   "Rui Águas"
+  ],
+  "certa": 0,
+  "explicacao": "A 18 de abril de 1990, num Estádio da Luz a abarrotar, o angolano Vata marcou aos 83 minutos o único golo do encontro frente ao Marselha (1-0). Depois da derrota por 2-1 em França, esse golo apurou o Benfica para a final da Taça dos Campeões."
+ },
+ {
+  "id": "q60_23",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292822000,
+  "pergunta": "Em que ano venceu Eusébio a Bola de Ouro (Ballon d'Or) ao serviço do Benfica?",
+  "opcoes": [
+   "1966",
+   "1965",
+   "1962",
+   "1968"
+  ],
+  "certa": 1,
+  "explicacao": "Em 1965, Eusébio conquistou a prestigiada Bola de Ouro atribuída pela revista France Football, tornando-se o primeiro futebolista a atuar em Portugal a receber o galardão de melhor jogador da Europa."
+ },
+ {
+  "id": "q60_24",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292823000,
+  "pergunta": "Quem era o treinador do Benfica nas conquistas das Taças dos Campeões Europeus de 1961 e 1962?",
+  "opcoes": [
+   "Ted Smith",
+   "Jimmy Hagan",
+   "Béla Guttmann",
+   "Otto Glória"
+  ],
+  "certa": 2,
+  "explicacao": "O treinador húngaro Béla Guttmann revolucionou a equipa do Benfica entre 1959 e 1962, apostando em jovens talentos e num futebol ofensivo que levou o clube ao bicampeonato europeu."
+ },
+ {
+  "id": "q60_25",
+  "tema": "História & Fundação",
+  "quando": 1797292824000,
+  "pergunta": "Em que data foi inaugurado o Estádio da Luz original, em Carnide?",
+  "opcoes": [
+   "1 de dezembro de 1954",
+   "10 de junho de 1955",
+   "28 de fevereiro de 1954",
+   "25 de abril de 1953"
+  ],
+  "certa": 0,
+  "explicacao": "O antigo Estádio da Luz, projetado por João Simões e erguido com o esforço dos sócios, foi inaugurado a 1 de dezembro de 1954. Tornou-se a Catedral do futebol português e palco de noites europeias inesquecíveis durante quase meio século."
+ },
+ {
+  "id": "q60_26",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292825000,
+  "pergunta": "Em que estádio inglês venceu o Benfica o Arsenal por 3-1 após prolongamento em novembro de 1991?",
+  "opcoes": [
+   "Emirates Stadium",
+   "Highbury",
+   "Stamford Bridge",
+   "Wembley"
+  ],
+  "certa": 1,
+  "explicacao": "A 6 de novembro de 1991, no mítico estádio de Highbury, em Londres, o Benfica venceu o Arsenal por 3-1 após prolongamento na Taça dos Campeões Europeus. Isaías bisou e Kulkov fechou uma noite memorável."
+ },
+ {
+  "id": "q60_27",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292826000,
+  "pergunta": "Quantas Botas de Ouro europeias conquistou Eusébio com a camisola do Benfica?",
+  "opcoes": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "certa": 0,
+  "explicacao": "Eusébio foi o melhor marcador dos campeonatos europeus por duas vezes: na época 1967/68 (42 golos, vencendo a edição inaugural da Bota de Ouro) e novamente em 1972/73 (40 golos)."
+ },
+ {
+  "id": "q60_28",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292827000,
+  "pergunta": "Quem é o melhor marcador estrangeiro da história do Benfica?",
+  "opcoes": [
+   "Mats Magnusson",
+   "Isaías",
+   "Óscar Cardozo",
+   "Jonas"
+  ],
+  "certa": 2,
+  "explicacao": "O avançado paraguaio Óscar «Tacuara» Cardozo vestiu a camisola do Benfica entre 2007 e 2014, assinando 172 golos oficiais. O seu pé esquerdo potente fez dele o maior goleador estrangeiro de sempre do clube."
+ },
+ {
+  "id": "q60_29",
+  "tema": "História & Fundação",
+  "quando": 1797292828000,
+  "pergunta": "Contra que equipa jogou o Benfica na inauguração do novo Estádio da Luz, a 25 de outubro de 2003?",
+  "opcoes": [
+   "Boca Juniors",
+   "Peñarol",
+   "Flamengo",
+   "Nacional de Montevideu"
+  ],
+  "certa": 3,
+  "explicacao": "O novo Estádio da Luz abriu portas a 25 de outubro de 2003 num jogo festivo frente ao Nacional de Montevideu, do Uruguai. O Benfica venceu por 2-1, com Nuno Gomes a apontar os dois golos que inauguraram o marcador da nova Catedral."
+ },
+ {
+  "id": "q60_30",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292829000,
+  "pergunta": "Qual foi o resultado do épico jogo em Leverkusen, nos quartos-de-final da Taça das Taças de 1993/94?",
+  "opcoes": [
+   "3-3",
+   "2-2",
+   "4-4",
+   "3-2"
+  ],
+  "certa": 2,
+  "explicacao": "A 15 de março de 1994, depois de um 1-1 na Luz, o Benfica empatou 4-4 no terreno do Bayer Leverkusen num dos jogos mais emocionantes da sua história europeia. Abel Xavier, João Vieira Pinto e um bis de Kulkov selaram o apuramento."
+ },
+ {
+  "id": "q60_31",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292830000,
+  "pergunta": "Quem é o jogador com mais jogos oficiais disputados na história do Benfica?",
   "opcoes": [
    "Eusébio",
+   "Luisão",
+   "Mário Coluna",
+   "Nené"
+  ],
+  "certa": 3,
+  "explicacao": "Tamagnini Nené vestiu a camisola principal do Benfica em 575 jogos oficiais entre 1968 e 1986, recorde absoluto do clube. Nesse percurso marcou 359 golos e conquistou 10 campeonatos nacionais."
+ },
+ {
+  "id": "q60_32",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292831000,
+  "pergunta": "Que alcunha ganhou o goleador brasileiro Jonas durante as cinco épocas no Benfica?",
+  "opcoes": [
+   "O Artilheiro",
+   "Pistolas",
+   "O Tanque",
+   "O Furacão"
+  ],
+  "certa": 1,
+  "explicacao": "Jonas Gonçalves Oliveira ficou carinhosamente conhecido como «Jonas Pistolas» devido à sua celebração icónica após os golos. Entre 2014 e 2019 marcou 137 golos oficiais e foi duas vezes melhor marcador da Liga."
+ },
+ {
+  "id": "q60_33",
+  "tema": "História & Fundação",
+  "quando": 1797292832000,
+  "pergunta": "Quem foi o autor dos dois golos do Benfica na inauguração do novo Estádio da Luz em 2003?",
+  "opcoes": [
+   "Nuno Gomes",
+   "Simão Sabrosa",
+   "Tiago",
+   "Miklós Fehér"
+  ],
+  "certa": 0,
+  "explicacao": "Nuno Gomes entrou para a história ao assinar um bis na vitória por 2-1 sobre o Nacional de Montevideu, a 25 de outubro de 2003. O avançado marcou o primeiro golo de sempre no novo Estádio da Luz."
+ },
+ {
+  "id": "q60_34",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292833000,
+  "pergunta": "Quem marcou os dois golos do Benfica na vitória por 2-1 frente ao Manchester United na Luz, em dezembro de 2005?",
+  "opcoes": [
+   "Miccoli e Petit",
+   "Karagounis e Mantorras",
+   "Geovanni e Beto",
+   "Simão e Nuno Gomes"
+  ],
+  "certa": 2,
+  "explicacao": "A 7 de dezembro de 2005, o Benfica virou o marcador frente ao Manchester United e venceu por 2-1 na Luz, com golos de Geovanni e Beto. O triunfo eliminou os ingleses e apurou o Benfica para os oitavos-de-final da Liga dos Campeões."
+ },
+ {
+  "id": "q60_35",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292834000,
+  "pergunta": "Quantos golos oficiais marcou Eusébio pelo Benfica, mantendo o recorde absoluto do clube?",
+  "opcoes": [
+   "473",
+   "379",
+   "412",
+   "505"
+  ],
+  "certa": 0,
+  "explicacao": "Eusébio da Silva Ferreira apontou 473 golos em 440 jogos oficiais pelo Benfica entre 1961 e 1975 — uma média superior a um golo por jogo que permanece inigualável na história do clube."
+ },
+ {
+  "id": "q60_36",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292835000,
+  "pergunta": "Que guarda-redes lendário do Benfica era conhecido como «O Homem de Borracha»?",
+  "opcoes": [
+   "Costa Pereira",
+   "Michel Preud'homme",
+   "José Henrique",
+   "Manuel Bento"
+  ],
+  "certa": 3,
+  "explicacao": "Manuel Bento defendeu a baliza encarnada durante duas décadas (1972–1992), somando 465 jogos oficiais e 8 campeonatos. A sua elasticidade e reflexos felinos valeram-lhe a alcunha de «Homem de Borracha»."
+ },
+ {
+  "id": "q60_37",
+  "tema": "História & Fundação",
+  "quando": 1797292836000,
+  "pergunta": "Em que estádio jogou o Benfica como casa própria entre 1925 e 1940?",
+  "opcoes": [
+   "Campo de Sete Rios",
+   "Campo da Feiteira",
+   "Estádio do Lumiar",
+   "Estádio das Amoreiras"
+  ],
+  "certa": 3,
+  "explicacao": "Inaugurado em 1925, o Estádio das Amoreiras foi o primeiro estádio construído pelo Benfica, servindo de casa ao clube até 1940. Depois dessa fase, o clube mudou-se temporariamente para o Campo Grande antes de construir a Luz."
+ },
+ {
+  "id": "q60_38",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292837000,
+  "pergunta": "Quem marcou os golos do Benfica na vitória por 2-0 em Anfield frente ao Liverpool, em março de 2006?",
+  "opcoes": [
+   "Simão Sabrosa e Fabrizio Miccoli",
+   "Petit e Simão Sabrosa",
+   "Nuno Gomes e Luisão",
+   "Geovanni e Robert"
+  ],
+  "certa": 0,
+  "explicacao": "Depois de vencer 1-0 na Luz, o Benfica calou Anfield Road a 8 de março de 2006 com um triunfo por 2-0 sobre o então campeão europeu Liverpool. Simão abriu o marcador com um grande remate e Miccoli sentenciou com um pontapé de bicicleta."
+ },
+ {
+  "id": "q60_39",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292838000,
+  "pergunta": "Qual foi o recorde de golos de Eusébio numa só edição da Primeira Divisão pelo Benfica?",
+  "opcoes": [
+   "38 golos (1969/70)",
+   "35 golos (1964/65)",
+   "40 golos (1972/73)",
+   "42 golos (1967/68)"
+  ],
+  "certa": 3,
+  "explicacao": "Na época 1967/68, o «Pantera Negra» marcou uns impressionantes 42 golos no campeonato português, estabelecendo o seu máximo pessoal numa só Liga e vencendo a primeira Bota de Ouro europeia da história."
+ },
+ {
+  "id": "q60_40",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292839000,
+  "pergunta": "Que guarda-redes belga chegou ao Benfica em 1994 logo após ser eleito o melhor do Mundial desse ano?",
+  "opcoes": [
+   "Filip De Wilde",
+   "Jean-Marie Pfaff",
+   "Thibaut Courtois",
+   "Michel Preud'homme"
+  ],
+  "certa": 3,
+  "explicacao": "Michel Preud'homme assinou pelo Benfica no verão de 1994 depois de vencer o Prémio Lev Yashin no Mundial dos EUA. Em cinco épocas na Luz conquistou o carinho eterno dos adeptos pelas suas defesas impossíveis."
+ },
+ {
+  "id": "q60_41",
+  "tema": "História & Fundação",
+  "quando": 1797292840000,
+  "pergunta": "Em que ano foi fechado o 3.º anel do antigo Estádio da Luz, elevando a lotação para cerca de 120.000 lugares?",
+  "opcoes": [
+   "1990",
+   "1985",
+   "1981",
+   "1979"
+  ],
+  "certa": 1,
+  "explicacao": "O fecho do 3.º anel foi concluído em 1985, transformando o Estádio da Luz no maior estádio da Europa e num dos maiores do mundo. A obra ficou conhecida como o «Inferno da Luz» pela atmosfera única criada pelos adeptos."
+ },
+ {
+  "id": "q60_42",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292841000,
+  "pergunta": "Por que resultado goleou o Benfica o Nacional da Madeira na Luz em fevereiro de 2019?",
+  "opcoes": [
+   "9-0",
+   "8-0",
+   "10-0",
+   "7-0"
+  ],
+  "certa": 2,
+  "explicacao": "A 10 de fevereiro de 2019, sob o comando de Bruno Lage, o Benfica venceu o Nacional por 10-0 no Estádio da Luz. Foi a maior goleada do clube no campeonato português no século XXI, com oito marcadores diferentes."
+ },
+ {
+  "id": "q60_43",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292842000,
+  "pergunta": "Quantas finais das principais competições europeias da UEFA disputou o Benfica?",
+  "opcoes": [
+   "8",
+   "10",
+   "7",
+   "12"
+  ],
+  "certa": 1,
+  "explicacao": "O Benfica alcançou 10 finais europeias da UEFA: 7 da Taça dos Campeões Europeus (1961, 1962, 1963, 1965, 1968, 1988 e 1990) e 3 da Taça UEFA / Liga Europa (1983, 2013 e 2014), conquistando os títulos de 1961 e 1962."
+ },
+ {
+  "id": "q60_44",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292843000,
+  "pergunta": "Que médio-centro, capitão e figura de referência cumpriu 17 épocas seguidas na equipa principal do Benfica entre 1972 e 1989?",
+  "opcoes": [
+   "Carlos Manuel",
+   "Diamantino Miranda",
+   "Shéu Han",
+   "Toni"
+  ],
+  "certa": 2,
+  "explicacao": "Shéu Han representou apenas o Benfica em toda a sua carreira sénior, entre 1972 e 1989, realizando 487 jogos oficiais. Foi capitão, ganhou 9 campeonatos e continuou a servir o clube como secretário técnico durante décadas."
+ },
+ {
+  "id": "q60_45",
+  "tema": "História & Fundação",
+  "quando": 1797292844000,
+  "pergunta": "Em que ano foi inaugurado o centro de estágio do Benfica no Seixal (Benfica Campus)?",
+  "opcoes": [
+   "2001",
+   "2006",
+   "2009",
+   "2003"
+  ],
+  "certa": 1,
+  "explicacao": "O centro de estágio do Seixal abriu oficialmente a 22 de setembro de 2006. Hoje conhecido como Benfica Campus, tornou-se uma das academias de formação mais premiadas do futebol mundial."
+ },
+ {
+  "id": "q60_46",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292845000,
+  "pergunta": "Qual foi o resultado do Benfica frente ao Barcelona na Luz, em setembro de 2021, na Liga dos Campeões?",
+  "opcoes": [
+   "2-0",
+   "3-1",
+   "4-1",
+   "3-0"
+  ],
+  "certa": 3,
+  "explicacao": "A 29 de setembro de 2021, o Benfica superou o Barcelona por 3-0 no Estádio da Luz, na fase de grupos da Liga dos Campeões. Darwin Núñez bisou e Rafa Silva assinou o outro golo de uma noite europeia categórica."
+ },
+ {
+  "id": "q60_47",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292846000,
+  "pergunta": "Quantos títulos oficiais conquistou Luisão pelo Benfica, estabelecendo o recorde do clube?",
+  "opcoes": [
+   "16",
+   "18",
+   "22",
+   "20"
+  ],
+  "certa": 3,
+  "explicacao": "Ao longo de 15 épocas de águia ao peito (2003–2018), o capitão Luisão ergueu 20 troféus oficiais: 6 Ligas, 3 Taças de Portugal, 7 Taças da Liga e 4 Supertaças, sendo o jogador mais titulado da história benfiquista."
+ },
+ {
+  "id": "q60_48",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292847000,
+  "pergunta": "Quem foi o capitão que levantou as duas Taças dos Campeões Europeus do Benfica em 1961 e 1962?",
+  "opcoes": [
    "José Águas",
-   "Cavém",
+   "Germano",
+   "Costa Pereira",
    "Mário Coluna"
   ],
   "certa": 0,
-  "explicacao": "A 2 de maio de 1962, no Estádio Olímpico de Amesterdão, o Benfica conquistou a sua segunda Taça dos Campeões Europeus num jogo épico contra o poderoso Real Madrid de Puskás e Di Stéfano. Após estar a perder por 3-2 ao intervalo, a nossa mística falou mais alto com o empate de Coluna. Foi então que o King Eusébio bisou na partida, apontando aos 65' de penálti e aos 68' com uma bomba inesquecível, fechando o marcador no lendário 5-3 para o bicampeonato europeu!"
+  "explicacao": "José Águas, o grande ponta de lança e capitão das Águias de Ouro, teve a honra de erguer os dois troféus europeus em Berna (1961) e Amesterdão (1962). Marcou em ambas as finais e é o 2.º melhor marcador da história do clube."
  },
  {
-  "id": "q202611272257",
-  "quando": 1795820222248,
-  "pergunta": "Quem era o capitão e figura lendária do Benfica que ergueu o troféu da Taça dos Campeões Europeus tanto em 1961 como em 1962?",
+  "id": "q60_49",
+  "tema": "História & Fundação",
+  "quando": 1797292848000,
+  "pergunta": "Em que ano entrou no ar a BTV (Benfica TV), o primeiro canal de televisão de um clube português?",
   "opcoes": [
-   "Costa Pereira",
-   "Germano",
-   "Mário Coluna",
-   "José Águas"
+   "2005",
+   "2013",
+   "2008",
+   "2011"
   ],
-  "certa": 3,
-  "explicacao": "O grande José Águas teve a honra inesquecível de ser o capitão da nossa equipa nas duas primeiras conquistas europeias do Glorioso. Em 31 de maio de 1961, em Berna, e em 2 de maio de 1962, em Amesterdão, foi o ponta de lança açoriano que levantou a orelhuda para os céus da Europa. Além de liderar a equipa com uma mística exemplar, Águas marcou golos decisivos em ambas as finais, consolidando o seu estatuto como um dos maiores símbolos da história do Sport Lisboa e Benfica. Um verdadeiro líder de homens que imortalizou a braçadeira encarnada."
+  "certa": 2,
+  "explicacao": "A Benfica TV iniciou as suas emissões oficiais a 10 de dezembro de 2008. O projeto foi pioneiro em Portugal e passou mais tarde a transmitir em exclusivo os jogos da equipa principal no Estádio da Luz."
  },
  {
-  "id": "q202612011007",
-  "quando": 1796119620652,
-  "pergunta": "Quem foi o lendário treinador que guiou o Glorioso à conquista da primeira Taça dos Campeões Europeus em 1961, em Berna?",
+  "id": "q60_50",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292849000,
+  "pergunta": "Em outubro de 2022, que equipa italiana derrotou o Benfica por 4-3 na Luz para selar o apuramento na Champions?",
+  "opcoes": [
+   "Nápoles",
+   "AC Milan",
+   "Juventus",
+   "Inter de Milão"
+  ],
+  "certa": 2,
+  "explicacao": "A 25 de outubro de 2022, o Benfica bateu a Juventus por 4-3 no Estádio da Luz, garantindo a passagem aos oitavos-de-final da Liga dos Campeões. António Silva, João Mário e um bis de Rafa Silva construíram a vitória."
+ },
+ {
+  "id": "q60_51",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292850000,
+  "pergunta": "Quantos pontos somou o Benfica na época 2015/16, batendo o seu recorde numa Liga de 34 jornadas?",
+  "opcoes": [
+   "88 pontos",
+   "86 pontos",
+   "90 pontos",
+   "84 pontos"
+  ],
+  "certa": 0,
+  "explicacao": "Em 2015/16, a equipa orientada por Rui Vitória terminou o campeonato com 88 pontos (29 vitórias, 1 empate e 4 derrotas), fixando o máximo pontual do Benfica em campeonatos de 34 jornadas."
+ },
+ {
+  "id": "q60_52",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292851000,
+  "pergunta": "Que treinador sueco orientou o Benfica em duas passagens (1982–1984 e 1989–1992), vencendo três campeonatos?",
   "opcoes": [
    "Sven-Göran Eriksson",
-   "Béla Guttmann",
-   "Otto Glória",
-   "Lipo Hertzka"
+   "Lasse Lagerbäck",
+   "Tomislav Ivić",
+   "John Mortimore"
   ],
-  "certa": 1,
-  "explicacao": "O grande Mestre Béla Guttmann foi o estratega genial por trás da nossa primeira glória europeia. A 31 de maio de 1961, o Benfica venceu o Barcelona por 3-2 na mítica final de Berna, na Suíça. Guttmann revolucionou o futebol encarnado com a sua ousadia tática e mentalidade vencedora, levando o Benfica ao topo da Europa. No ano seguinte, em 1962, o técnico húngaro bisaria o feito ao derrotar o Real Madrid em Amesterdão por 5-3."
+  "certa": 0,
+  "explicacao": "Sven-Göran Eriksson modernizou o futebol em Portugal logo na sua primeira passagem (1982–1984), conquistando o bicampeonato e a final da Taça UEFA. Regressou em 1989 para vencer mais um campeonato e atingir a final da Taça dos Campeões de 1990."
  },
  {
-  "id": "q202612041027",
-  "quando": 1796380079231,
-  "pergunta": "Qual destes lendários avançados do Glorioso tem o recorde de mais golos marcados numa única edição do Campeonato Nacional, com 40 golos na época 1972/73?",
+  "id": "q60_53",
+  "tema": "História & Fundação",
+  "quando": 1797292852000,
+  "pergunta": "Quem deu o nome ao Museu do Benfica, inaugurado em julho de 2013?",
   "opcoes": [
-   "Rui Jordão",
-   "Eusébio",
+   "Borges Coutinho",
+   "Cosme Damião",
    "José Águas",
-   "Mats Magnusson"
+   "Eusébio da Silva Ferreira"
   ],
   "certa": 1,
-  "explicacao": "Na gloriosa época de 1972/73, o Rei Eusébio alcançou a impressionante marca de 40 golos em apenas 30 jogos do Campeonato Nacional. Esta performance demolidora valeu ao 'Pantera Negra' não só o prémio de melhor marcador em Portugal, mas também a conquista da sua segunda Chuteira de Ouro europeia. O Benfica sagrou-se campeão invicto nessa temporada histórica sob o comando de Jimmy Hagan, somando 28 vitórias e 2 empates. Um recorde absolutamente fenomenal que continua gravado a ouro nas páginas do nosso amado clube."
+  "explicacao": "Inaugurado a 26 de julho de 2013 junto ao Estádio da Luz, o Museu Benfica – Cosme Damião homenageia o grande fundador, capitão e treinador do clube. Reúne milhares de troféus e memórias de todas as modalidades."
  },
  {
-  "id": "q202612081006",
-  "quando": 1796724401813,
-  "pergunta": "Em que ano foi inaugurado o mítico Estádio da Luz original, que ficou conhecido como 'A Catedral' do futebol mundial?",
+  "id": "q60_54",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292853000,
+  "pergunta": "Que resultado fora de casa, em novembro de 2022, deu ao Benfica o 1.º lugar do grupo da Champions à frente do PSG?",
   "opcoes": [
-   "1954",
-   "1960",
-   "1965",
-   "1950"
-  ],
-  "certa": 0,
-  "explicacao": "O nosso templo, o velhinho Estádio da Luz, foi inaugurado no glorioso dia 1 de dezembro de 1954, no Dia da Restauração da Independência. Na festa de inauguração, o Glorioso defrontou os portugueses do FC Porto num jogo histórico que marcou a nossa nova casa. Erguido com o esforço e a paixão de milhares de benfiquistas na famosa 'Campanha do Cimento', a Catedral chegou a ter capacidade para mais de 120 mil almas. Foi ali que vivemos noites europeias inesquecíveis e vibramos com as maiores lendas da história do futebol."
- },
- {
-  "id": "q202612111007",
-  "quando": 1796983632579,
-  "pergunta": "Com que alcunha carinhosa e imortal ficou conhecido Fernando Chalana, o genial 'nº 10' do Glorioso?",
-  "opcoes": [
-   "O Pequeno Genial",
-   "O Rei de Lisboa",
-   "O Mago das Antas",
-   "O Anjo Loiro"
-  ],
-  "certa": 0,
-  "explicacao": "Fernando Chalana é uma das maiores lendas de sempre da história do Sport Lisboa e Benfica. Conhecido carinhosamente por 'O Pequeno Genial' devido à sua baixa estatura e a uma capacidade técnica divinal, encantou a Catedral nas décadas de 70 e 80. O seu futebol puro de drible e fantasia ficou para sempre eternizado na memória de todos os benfiquistas, especialmente após as suas exibições memoráveis com o manto sagrado e na Seleção Nacional no Euro 84."
- },
- {
-  "id": "q202612151026",
-  "quando": 1797330386770,
-  "pergunta": "Quem marcou o golo de livre direto no Estádio das Antas que deu o título de Campeão Nacional ao Benfica na época 1993/94, no mítico jogo dos 3-6?",
-  "opcoes": [
-   "Rui Costa",
-   "João Vieira Pinto",
-   "Stefan Schwarz",
-   "Isaías"
+   "4-1 frente à Juventus",
+   "6-1 frente ao Maccabi Haifa",
+   "5-0 frente ao Maccabi Haifa",
+   "3-0 frente ao Club Brugge"
   ],
   "certa": 1,
-  "explicacao": "No dia 14 de maio de 1994, o Glorioso assinou uma das exibições mais avassaladoras e mágicas da história do futebol português ao vencer por 6-3 nas Antas. O génio João Vieira Pinto viveu uma noite divinal ao assinar um 'hat-trick' monumental ainda na primeira parte, abrindo o ativo com um tiro de fora da área, bisando num remate em arco e selando a sua exibição de sonho com um livre direto perfeito. Isaías e Vasily Kulkov fecharam a goleada inesquecível que escancarou as portas à conquista do 30º título de Campeão Nacional da nossa história."
+  "explicacao": "A 2 de novembro de 2022, o Benfica goleou o Maccabi Haifa por 6-1 em Israel, com o sexto golo de João Mário nos descontos (90+2'). Esse golo extra desempatou pelos golos marcados fora e entregou o 1.º lugar do grupo ao Benfica."
+ },
+ {
+  "id": "q60_55",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292854000,
+  "pergunta": "Qual é o total de Supertaças Cândido de Oliveira no palmarés do Benfica?",
+  "opcoes": [
+   "9",
+   "10",
+   "11",
+   "8"
+  ],
+  "certa": 1,
+  "explicacao": "O Benfica soma 10 Supertaças Cândido de Oliveira conquistadas ao longo da sua história, consolidando a sua posição como o clube com mais troféus oficiais no futebol português."
+ },
+ {
+  "id": "q60_56",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292855000,
+  "pergunta": "Em que ano regressou Rui Costa ao Benfica como jogador, após doze anos no futebol italiano?",
+  "opcoes": [
+   "2005",
+   "2006",
+   "2004",
+   "2007"
+  ],
+  "certa": 1,
+  "explicacao": "Formado no clube, «O Maestro» Rui Costa cumpriu a promessa de regressar a casa em maio de 2006, após passagens marcantes pela Fiorentina e pelo AC Milan. Encerrou a carreira de jogador em 2008 na Luz."
+ },
+ {
+  "id": "q60_57",
+  "tema": "História & Fundação",
+  "quando": 1797292856000,
+  "pergunta": "Quem interpretou originalmente o hino «Ser Benfiquista» em 1953?",
+  "opcoes": [
+   "Carlos do Carmo",
+   "Tony de Matos",
+   "Luís Piçarra",
+   "Amália Rodrigues"
+  ],
+  "certa": 2,
+  "explicacao": "O hino «Ser Benfiquista», com letra de Paulino Gomes Júnior e música de Frederico Valério, foi gravado e interpretado pela primeira vez em 1953 pela voz marcante do tenor Luís Piçarra."
+ },
+ {
+  "id": "q60_58",
+  "tema": "Jogos & Finais Míticas",
+  "quando": 1797292857000,
+  "pergunta": "Que jogador do Benfica marcou um hat-trick na vitória por 4-2 frente ao Feyenoord na Luz em 1972?",
+  "opcoes": [
+   "Eusébio",
+   "Rui Jordão",
+   "Artur Jorge",
+   "Nené"
+  ],
+  "certa": 3,
+  "explicacao": "A 22 de março de 1972, nos quartos-de-final da Taça dos Campeões Europeus, Nené brilhou com um hat-trick na vitória por 4-2 sobre o Feyenoord na Luz (Rui Jordão marcou o outro golo), garantindo o apuramento para as meias-finais."
+ },
+ {
+  "id": "q60_59",
+  "tema": "Palmarés & Recordes",
+  "quando": 1797292858000,
+  "pergunta": "Em 1961, o Benfica tornou-se o segundo clube da história a vencer a Taça dos Campeões Europeus. Que clube tinha vencido todas as edições anteriores?",
+  "opcoes": [
+   "Inter de Milão",
+   "AC Milan",
+   "Real Madrid",
+   "Stade de Reims"
+  ],
+  "certa": 2,
+  "explicacao": "O Real Madrid tinha vencido as cinco primeiras edições da Taça dos Campeões Europeus (1956 a 1960). Em 1961, o Benfica quebrou essa hegemonia em Berna e repetiu a proeza em 1962, derrotando os próprios espanhóis em Amesterdão."
+ },
+ {
+  "id": "q60_60",
+  "tema": "Ídolos & Curiosidades",
+  "quando": 1797292859000,
+  "pergunta": "Em que ano conquistou o Benfica a sua primeira Liga Europeia de Hóquei em Patins?",
+  "opcoes": [
+   "2016",
+   "2013",
+   "2011",
+   "2009"
+  ],
+  "certa": 1,
+  "explicacao": "Em junho de 2013, o Benfica sagrou-se campeão europeu de hóquei em patins pela primeira vez na sua história, voltando a erguer o troféu em 2016 no Pavilhão Fidelidade. Foi um marco inesquecível do ecletismo benfiquista."
  }
 ]

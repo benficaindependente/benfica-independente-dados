@@ -1,4 +1,4 @@
-"""
+﻿"""
 Robô do Benfica Independente.
 
 Corre sozinho no GitHub (de 30 em 30 minutos) e prepara para a app:
@@ -2060,6 +2060,10 @@ def do_quiz():
     import random
     from zoneinfo import ZoneInfo
     banco = load("quiz.json", [])
+    if len(banco) >= 20:
+        status["robo"]["quiz"] = len(banco)
+        log("quiz: banco verificado ativo (%d perguntas) - geracao automatica pausada" % len(banco))
+        return
     agora = datetime.now(timezone.utc)
     lisboa = agora.astimezone(ZoneInfo("Europe/Lisbon"))
     ultimo = max((q.get("quando", 0) for q in banco), default=0)
