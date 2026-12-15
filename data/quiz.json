@@ -409,15 +409,15 @@
   "id": "qcur_30",
   "tema": "Noites Europeias & Jogos Insólitos",
   "quando": 1797292829000,
-  "pergunta": "Que jogador do Benfica assinou um hat-trick nos 4-2 ao Feyenoord na Luz nos quartos-de-final da Taça dos Campeões de 1972?",
+  "pergunta": "Que jogador do Benfica assinou um hat-trick nos 5-1 ao Feyenoord na Luz nos quartos-de-final da Taça dos Campeões de 1972?",
   "opcoes": [
+   "Eusébio",
    "Nené",
    "Artur Jorge",
-   "Eusébio",
    "Rui Jordão"
   ],
-  "certa": 0,
-  "explicacao": "A 22 de março de 1972, depois de perder 1-0 em Roterdão, o Benfica deu a volta à eliminatória com um 4-2 na Luz frente ao Feyenoord: Nené marcou três golos e Rui Jordão assinou o outro."
+  "certa": 1,
+  "explicacao": "A 22 de março de 1972, depois de perder 1-0 em Roterdão, o Benfica deu a volta à eliminatória com uma goleada por 5-1 na Luz frente ao Feyenoord (5-2 no agregado): Nené marcou três golos e Rui Jordão bisou."
  },
  {
   "id": "qcur_31",
