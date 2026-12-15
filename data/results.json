@@ -1482,6 +1482,17 @@
  {
   "s": "Futebol",
   "c": "Liga Next Gen | 26/27",
+  "h": "SL Benfica",
+  "a": "Portimonense",
+  "hg": 3,
+  "ag": 1,
+  "v": "Benfica Campus (campo 1)",
+  "d": "terça-feira 15 dezembro",
+  "k": "Sub-23"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Next Gen | 26/27",
   "h": "Santa Clara",
   "a": "SL Benfica",
   "hg": 1,
@@ -1576,17 +1587,6 @@
   "ag": 2,
   "v": "Estádio Municipal Pombal",
   "d": "segunda-feira 14 setembro",
-  "k": "Sub-23"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Next Gen | 26/27",
-  "h": "SL Benfica",
-  "a": "FC Vizela",
-  "hg": 0,
-  "ag": 1,
-  "v": "Benfica Campus (campo 1)",
-  "d": "quarta-feira 09 setembro",
   "k": "Sub-23"
  },
  {
