@@ -1285,9 +1285,8 @@
   "ult": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
   "j": 15,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
-  "verificado": "2026-12-12T19:33:34Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-12T19:33:34Z"
  },
  {
@@ -2247,10 +2246,8 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|Vitória SC",
   "j": 9,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-06T12:03:58Z"
  },
