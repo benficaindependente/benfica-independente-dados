@@ -1,11 +1,9 @@
-﻿{
-    "porSemana":  2,
-    "envios":  {
-
-               },
-    "hora":  "10:00",
-    "inicio":  "",
-    "atualizado":  "2026-12-15T20:57:43Z",
-    "modo":  "manual",
-    "por":  "Plataforma"
+{
+  "modo": "auto",
+  "porSemana": 2,
+  "hora": "10:00",
+  "inicio": "",
+  "envios": {},
+  "atualizado": "2026-12-15T21:31:29.782Z",
+  "por": "João Rebola"
 }
