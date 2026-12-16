@@ -441,13 +441,6 @@
   "sport": "Andebol"
  },
  {
-  "t": 1800194400000,
-  "title": "SL Benfica vs Madeira SAD",
-  "detail": "Campeonato Nacional Feminino - Jornada 14 (F)",
-  "loc": "PAV. LUZ 2",
-  "sport": "Andebol"
- },
- {
   "t": 1800205200000,
   "title": "SL Benfica 'B' vs FC Porto 'B'",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
@@ -460,6 +453,13 @@
   "detail": "Liga Portugal 26/27 - Jornada 18 (M)",
   "loc": "Estádio do Fontelo",
   "sport": "Futebol"
+ },
+ {
+  "t": 1800469800000,
+  "title": "SL Benfica vs Madeira SAD",
+  "detail": "Campeonato Nacional Feminino - Jornada 14 (F)",
+  "loc": "PAV. LUZ 2",
+  "sport": "Andebol"
  },
  {
   "t": 1800553500000,
