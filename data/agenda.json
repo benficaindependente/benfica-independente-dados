@@ -7,6 +7,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1797444000000,
+  "title": "SL Benfica vs SCU Torreense",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 6 (M)",
+  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "sport": "Futsal"
+ },
+ {
   "t": 1797451200000,
   "title": "SL Benfica vs Lions de Geneve",
   "detail": "Fiba Europe Cup | 26/27 - Jornada 9 (M)",
@@ -935,13 +942,6 @@
   "title": "SL Benfica vs Santa Clara",
   "detail": "Liga Portugal 26/27 - Jornada 26 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1805025600000,
-  "title": "GD Chaves vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 26 (M)",
-  "loc": "Estádio Municipal Eng. Manuel Branco Teixeira",
   "sport": "Futebol"
  },
  {
