@@ -403,6 +403,16 @@
   "s": "Futsal",
   "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SL Benfica",
+  "a": "SCU Torreense",
+  "hg": 5,
+  "ag": 2,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "quarta-feira 16 dezembro"
+ },
+ {
+  "s": "Futsal",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
   "a": "SC Braga",
   "hg": 7,
   "ag": 0,
@@ -488,16 +498,6 @@
   "ag": 4,
   "v": "Sporthal Jo Gerrishal",
   "d": "quarta-feira 28 outubro"
- },
- {
-  "s": "Futsal",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "AD Fundão",
-  "a": "SL Benfica",
-  "hg": 1,
-  "ag": 2,
-  "v": "Pavilhão Municipal do Fundão",
-  "d": "sábado 10 outubro"
  },
  {
   "s": "Futsal Feminino",

@@ -1285,9 +1285,8 @@
   "ult": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
   "j": 15,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-06 21:00|SL BENFICA|SPORTING CP",
-  "verificado": "2026-12-15T21:43:38Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-15T21:43:38Z"
  },
  {
@@ -1843,6 +1842,17 @@
   "t": [
    [
     1,
+    "SL Benfica",
+    24,
+    10,
+    7,
+    3,
+    0,
+    41,
+    14
+   ],
+   [
+    2,
     "Sporting",
     23,
     9,
@@ -1851,17 +1861,6 @@
     0,
     48,
     11
-   ],
-   [
-    2,
-    "SL Benfica",
-    21,
-    9,
-    6,
-    3,
-    0,
-    36,
-    12
    ],
    [
     3,
@@ -1955,12 +1954,12 @@
     11,
     "Torreense",
     4,
-    9,
+    10,
     1,
     1,
-    7,
-    17,
-    32
+    8,
+    19,
+    37
    ],
    [
     12,
@@ -1975,13 +1974,13 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 9,
-  "ult": "domingo 13 dezembro|SL Benfica|SC Braga",
-  "j": 9,
+  "n": 10,
+  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
+  "j": 10,
   "ok": true,
-  "u": "domingo 13 dezembro|SL Benfica|SC Braga",
-  "verificado": "2026-12-13T21:23:46Z",
-  "at": "2026-12-13T21:23:46Z"
+  "u": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
+  "verificado": "2026-12-16T19:23:44Z",
+  "at": "2026-12-16T19:23:44Z"
  },
  {
   "s": "Futsal Feminino",
