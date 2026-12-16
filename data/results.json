@@ -701,6 +701,16 @@
  },
  {
   "s": "Hóquei em Patins Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "HC Sintra",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 8,
+  "v": "Pavilhão Hóquei Clube de Sintra",
+  "d": "quarta-feira 16 dezembro"
+ },
+ {
+  "s": "Hóquei em Patins Feminino",
   "c": "WSE Champions League Women | 26/27",
   "h": "SL Benfica",
   "a": "Orkla Bigues i Riells",
@@ -790,14 +800,14 @@
   "d": "sábado 07 novembro"
  },
  {
-  "s": "Hóquei em Patins Feminino",
-  "c": "Elite Cup Feminina | 26/27",
-  "h": "SL Benfica",
-  "a": "AD Sanjoanense",
-  "hg": 4,
-  "ag": 2,
-  "v": "Pavilhão Municipal de Santo Tirso",
-  "d": "domingo 01 novembro"
+  "s": "Andebol",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "AA Avanca",
+  "a": "SL Benfica",
+  "hg": 26,
+  "ag": 27,
+  "v": "Pavilhão Comendador Adelino Dias Costa",
+  "d": "quarta-feira 16 dezembro"
  },
  {
   "s": "Andebol",
@@ -888,16 +898,6 @@
   "ag": 27,
   "v": "Pavilhão do CS Marítimo",
   "d": "domingo 25 outubro"
- },
- {
-  "s": "Andebol",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "AD Carvalhos",
-  "a": "SL Benfica",
-  "hg": 26,
-  "ag": 35,
-  "v": "Pavilhão Municipal de Vila Nova de Gaia",
-  "d": "segunda-feira 19 outubro"
  },
  {
   "s": "Andebol Feminino",

@@ -8,16 +8,9 @@
  },
  {
   "t": 1797454800000,
-  "title": "HC Sintra vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 5 (F)",
-  "loc": "Pavilhão Hóquei Clube de Sintra",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1797454800000,
-  "title": "AA Avanca vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 16 (M)",
-  "loc": "Pavilhão Comendador Adelino Dias Costa",
+  "title": "Avanca /Bioria/Bondalti vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino - 1a Fase (M)",
+  "loc": "COM. Adelino D. Costa",
   "sport": "Andebol"
  },
  {
@@ -959,11 +952,25 @@
   "sport": "Futebol"
  },
  {
+  "t": 1806753600000,
+  "title": "AFS vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
+  "loc": "Estádio do CD das Aves",
+  "sport": "Futebol"
+ },
+ {
   "t": 1806775200000,
   "title": "SL Benfica vs J. Pacense / Des Compagnons",
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1807358400000,
+  "title": "FC Famalicão vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 29 (M)",
+  "loc": "Estádio Municipal de Famalicão",
+  "sport": "Futebol"
  },
  {
   "t": 1807389000000,
