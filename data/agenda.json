@@ -239,6 +239,13 @@
  },
  {
   "t": 1798659000000,
+  "title": "UP Venda Nova vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
+  "loc": "Pavilhão António Ferreira",
+  "sport": "Futsal"
+ },
+ {
+  "t": 1798659000000,
   "title": "Sporting CP vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
   "loc": "Pavilhão João Rocha",
@@ -532,6 +539,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1801252800000,
+  "title": "SL Benfica vs Portimonense SC",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Futsal"
+ },
+ {
   "t": 1801321200000,
   "title": "SL Benfica vs CA Queluz",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 25 (M)",
@@ -593,20 +607,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 10 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1801337400000,
-  "title": "UP Venda Nova vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
-  "loc": "Pavilhão António Ferreira",
-  "sport": "Futsal"
- },
- {
-  "t": 1801337400000,
-  "title": "SL Benfica vs Portimonense SC",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Futsal"
  },
  {
   "t": 1801337400000,
