@@ -101,6 +101,16 @@
  },
  {
   "s": "Futebol Feminino",
+  "c": "Liga dos Campeões Feminina UEFA | 2026/27",
+  "h": "HB Køge",
+  "a": "SL Benfica",
+  "hg": 3,
+  "ag": 3,
+  "v": "Koge Stadium",
+  "d": "quarta-feira 16 dezembro"
+ },
+ {
+  "s": "Futebol Feminino",
   "c": "Taça de Portugal Feminina | 26/27",
   "h": "SL Benfica",
   "a": "Valadares Gaia",
@@ -190,14 +200,14 @@
   "d": "domingo 18 outubro"
  },
  {
-  "s": "Futebol Feminino",
-  "c": "Taça da Liga Feminina | 26/27",
-  "h": "SC Braga",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 6,
-  "v": "Estádio Amélia Morais",
-  "d": "domingo 04 outubro"
+  "s": "Basquetebol",
+  "c": "Fiba Europe Cup | 26/27",
+  "h": "SL Benfica",
+  "a": "Lions de Geneve",
+  "hg": 87,
+  "ag": 78,
+  "v": "Pavilhão Fidelidade",
+  "d": "quarta-feira 16 dezembro"
  },
  {
   "s": "Basquetebol",
@@ -288,16 +298,6 @@
   "ag": 76,
   "v": "Pavilhão Fidelidade",
   "d": "quarta-feira 04 novembro"
- },
- {
-  "s": "Basquetebol",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "Portimonense",
-  "a": "SL Benfica",
-  "hg": 72,
-  "ag": 86,
-  "v": "Pavilhão Desportivo da Boavista",
-  "d": "sábado 31 outubro"
  },
  {
   "s": "Basquetebol Feminino",
@@ -601,6 +601,16 @@
  },
  {
   "s": "Hóquei em Patins",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "AD Sanjoanense",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 8,
+  "v": "Pavilhão da Associação Desportiva Sanjoanense",
+  "d": "quarta-feira 16 dezembro"
+ },
+ {
+  "s": "Hóquei em Patins",
   "c": "WSE Champions League Men | 26/27",
   "h": "HC Liceo",
   "a": "SL Benfica",
@@ -688,16 +698,6 @@
   "ag": 2,
   "v": "Pavilhão Municipal de Santo Tirso",
   "d": "sábado 07 novembro"
- },
- {
-  "s": "Hóquei em Patins",
-  "c": "Elite Cup 26/27",
-  "h": "SL Benfica",
-  "a": "OC Barcelos",
-  "hg": 1,
-  "ag": 2,
-  "v": "Pavilhão Municipal de Santo Tirso",
-  "d": "sábado 31 outubro"
  },
  {
   "s": "Hóquei em Patins Feminino",

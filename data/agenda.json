@@ -7,27 +7,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1797451200000,
-  "title": "SL Benfica vs Lions de Geneve",
-  "detail": "Fiba Europe Cup | 26/27 - Jornada 9 (M)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Basquetebol"
- },
- {
-  "t": 1797451200000,
-  "title": "HB Køge vs SL Benfica",
-  "detail": "Liga dos Campeões Feminina UEFA | 2026/27 - Jornada 6 (F)",
-  "loc": "Koge Stadium",
-  "sport": "Futebol Feminino"
- },
- {
-  "t": 1797453900000,
-  "title": "AD Sanjoanense vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 7 (M)",
-  "loc": "Pavilhão da Associação Desportiva Sanjoanense",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1797454800000,
   "title": "HC Sintra vs SL Benfica",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 5 (F)",
@@ -957,6 +936,27 @@
   "detail": "Campeonato Nacional Masculino - Jornada 17 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1805630400000,
+  "title": "FC Alverca vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
+  "loc": "Complexo Desportivo FC Alverca",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1805630400000,
+  "title": "SL Benfica B vs SC Farense",
+  "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
+  "loc": "Benfica Campus",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1806753600000,
+  "title": "SL Benfica vs CF Estrela Amadora",
+  "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
  },
  {
   "t": 1806775200000,

@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "j": 15,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CD Mafra",
-  "n": 15,
-  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "verificado": "2026-12-12T18:33:32Z",
   "at": "2026-12-12T18:33:32Z"
  },
@@ -1680,11 +1680,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "j": 10,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CA Madalena",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "verificado": "2026-12-12T19:04:14Z",
   "at": "2026-12-13T17:03:30Z"
  },
@@ -2246,8 +2246,10 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "sábado 12 dezembro|SL Benfica|Vitória SC",
   "j": 9,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-06T12:03:58Z"
  },
