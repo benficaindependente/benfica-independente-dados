@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
-  "n": 15,
-  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "j": 15,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CD Mafra",
+  "n": 15,
+  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "verificado": "2026-12-12T18:33:32Z",
   "at": "2026-12-12T18:33:32Z"
  },
@@ -1296,6 +1296,17 @@
   "t": [
    [
     1,
+    "UD Oliveirense / Simoldes",
+    19,
+    7,
+    6,
+    1,
+    0,
+    34,
+    16
+   ],
+   [
+    2,
     "FC Porto",
     16,
     6,
@@ -1306,29 +1317,29 @@
     9
    ],
    [
-    2,
+    3,
     "OC Barcelos SAD",
     16,
-    6,
+    7,
     5,
     1,
-    0,
-    31,
-    14
-   ],
-   [
-    3,
-    "UD Oliveirense / Simoldes",
-    16,
-    6,
-    5,
     1,
-    0,
-    30,
-    15
+    32,
+    18
    ],
    [
     4,
+    "SL Benfica",
+    14,
+    7,
+    4,
+    2,
+    1,
+    37,
+    21
+   ],
+   [
+    5,
     "HC Braga SAD/SPORMEX",
     12,
     6,
@@ -1337,17 +1348,6 @@
     2,
     25,
     23
-   ],
-   [
-    5,
-    "SL Benfica",
-    11,
-    6,
-    3,
-    2,
-    1,
-    29,
-    20
    ],
    [
     6,
@@ -1364,12 +1364,12 @@
     7,
     "AD Sanjoanense",
     8,
-    6,
+    7,
     2,
     2,
-    2,
-    24,
-    23
+    3,
+    25,
+    31
    ],
    [
     8,
@@ -1450,14 +1450,14 @@
    ]
   ],
   "src": "fpp",
-  "n": 6,
-  "ult": "2026-12-05 17:00|SL Benfica|AJ Viana",
-  "j": 6,
+  "n": 7,
+  "ult": "2026-12-16 20:45|AD Sanjoanense|SL Benfica",
+  "j": 7,
   "prova": true,
   "ok": true,
-  "u": "2026-12-05 17:00|SL Benfica|AJ Viana",
-  "verificado": "2026-12-05T18:34:07Z",
-  "at": "2026-12-13T21:23:46Z"
+  "u": "2026-12-16 20:45|AD Sanjoanense|SL Benfica",
+  "verificado": "2026-12-16T22:05:18Z",
+  "at": "2026-12-16T22:05:18Z"
  },
  {
   "s": "Hóquei em Patins Feminino",
@@ -1680,11 +1680,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "j": 10,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CA Madalena",
+  "n": 10,
+  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "verificado": "2026-12-12T19:04:14Z",
   "at": "2026-12-13T17:03:30Z"
  },
@@ -1842,6 +1842,17 @@
   "t": [
    [
     1,
+    "Sporting",
+    26,
+    10,
+    8,
+    2,
+    0,
+    52,
+    12
+   ],
+   [
+    2,
     "SL Benfica",
     24,
     10,
@@ -1850,17 +1861,6 @@
     0,
     41,
     14
-   ],
-   [
-    2,
-    "Sporting",
-    23,
-    9,
-    7,
-    2,
-    0,
-    48,
-    11
    ],
    [
     3,
@@ -1910,12 +1910,12 @@
     7,
     "Ferreira do Zêzere",
     13,
-    9,
+    10,
     3,
     4,
-    2,
-    24,
-    23
+    3,
+    25,
+    27
    ],
    [
     8,
@@ -1980,7 +1980,7 @@
   "ok": true,
   "u": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "verificado": "2026-12-16T19:23:44Z",
-  "at": "2026-12-16T19:23:44Z"
+  "at": "2026-12-16T22:05:18Z"
  },
  {
   "s": "Futsal Feminino",
@@ -2246,10 +2246,8 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|Vitória SC",
   "j": 9,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-06T12:03:58Z"
  },
