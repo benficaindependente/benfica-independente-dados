@@ -1,6 +1,16 @@
 [
  {
   "s": "Futebol",
+  "c": "Taça de Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "CD Tondela",
+  "hg": 3,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 17 dezembro"
+ },
+ {
+  "s": "Futebol",
   "c": "Liga Portugal 26/27",
   "h": "SL Benfica",
   "a": "SC Braga",
@@ -88,16 +98,6 @@
   "ag": 0,
   "v": "Estádio do Sport Lisboa e Benfica",
   "d": "segunda-feira 02 novembro"
- },
- {
-  "s": "Futebol",
-  "c": "Taça da Liga 26/27",
-  "h": "SL Benfica",
-  "a": "Gil Vicente FC",
-  "hg": 4,
-  "ag": 1,
-  "v": "Estádio do Sport Lisboa e Benfica",
-  "d": "quinta-feira 29 outubro"
  },
  {
   "s": "Futebol Feminino",
