@@ -9,15 +9,11 @@
    "Polo Aquático Feminino",
    "Ténis de Mesa"
   ],
-  "resultados_Futebol": 10,
   "resultados_Futebol Feminino": 10,
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
   "resultados_Futsal": 10,
   "resultados_Futsal Feminino": 10,
-  "resultados_Hóquei em Patins": 10,
-  "resultados_Hóquei em Patins Feminino": 10,
-  "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
   "resultados_Voleibol": 10,
   "resultados_Voleibol Feminino": 10,
@@ -31,7 +27,7 @@
   "resultados_incoerentes": 0,
   "classificacoes": 21,
   "classificacoes_confirmadas": 13,
-  "live": "live",
+  "live": "none",
   "cronicas": 27,
   "europeia": "Liga Europa",
   "podcasts_com_video": 784,
@@ -43,10 +39,15 @@
    "ok": true,
    "conversas": 27
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futebol, Hóquei em Patins, Hóquei em Patins Feminino, Andebol. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-17T00:08:23Z"
+ "atualizado": "2026-12-17T00:19:42Z"
 }
