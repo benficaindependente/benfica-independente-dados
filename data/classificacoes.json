@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "terça-feira 15 dezembro|SL Benfica|Portimonense",
   "j": 14,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-15T22:14:14Z"
  },
@@ -348,11 +350,11 @@
    ]
   ],
   "src": "clube",
+  "n": 15,
+  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "j": 15,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CD Mafra",
-  "n": 15,
-  "ult": "sábado 12 dezembro|SL Benfica|CD Mafra",
   "verificado": "2026-12-12T18:33:32Z",
   "at": "2026-12-12T18:33:32Z"
  },
