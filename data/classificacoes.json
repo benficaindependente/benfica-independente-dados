@@ -475,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "domingo 13 dezembro|Casa Pia AC|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -863,6 +865,8 @@
    ]
   ],
   "src": "clube",
+  "n": 5,
+  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
   "j": 16,
   "ok": null,
   "u": null,
@@ -1677,11 +1681,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "j": 10,
   "ok": true,
   "u": "sábado 12 dezembro|SL Benfica|CA Madalena",
-  "n": 10,
-  "ult": "sábado 12 dezembro|SL Benfica|CA Madalena",
   "verificado": "2026-12-17T15:25:24Z",
   "at": "2026-12-17T15:25:24Z"
  },
@@ -2243,8 +2247,10 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "sábado 12 dezembro|SL Benfica|Vitória SC",
   "j": 9,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-06T12:03:58Z"
  },
