@@ -14,6 +14,20 @@
   "sport": "Futebol"
  },
  {
+  "t": 1797672600000,
+  "title": "Campeonato Nacional de Clubes",
+  "detail": "2ª Jornada 09h30: 1ª Sessão | 16 h30: 2ª Sessão",
+  "loc": "Piscinas Municipais Albufeira",
+  "sport": "Natação"
+ },
+ {
+  "t": 1797672600000,
+  "title": "Campeonato Nacional de Clubes",
+  "detail": "1ª Jornada 09h30: 1ª Sessão | 17h00: 2ª Sessão",
+  "loc": "Piscinas Municipais Albufeira",
+  "sport": "Natação"
+ },
+ {
   "t": 1797678000000,
   "title": "SL Benfica vs Real SC",
   "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 18 (M)",
