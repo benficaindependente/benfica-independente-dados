@@ -20,6 +20,7 @@
   "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
   "resultados_Voleibol": 10,
+  "resultados_Voleibol Feminino": 10,
   "resultados_Rugby": 10,
   "resultados_Rugby Feminino": 10,
   "resultados_Futebol_Equipa B": 10,
@@ -42,15 +43,10 @@
    "ok": true,
    "conversas": 29
   },
-  "alertas": [
-   {
-    "mau": true,
-    "texto": "Não consegui ler os resultados de: Voleibol Feminino. Ficam os anteriores."
-   }
-  ]
+  "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-18T05:07:12Z"
+ "atualizado": "2026-12-18T05:16:29Z"
 }
