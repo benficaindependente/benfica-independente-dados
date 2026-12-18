@@ -226,12 +226,11 @@
    ]
   ],
   "src": "clube",
-  "n": 15,
-  "ult": "terça-feira 15 dezembro|SL Benfica|Portimonense",
+  "n": 16,
+  "ult": "sexta-feira 18 dezembro|Estoril Praia|SL Benfica",
   "j": 15,
-  "ok": true,
-  "u": "terça-feira 15 dezembro|SL Benfica|Portimonense",
-  "verificado": "2026-12-18T20:00:58Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-18T20:00:58Z"
  },
  {
