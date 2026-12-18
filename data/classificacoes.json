@@ -475,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "domingo 13 dezembro|Casa Pia AC|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -863,6 +865,8 @@
    ]
   ],
   "src": "clube",
+  "n": 5,
+  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
   "j": 16,
   "ok": null,
   "u": null,
@@ -1971,11 +1975,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "j": 10,
   "ok": true,
   "u": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
-  "n": 10,
-  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "verificado": "2026-12-16T19:23:44Z",
   "at": "2026-12-16T22:05:18Z"
  },
