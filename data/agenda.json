@@ -78,6 +78,13 @@
  },
  {
   "t": 1797703200000,
+  "title": "Cinema ao Ar Livre",
+  "detail": "O Grinch (v ersão de animação dobrada em português ) | mais informações em: slbenfica.pt |",
+  "loc": "Estádio da Luz - Piso 1 da Bancada Sagres",
+  "sport": "Clube"
+ },
+ {
+  "t": 1797703200000,
   "title": "Sporting CP vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 11 (M)",
   "loc": "Pavilhão João Rocha",
@@ -145,6 +152,13 @@
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 12 (F)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1797789600000,
+  "title": "Cinema ao Ar Livre",
+  "detail": "Sozinho em Casa (v ersão original ) | mais informações em: slbenfica.pt |",
+  "loc": "Estádio da Luz - Piso 1 da Bancada Sagres",
+  "sport": "Clube"
  },
  {
   "t": 1797789600000,
