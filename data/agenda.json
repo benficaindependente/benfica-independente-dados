@@ -21,27 +21,6 @@
   "sport": "Clube"
  },
  {
-  "t": 1797703200000,
-  "title": "Sporting CP vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 11 (M)",
-  "loc": "Pavilhão João Rocha",
-  "sport": "Voleibol"
- },
- {
-  "t": 1797703200000,
-  "title": "CDE GIL Eanes vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino - 1a fase (F)",
-  "loc": "ESC. GIL Eanes",
-  "sport": "Andebol"
- },
- {
-  "t": 1797703200000,
-  "title": "Arsenal C. Devesa vs SL Benfica 'B'",
-  "detail": "Divisão de Honra Masculina - 1a Fase (M)",
-  "loc": "MUN. Maximinos",
-  "sport": "Andebol"
- },
- {
   "t": 1797708600000,
   "title": "SCU Torreense vs SL Benfica",
   "detail": "Taça da Liga Feminina de Futsal | 26/27 - Fase 2 Jornada (F)",
@@ -1034,6 +1013,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 24 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1810382400000,
+  "title": "SL Benfica B vs Porto B",
+  "detail": "Segunda Liga 26/27 - Jornada 34 (M)",
+  "loc": "Benfica Campus",
+  "sport": "Futebol"
  },
  {
   "t": 1810389600000,
