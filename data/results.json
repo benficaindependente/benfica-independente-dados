@@ -1593,6 +1593,17 @@
   "s": "Futebol",
   "c": "Campeonato Sub-19 26/27",
   "h": "SL Benfica",
+  "a": "Santa Clara SAD",
+  "hg": 3,
+  "ag": 1,
+  "v": "Benfica Campus (campo 1)",
+  "d": "sábado 19 dezembro",
+  "k": "Sub-19"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Sub-19 26/27",
+  "h": "SL Benfica",
   "a": "CD Mafra",
   "hg": 2,
   "ag": 3,
@@ -1686,17 +1697,6 @@
   "ag": 3,
   "v": "Stelios Kyriakidis",
   "d": "quarta-feira 04 novembro",
-  "k": "Sub-19"
- },
- {
-  "s": "Futebol",
-  "c": "UEFA Liga Jovem 26/27",
-  "h": "SL Benfica",
-  "a": "Pafos FC U19",
-  "hg": 6,
-  "ag": 0,
-  "v": "Benfica Campus",
-  "d": "quarta-feira 28 outubro",
   "k": "Sub-19"
  },
  {
