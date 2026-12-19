@@ -1136,9 +1136,8 @@
   "ult": "2026-12-12 19:00|SL BENFICA|ABC DE BRAGA /OBO Bettermann",
   "j": 13,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-12 19:00|SL BENFICA|ABC DE BRAGA /OBO Bettermann",
-  "verificado": "2026-12-13T15:34:06Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-13T15:34:06Z"
  },
  {
@@ -1284,9 +1283,8 @@
   "ult": "2026-12-16 21:00|AVANCA /BIORIA/BONDALTI|SL BENFICA",
   "j": 16,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-16 21:00|AVANCA /BIORIA/BONDALTI|SL BENFICA",
-  "verificado": "2026-12-16T22:44:07Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-16T22:44:07Z"
  },
  {
@@ -1827,11 +1825,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
   "j": 12,
   "ok": true,
   "u": "domingo 13 dezembro|SL Benfica|Clube K",
+  "n": 12,
+  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
   "verificado": "2026-12-13T20:23:48Z",
   "at": "2026-12-13T20:13:49Z"
  },
