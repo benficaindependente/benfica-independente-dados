@@ -21,13 +21,6 @@
   "sport": "Rugby"
  },
  {
-  "t": 1797678000000,
-  "title": "SL Benfica vs Santa Clara SAD",
-  "detail": "Campeonato Sub-19 26/27 - Jornada 16 (M)",
-  "loc": "Benfica Campus (campo 1)",
-  "sport": "Futebol"
- },
- {
   "t": 1797681600000,
   "title": "GD Direito vs SL Benfica",
   "detail": "Super XV | 26/27 - Jornada 8 (M)",
@@ -991,6 +984,13 @@
   "title": "SL Benfica vs CD Nacional",
   "detail": "Liga Portugal 26/27 - Jornada 30 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1807963200000,
+  "title": "Lusitania FC Lourosa vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 30 (M)",
+  "loc": "Estádio do Lusitânia FC",
   "sport": "Futebol"
  },
  {
