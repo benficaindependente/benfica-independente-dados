@@ -21,13 +21,6 @@
   "sport": "Clube"
  },
  {
-  "t": 1797708600000,
-  "title": "SCU Torreense vs SL Benfica",
-  "detail": "Taça da Liga Feminina de Futsal | 26/27 - Fase 2 Jornada (F)",
-  "loc": "Pavilhão Desportivo do Externato de Penafirme",
-  "sport": "Futsal"
- },
- {
   "t": 1797714000000,
   "title": "SL Benfica vs Parede FC",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 6 (F)",
@@ -1019,6 +1012,13 @@
   "title": "SL Benfica B vs Porto B",
   "detail": "Segunda Liga 26/27 - Jornada 34 (M)",
   "loc": "Benfica Campus",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1810386000000,
+  "title": "SL Benfica vs FC Arouca",
+  "detail": "Liga Portugal 26/27 - Jornada 34 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
   "sport": "Futebol"
  },
  {
