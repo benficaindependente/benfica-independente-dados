@@ -4,13 +4,11 @@
   "agenda_andebol_masculino": 5,
   "agenda_andebol_formacao": 19,
   "agenda_hoquei": 21,
-  "agenda_basquetebol": 1,
-  "agenda": 152,
+  "agenda": 151,
   "sem_resultados": [
    "Polo Aquático Feminino",
    "Ténis de Mesa"
   ],
-  "resultados_Futebol": 10,
   "resultados_Futebol Feminino": 10,
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
@@ -18,7 +16,6 @@
   "resultados_Futsal Feminino": 10,
   "resultados_Hóquei em Patins": 10,
   "resultados_Hóquei em Patins Feminino": 10,
-  "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
   "resultados_Voleibol": 10,
   "resultados_Voleibol Feminino": 10,
@@ -44,10 +41,15 @@
    "ok": true,
    "conversas": 29
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futebol, Andebol. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-19T17:47:02Z"
+ "atualizado": "2026-12-19T18:19:30Z"
 }

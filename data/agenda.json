@@ -7,25 +7,11 @@
   "sport": "Natação"
  },
  {
-  "t": 1797692400000,
-  "title": "SL Benfica vs CD Póvoa ESC Online",
-  "detail": "Liga Betclic Masculina (M)",
-  "loc": "Pavilhão Fidelidade ,Lisboa",
-  "sport": "Basquetebol"
- },
- {
   "t": 1797694200000,
   "title": "Benfica Challenge",
   "detail": "Desafios para famílias com crianças entre os 8 e os 13 anos marcação prévia obrigatória | mais informações em slbenfica.pt",
   "loc": "Museu Benfica - Cosme Damião",
   "sport": "Museu Benfica – Cosme Damião"
- },
- {
-  "t": 1797696000000,
-  "title": "Valença HC vs SL Benfica",
-  "detail": "Taça de Portugal Masculina | 26/27 - round (M)",
-  "loc": "Pavilhão Municipal de Valença",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1797699600000,
@@ -1026,6 +1012,13 @@
   "title": "SL Benfica B vs CD Tondela",
   "detail": "Segunda Liga 26/27 - Jornada 32 (M)",
   "loc": "Benfica Campus",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1809777600000,
+  "title": "Sporting CP vs SL Benfica",
+  "detail": "Liga Portugal 26/27 - Jornada 33 (M)",
+  "loc": "Estádio José Alvalade",
   "sport": "Futebol"
  },
  {
