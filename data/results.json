@@ -201,6 +201,16 @@
  },
  {
   "s": "Basquetebol",
+  "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "CD Póvoa",
+  "hg": 89,
+  "ag": 71,
+  "v": "Pavilhão Fidelidade",
+  "d": "sábado 19 dezembro"
+ },
+ {
+  "s": "Basquetebol",
   "c": "Fiba Europe Cup | 26/27",
   "h": "SL Benfica",
   "a": "Lions de Geneve",
@@ -288,16 +298,6 @@
   "ag": 78,
   "v": "Pavilhão Fidelidade",
   "d": "sábado 07 novembro"
- },
- {
-  "s": "Basquetebol",
-  "c": "Fiba Europe Cup | 26/27",
-  "h": "SL Benfica",
-  "a": "LANDAU Lions",
-  "hg": 97,
-  "ag": 76,
-  "v": "Pavilhão Fidelidade",
-  "d": "quarta-feira 04 novembro"
  },
  {
   "s": "Basquetebol Feminino",
