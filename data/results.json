@@ -1712,6 +1712,17 @@
  {
   "s": "Futebol",
   "c": "Campeonato Nacional de Sub 17 | 26/27",
+  "h": "SL Benfica",
+  "a": "Real SC",
+  "hg": 1,
+  "ag": 2,
+  "v": "Benfica Campus (campo 7)",
+  "d": "sábado 19 dezembro",
+  "k": "Sub-17"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Nacional de Sub 17 | 26/27",
   "h": "Casa Pia AC",
   "a": "SL Benfica",
   "hg": 0,
@@ -1806,17 +1817,6 @@
   "ag": 2,
   "v": "Cristiano Ronaldo Campus Futebol",
   "d": "domingo 22 novembro",
-  "k": "Sub-17"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional Sub-17 II Divisão | 26/27",
-  "h": "SL Benfica",
-  "a": "AEF Faro",
-  "hg": 1,
-  "ag": 6,
-  "v": "Campo Complexo Desportivo Penha",
-  "d": "domingo 15 novembro",
   "k": "Sub-17"
  },
  {

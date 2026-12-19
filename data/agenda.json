@@ -7,13 +7,6 @@
   "sport": "Natação"
  },
  {
-  "t": 1797678000000,
-  "title": "SL Benfica vs Real SC",
-  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Jornada 18 (M)",
-  "loc": "Benfica Campus (campo 7)",
-  "sport": "Futebol"
- },
- {
   "t": 1797692400000,
   "title": "SL Benfica vs CD Póvoa",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 11 (M)",
@@ -58,7 +51,7 @@
  {
   "t": 1797703200000,
   "title": "CDE GIL Eanes vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino - Jornada 13 (F)",
+  "detail": "Campeonato Nacional Feminino - 1a fase (F)",
   "loc": "ESC. GIL Eanes",
   "sport": "Andebol"
  },
@@ -1013,6 +1006,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 22 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1809172800000,
+  "title": "SL Benfica vs Rio Ave FC",
+  "detail": "Liga Portugal 26/27 - Jornada 32 (M)",
+  "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
  },
  {
   "t": 1809795600000,

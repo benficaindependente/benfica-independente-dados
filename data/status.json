@@ -1,8 +1,8 @@
 {
  "robo": {
-  "agenda_andebol_feminino": 6,
+  "agenda_andebol_feminino": 5,
   "agenda_andebol_masculino": 5,
-  "agenda_andebol_formacao": 18,
+  "agenda_andebol_formacao": 19,
   "agenda_hoquei": 21,
   "agenda": 150,
   "sem_resultados": [
@@ -48,5 +48,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-19T16:47:16Z"
+ "atualizado": "2026-12-19T16:57:29Z"
 }
