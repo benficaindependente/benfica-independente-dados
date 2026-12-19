@@ -702,6 +702,16 @@
  {
   "s": "Hóquei em Patins Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SL Benfica",
+  "a": "Parede FC",
+  "hg": 6,
+  "ag": 1,
+  "v": "Pavilhão Fidelidade",
+  "d": "sábado 19 dezembro"
+ },
+ {
+  "s": "Hóquei em Patins Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "HC Sintra",
   "a": "SL Benfica",
   "hg": 0,
@@ -788,16 +798,6 @@
   "ag": 4,
   "v": "Pavelló Joan Ortoll",
   "d": "sábado 14 novembro"
- },
- {
-  "s": "Hóquei em Patins Feminino",
-  "c": "Supertaça Feminina de hóquei | 2026",
-  "h": "SL Benfica",
-  "a": "Stuart Massamá",
-  "hg": 3,
-  "ag": 1,
-  "v": "Pavilhão Municipal de Santo Tirso",
-  "d": "sábado 07 novembro"
  },
  {
   "s": "Andebol",
