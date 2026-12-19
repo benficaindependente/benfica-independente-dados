@@ -1972,11 +1972,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "j": 10,
   "ok": true,
   "u": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
-  "n": 10,
-  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "verificado": "2026-12-16T19:23:44Z",
   "at": "2026-12-16T22:05:18Z"
  },
@@ -2741,38 +2741,38 @@
    [
     1,
     "Cascais",
-    32,
-    7,
-    7,
+    36,
+    8,
+    8,
     0,
     0,
     0,
     0,
-    210
+    222
    ],
    [
     2,
-    "Direito",
-    27,
+    "SL Benfica",
+    30,
     7,
-    6,
-    0,
-    1,
+    7,
     0,
     0,
-    165
+    0,
+    0,
+    87
    ],
    [
     3,
-    "SL Benfica",
-    26,
+    "Direito",
+    28,
+    8,
     6,
-    6,
+    0,
+    2,
     0,
     0,
-    0,
-    0,
-    81
+    159
    ],
    [
     4,
@@ -2802,13 +2802,13 @@
     6,
     "CR São Miguel",
     20,
-    7,
+    8,
     4,
     0,
-    3,
+    4,
     0,
     0,
-    84
+    72
    ],
    [
     7,
@@ -2884,13 +2884,13 @@
    ]
   ],
   "src": "clube-rugby",
-  "n": 6,
-  "ult": "13 de dezembro 2026, 16h00 Estádio Universitário | 7.ª jornada|BENFICA|CR Setúbal",
-  "j": 6,
+  "n": 7,
+  "ult": "19 de dezembro 2026, 12h00 Campo GDD Monsanto | 8.ª jornada|GD Direito|BENFICA",
+  "j": 7,
   "ok": true,
-  "u": "13 de dezembro 2026, 16h00 Estádio Universitário | 7.ª jornada|BENFICA|CR Setúbal",
-  "verificado": "2026-12-13T20:13:49Z",
-  "at": "2026-12-13T20:13:49Z"
+  "u": "19 de dezembro 2026, 12h00 Campo GDD Monsanto | 8.ª jornada|GD Direito|BENFICA",
+  "verificado": "2026-12-19T15:44:41Z",
+  "at": "2026-12-19T15:44:41Z"
  },
  {
   "s": "Futebol",
