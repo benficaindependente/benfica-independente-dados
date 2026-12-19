@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 16,
+  "ult": "sexta-feira 18 dezembro|Estoril Praia|SL Benfica",
   "j": 15,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-18T20:00:58Z"
  },
@@ -1180,13 +1182,13 @@
    [
     4,
     "SL Benfica",
-    36,
-    16,
-    10,
+    39,
+    17,
+    11,
     0,
     6,
-    517,
-    456
+    560,
+    484
    ],
    [
     5,
@@ -1212,6 +1214,17 @@
    ],
    [
     7,
+    "ABC de Braga",
+    29,
+    17,
+    6,
+    0,
+    11,
+    482,
+    556
+   ],
+   [
+    8,
     "CF OS Belenenses",
     28,
     16,
@@ -1219,17 +1232,6 @@
     0,
     10,
     451,
-    513
-   ],
-   [
-    8,
-    "ABC de Braga",
-    28,
-    16,
-    6,
-    0,
-    10,
-    454,
     513
    ],
    [
@@ -1280,11 +1282,11 @@
   "src": "fpa",
   "n": 17,
   "ult": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
-  "j": 16,
+  "j": 17,
   "prova": true,
   "ok": false,
   "u": null,
-  "at": "2026-12-19T16:34:55Z"
+  "at": "2026-12-19T18:54:13Z"
  },
  {
   "s": "Hóquei em Patins",
@@ -1971,11 +1973,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 10,
+  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "j": 10,
   "ok": true,
   "u": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
-  "n": 10,
-  "ult": "quarta-feira 16 dezembro|SL Benfica|SCU Torreense",
   "verificado": "2026-12-16T19:23:44Z",
   "at": "2026-12-16T22:05:18Z"
  },
@@ -2243,11 +2245,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
   "j": 11,
   "ok": true,
   "u": "sábado 19 dezembro|SL Benfica|CD Póvoa",
-  "n": 11,
-  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
   "verificado": "2026-12-19T17:14:21Z",
   "at": "2026-12-19T17:14:21Z"
  },
@@ -2390,11 +2392,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "sábado 12 dezembro|GDRAR|SL Benfica",
+  "n": 11,
+  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "verificado": "2026-12-12T22:43:46Z",
   "at": "2026-12-13T20:04:07Z"
  },
