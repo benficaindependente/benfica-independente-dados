@@ -1045,6 +1045,17 @@
    ],
    [
     3,
+    "CJ A. Garrett /Gesti Douro UAE",
+    29,
+    13,
+    8,
+    0,
+    5,
+    359,
+    335
+   ],
+   [
+    4,
     "CDE GIL Eanes",
     27,
     11,
@@ -1053,17 +1064,6 @@
     3,
     308,
     267
-   ],
-   [
-    4,
-    "CJ A. Garrett /Gesti Douro UAE",
-    26,
-    12,
-    7,
-    0,
-    5,
-    326,
-    314
    ],
    [
     5,
@@ -1078,6 +1078,17 @@
    ],
    [
     6,
+    "AD Academia Andebol SPS /Multisac",
+    23,
+    13,
+    5,
+    0,
+    8,
+    291,
+    356
+   ],
+   [
+    7,
     "ABC de Braga /OBO Bettermann",
     22,
     12,
@@ -1086,17 +1097,6 @@
     7,
     294,
     300
-   ],
-   [
-    7,
-    "AD Academia Andebol SPS /Multisac",
-    22,
-    12,
-    5,
-    0,
-    7,
-    270,
-    323
    ],
    [
     8,
@@ -1139,7 +1139,7 @@
   "prova": true,
   "ok": false,
   "u": null,
-  "at": "2026-12-19T16:34:55Z"
+  "at": "2026-12-19T19:05:06Z"
  },
  {
   "s": "Andebol",
@@ -2392,11 +2392,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "sábado 12 dezembro|GDRAR|SL Benfica",
-  "n": 11,
-  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "verificado": "2026-12-12T22:43:46Z",
   "at": "2026-12-13T20:04:07Z"
  },
