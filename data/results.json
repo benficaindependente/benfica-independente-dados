@@ -302,6 +302,16 @@
  {
   "s": "Basquetebol Feminino",
   "c": "Campeonato Nacional Liga Feminina | 26/27",
+  "h": "SL Benfica",
+  "a": "Sporting CP",
+  "hg": 78,
+  "ag": 66,
+  "v": "Pavilhão Fidelidade",
+  "d": "domingo 20 dezembro"
+ },
+ {
+  "s": "Basquetebol Feminino",
+  "c": "Campeonato Nacional Liga Feminina | 26/27",
   "h": "GDRAR",
   "a": "SL Benfica",
   "hg": 55,
@@ -388,16 +398,6 @@
   "ag": 61,
   "v": "Stadtgartenhalle Saarlouis",
   "d": "quarta-feira 04 novembro"
- },
- {
-  "s": "Basquetebol Feminino",
-  "c": "Campeonato Nacional Liga Feminina | 26/27",
-  "h": "SL Benfica",
-  "a": "BC Barcelos",
-  "hg": 76,
-  "ag": 70,
-  "v": "Pavilhão Fidelidade",
-  "d": "sábado 31 outubro"
  },
  {
   "s": "Futsal",
