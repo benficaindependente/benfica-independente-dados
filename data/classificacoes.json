@@ -1696,6 +1696,17 @@
   "t": [
    [
     1,
+    "SL Benfica",
+    34,
+    13,
+    11,
+    0,
+    2,
+    36,
+    7
+   ],
+   [
+    2,
     "FC Porto",
     32,
     12,
@@ -1703,17 +1714,6 @@
     0,
     1,
     34,
-    7
-   ],
-   [
-    2,
-    "SL Benfica",
-    31,
-    12,
-    10,
-    0,
-    2,
-    33,
     7
    ],
    [
@@ -1741,24 +1741,24 @@
    [
     5,
     "SC Braga",
-    18,
-    11,
-    6,
+    21,
+    13,
+    7,
     0,
-    5,
-    23,
-    21
+    6,
+    27,
+    24
    ],
    [
     6,
     "Clube K",
-    16,
-    11,
-    5,
+    19,
+    12,
+    6,
     0,
     6,
-    18,
-    19
+    21,
+    20
    ],
    [
     7,
@@ -1784,57 +1784,57 @@
    ],
    [
     9,
-    "GC Vilacondense",
-    11,
-    12,
+    "Vitória SC",
+    15,
+    13,
     4,
     0,
-    8,
-    15,
-    27
+    9,
+    22,
+    30
    ],
    [
     10,
-    "Vitória SC",
-    12,
-    12,
-    3,
+    "GC Vilacondense",
+    11,
+    13,
+    4,
     0,
     9,
-    19,
+    15,
     30
    ],
    [
     11,
     "PV Colégio Efanor",
     9,
-    12,
+    13,
     3,
     0,
-    9,
+    10,
     15,
-    30
+    33
    ],
    [
     12,
     "CD Fiães",
     0,
-    12,
+    13,
     0,
     0,
-    12,
+    13,
     2,
-    36
+    39
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
-  "j": 12,
+  "n": 13,
+  "ult": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
+  "j": 13,
   "ok": true,
-  "u": "domingo 13 dezembro|SL Benfica|Clube K",
-  "verificado": "2026-12-13T20:23:48Z",
-  "at": "2026-12-13T20:13:49Z"
+  "u": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
+  "verificado": "2026-12-20T17:13:35Z",
+  "at": "2026-12-20T17:13:35Z"
  },
  {
   "s": "Futsal",

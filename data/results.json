@@ -1103,6 +1103,16 @@
   "s": "Voleibol Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SL Benfica",
+  "a": "PV Colégio Efanor",
+  "hg": 3,
+  "ag": 0,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "domingo 20 dezembro"
+ },
+ {
+  "s": "Voleibol Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "SL Benfica",
   "a": "Clube K",
   "hg": 3,
   "ag": 0,
@@ -1188,16 +1198,6 @@
   "ag": 3,
   "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "d": "quarta-feira 04 novembro"
- },
- {
-  "s": "Voleibol Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "Leixões SC",
-  "a": "SL Benfica",
-  "hg": 3,
-  "ag": 2,
-  "v": "Nave Ilídio Ramos ",
-  "d": "domingo 01 novembro"
  },
  {
   "s": "Rugby",
