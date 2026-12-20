@@ -402,6 +402,16 @@
  {
   "s": "Futsal",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SC Ferreira Zêzere",
+  "a": "SL Benfica",
+  "hg": 2,
+  "ag": 3,
+  "v": "Pavilhão Municipal Ferreira Do Zêzere",
+  "d": "domingo 20 dezembro"
+ },
+ {
+  "s": "Futsal",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SL Benfica",
   "a": "SCU Torreense",
   "hg": 5,
@@ -488,16 +498,6 @@
   "ag": 3,
   "v": "Sporthal Jo Gerrishal",
   "d": "quinta-feira 29 outubro"
- },
- {
-  "s": "Futsal",
-  "c": "UEFA Futsal Champions League | 26/27",
-  "h": "SL Benfica",
-  "a": "FC HIT Kyiv",
-  "hg": 4,
-  "ag": 4,
-  "v": "Sporthal Jo Gerrishal",
-  "d": "quarta-feira 28 outubro"
  },
  {
   "s": "Futsal Feminino",
