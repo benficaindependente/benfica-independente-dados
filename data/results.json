@@ -1822,6 +1822,17 @@
  {
   "s": "Futebol",
   "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
+  "h": "AA Santarém",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 5,
+  "v": "Campo Escola Superior Agrária ",
+  "d": "domingo 20 dezembro",
+  "k": "Sub-15"
+ },
+ {
+  "s": "Futebol",
+  "c": "Campeonato Nacional de Iniciados Sub 15 | 26/27",
   "h": "SL Benfica",
   "a": "SC Farense",
   "hg": 4,
@@ -1905,17 +1916,6 @@
   "ag": 3,
   "v": "Estádio CGD Aurélio Pereira",
   "d": "sábado 21 novembro",
-  "k": "Sub-15"
- },
- {
-  "s": "Futebol",
-  "c": "Campeonato Nacional Sub 15 II Divisão | 26/27",
-  "h": "SL Benfica",
-  "a": "Efbo",
-  "hg": 3,
-  "ag": 0,
-  "v": "Benfica Campus (campo 7)",
-  "d": "quarta-feira 18 novembro",
   "k": "Sub-15"
  }
 ]
