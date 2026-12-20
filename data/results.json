@@ -1002,6 +1002,16 @@
  {
   "s": "Voleibol",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "SL Benfica",
+  "a": "Castêlo da Maia GC",
+  "hg": 3,
+  "ag": 0,
+  "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "d": "domingo 20 dezembro"
+ },
+ {
+  "s": "Voleibol",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "Sporting CP",
   "a": "SL Benfica",
   "hg": 3,
@@ -1088,16 +1098,6 @@
   "ag": 0,
   "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "d": "sábado 14 novembro"
- },
- {
-  "s": "Voleibol",
-  "c": "Campeonato Nacional Masculino | 26/27",
-  "h": "AA Espinho",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 3,
-  "v": "Pavilhão Arquitecto Jerónimo Reis.",
-  "d": "sábado 07 novembro"
  },
  {
   "s": "Voleibol Feminino",
