@@ -1078,6 +1078,17 @@
    ],
    [
     6,
+    "ABC de Braga /OBO Bettermann",
+    23,
+    13,
+    5,
+    0,
+    8,
+    310,
+    320
+   ],
+   [
+    7,
     "AD Academia Andebol SPS /Multisac",
     23,
     13,
@@ -1088,18 +1099,18 @@
     356
    ],
    [
-    7,
-    "ABC de Braga /OBO Bettermann",
-    22,
+    8,
+    "Juve LIS",
+    19,
     12,
-    5,
-    0,
-    7,
-    294,
-    300
+    3,
+    1,
+    8,
+    266,
+    314
    ],
    [
-    8,
+    9,
     "Alavarium",
     18,
     13,
@@ -1108,17 +1119,6 @@
     10,
     289,
     372
-   ],
-   [
-    9,
-    "Juve LIS",
-    16,
-    11,
-    2,
-    1,
-    8,
-    246,
-    298
    ],
    [
     10,
@@ -1137,9 +1137,10 @@
   "ult": "2026-12-19 18:00|CDE GIL EANES|SL BENFICA",
   "j": 14,
   "prova": true,
-  "ok": false,
-  "u": null,
-  "at": "2026-12-20T15:34:32Z"
+  "ok": true,
+  "u": "2026-12-19 18:00|CDE GIL EANES|SL BENFICA",
+  "verificado": "2026-12-20T17:04:25Z",
+  "at": "2026-12-20T17:04:25Z"
  },
  {
   "s": "Andebol",
