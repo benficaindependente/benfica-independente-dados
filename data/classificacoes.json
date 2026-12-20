@@ -1148,6 +1148,17 @@
   "t": [
    [
     1,
+    "FC Porto",
+    51,
+    17,
+    17,
+    0,
+    0,
+    709,
+    456
+   ],
+   [
+    2,
     "Sporting CP",
     49,
     17,
@@ -1158,26 +1169,15 @@
     457
    ],
    [
-    2,
-    "FC Porto",
-    48,
-    16,
-    16,
-    0,
-    0,
-    666,
-    426
-   ],
-   [
     3,
     "Marítimo Madeira Andebol SAD",
-    42,
-    16,
+    43,
+    17,
     13,
     0,
-    3,
-    508,
-    453
+    4,
+    538,
+    496
    ],
    [
     4,
@@ -1284,9 +1284,10 @@
   "ult": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
   "j": 17,
   "prova": true,
-  "ok": false,
-  "u": null,
-  "at": "2026-12-19T22:53:45Z"
+  "ok": true,
+  "u": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
+  "verificado": "2026-12-20T16:43:59Z",
+  "at": "2026-12-20T16:43:59Z"
  },
  {
   "s": "Hóquei em Patins",
@@ -2098,11 +2099,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-08T22:34:19Z",
   "at": "2026-12-08T22:34:19Z"
  },
@@ -2245,11 +2246,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
   "j": 11,
   "ok": true,
   "u": "sábado 19 dezembro|SL Benfica|CD Póvoa",
+  "n": 11,
+  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
   "verificado": "2026-12-19T17:14:21Z",
   "at": "2026-12-19T22:34:29Z"
  },
