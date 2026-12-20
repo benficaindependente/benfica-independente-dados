@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -1137,9 +1135,8 @@
   "ult": "2026-12-19 18:00|CDE GIL EANES|SL BENFICA",
   "j": 14,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-19 18:00|CDE GIL EANES|SL BENFICA",
-  "verificado": "2026-12-19T19:34:44Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-19T19:34:44Z"
  },
  {
