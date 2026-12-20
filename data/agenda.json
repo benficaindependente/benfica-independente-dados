@@ -1,26 +1,5 @@
 [
  {
-  "t": 1797672600000,
-  "title": "Campeonato Nacional de Clubes",
-  "detail": "1ª Jornada 09h30: 1ª Sessão | 17h00: 2ª Sessão",
-  "loc": "Piscinas Municipais Albufeira",
-  "sport": "Natação"
- },
- {
-  "t": 1797694200000,
-  "title": "Benfica Challenge",
-  "detail": "Desafios para famílias com crianças entre os 8 e os 13 anos marcação prévia obrigatória | mais informações em slbenfica.pt",
-  "loc": "Museu Benfica - Cosme Damião",
-  "sport": "Museu Benfica – Cosme Damião"
- },
- {
-  "t": 1797703200000,
-  "title": "Cinema ao Ar Livre",
-  "detail": "O Grinch (v ersão de animação dobrada em português ) | mais informações em: slbenfica.pt |",
-  "loc": "Estádio da Luz - Piso 1 da Bancada Sagres",
-  "sport": "Clube"
- },
- {
   "t": 1797759000000,
   "title": "Campeonato Nacional de Clubes",
   "detail": "2ª Jornada 09h30: 1ª Sessão | 16 h30: 2ª Sessão",
@@ -470,16 +449,16 @@
  },
  {
   "t": 1801328400000,
-  "title": "Batalha AC vs SL Benfica 'B'",
-  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
-  "loc": "MUN. Batalha",
+  "title": "SL Benfica vs C Naval Setubalense",
+  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
+  "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
  },
  {
   "t": 1801328400000,
-  "title": "SL Benfica vs C Naval Setubalense",
-  "detail": "Campeonato Nacional Sub 18 Masculino - 1a Fase - Zona 4 (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Batalha AC vs SL Benfica 'B'",
+  "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
+  "loc": "MUN. Batalha",
   "sport": "Andebol"
  },
  {
