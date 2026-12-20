@@ -101,6 +101,16 @@
  },
  {
   "s": "Futebol Feminino",
+  "c": "LIGA BPI | 26/27",
+  "h": "SL Benfica",
+  "a": "Valadares Gaia",
+  "hg": 3,
+  "ag": 1,
+  "v": "Benfica Campus (campo 1)",
+  "d": "domingo 20 dezembro"
+ },
+ {
+  "s": "Futebol Feminino",
   "c": "Liga dos Campeões Feminina UEFA | 2026/27",
   "h": "HB Køge",
   "a": "SL Benfica",
@@ -188,16 +198,6 @@
   "ag": 1,
   "v": "Estádio do Sport Lisboa e Benfica",
   "d": "sábado 24 outubro"
- },
- {
-  "s": "Futebol Feminino",
-  "c": "LIGA BPI | 26/27",
-  "h": "CS Marítimo",
-  "a": "SL Benfica",
-  "hg": 0,
-  "ag": 4,
-  "v": "Campo Imaculada Conceição",
-  "d": "domingo 18 outubro"
  },
  {
   "s": "Basquetebol",
