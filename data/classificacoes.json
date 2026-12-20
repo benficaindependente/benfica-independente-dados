@@ -350,11 +350,11 @@
    ]
   ],
   "src": "clube",
-  "n": 16,
-  "ult": "sábado 19 dezembro|SL Benfica|Santa Clara SAD",
   "j": 16,
   "ok": true,
   "u": "sábado 19 dezembro|SL Benfica|Santa Clara SAD",
+  "n": 16,
+  "ult": "sábado 19 dezembro|SL Benfica|Santa Clara SAD",
   "verificado": "2026-12-19T17:14:21Z",
   "at": "2026-12-19T17:14:21Z"
  },
@@ -747,130 +747,6 @@
   "ok": null,
   "u": null,
   "at": "2026-12-10T09:23:49Z"
- },
- {
-  "s": "Futebol",
-  "k": "Sub-15",
-  "c": "Campeonato Nacional Futebol Sub-15 1.ª fase | Série Sul",
-  "t": [
-   [
-    1,
-    "SL Benfica",
-    48,
-    17,
-    16,
-    0,
-    1,
-    63,
-    18
-   ],
-   [
-    2,
-    "Sporting",
-    41,
-    16,
-    13,
-    2,
-    1,
-    53,
-    14
-   ],
-   [
-    3,
-    "Belenenses",
-    30,
-    16,
-    9,
-    3,
-    4,
-    43,
-    21
-   ],
-   [
-    4,
-    "FC Alverca",
-    24,
-    16,
-    6,
-    6,
-    4,
-    24,
-    23
-   ],
-   [
-    5,
-    "Académica de Santarém",
-    23,
-    17,
-    7,
-    2,
-    8,
-    31,
-    26
-   ],
-   [
-    6,
-    "Estoril",
-    20,
-    16,
-    6,
-    2,
-    8,
-    23,
-    33
-   ],
-   [
-    7,
-    "Vitória FC",
-    14,
-    16,
-    4,
-    2,
-    10,
-    11,
-    29
-   ],
-   [
-    8,
-    "Farense",
-    13,
-    15,
-    3,
-    4,
-    8,
-    12,
-    28
-   ],
-   [
-    9,
-    "Portimonense",
-    12,
-    16,
-    4,
-    0,
-    12,
-    15,
-    47
-   ],
-   [
-    10,
-    "Ançã",
-    4,
-    15,
-    1,
-    1,
-    13,
-    9,
-    45
-   ]
-  ],
-  "src": "clube",
-  "n": 5,
-  "ult": "terça-feira 08 dezembro|SL Benfica|SC Farense",
-  "j": 17,
-  "ok": null,
-  "u": null,
-  "at": "2026-12-20T13:43:35Z"
  },
  {
   "s": "Futebol",
@@ -1284,9 +1160,8 @@
   "ult": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
   "j": 17,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
-  "verificado": "2026-12-19T22:53:45Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-19T22:53:45Z"
  },
  {
@@ -1542,153 +1417,6 @@
   "at": "2026-12-19T22:43:44Z"
  },
  {
-  "s": "Voleibol",
-  "k": "",
-  "c": "Campeonato Nacional Voleibol",
-  "t": [
-   [
-    1,
-    "Sporting",
-    32,
-    11,
-    11,
-    0,
-    0,
-    33,
-    8
-   ],
-   [
-    2,
-    "SL Benfica",
-    28,
-    11,
-    9,
-    0,
-    2,
-    31,
-    10
-   ],
-   [
-    3,
-    "Leixões",
-    22,
-    11,
-    8,
-    0,
-    3,
-    25,
-    14
-   ],
-   [
-    4,
-    "SC Espinho",
-    22,
-    11,
-    8,
-    0,
-    3,
-    25,
-    15
-   ],
-   [
-    5,
-    "Vitória SC",
-    22,
-    11,
-    8,
-    0,
-    3,
-    27,
-    20
-   ],
-   [
-    6,
-    "AA São Mamede",
-    17,
-    11,
-    5,
-    0,
-    6,
-    21,
-    21
-   ],
-   [
-    7,
-    "Ala Nun'Álvares",
-    13,
-    11,
-    5,
-    0,
-    6,
-    21,
-    25
-   ],
-   [
-    8,
-    "Clube K",
-    13,
-    11,
-    4,
-    0,
-    7,
-    17,
-    26
-   ],
-   [
-    9,
-    "VC Viana",
-    12,
-    11,
-    3,
-    0,
-    8,
-    17,
-    24
-   ],
-   [
-    10,
-    "AA Espinho",
-    9,
-    11,
-    3,
-    0,
-    8,
-    14,
-    25
-   ],
-   [
-    11,
-    "Castêlo da Maia",
-    8,
-    11,
-    2,
-    0,
-    9,
-    14,
-    28
-   ],
-   [
-    12,
-    "CA Madalena",
-    0,
-    11,
-    0,
-    0,
-    11,
-    4,
-    33
-   ]
-  ],
-  "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 19 dezembro|Sporting CP|SL Benfica",
-  "j": 11,
-  "ok": true,
-  "u": "sábado 19 dezembro|Sporting CP|SL Benfica",
-  "verificado": "2026-12-19T21:14:28Z",
-  "at": "2026-12-19T21:14:28Z"
- },
- {
   "s": "Voleibol Feminino",
   "k": "",
   "c": "Campeonato Nacional Feminino Voleibol",
@@ -1827,11 +1555,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
   "j": 12,
   "ok": true,
   "u": "domingo 13 dezembro|SL Benfica|Clube K",
+  "n": 12,
+  "ult": "domingo 13 dezembro|SL Benfica|Clube K",
   "verificado": "2026-12-13T20:23:48Z",
   "at": "2026-12-13T20:13:49Z"
  },
@@ -2393,11 +2121,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "sábado 12 dezembro|GDRAR|SL Benfica",
+  "n": 11,
+  "ult": "sábado 12 dezembro|GDRAR|SL Benfica",
   "verificado": "2026-12-12T22:43:46Z",
   "at": "2026-12-13T20:04:07Z"
  },

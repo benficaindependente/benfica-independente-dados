@@ -29,8 +29,8 @@
   "resultados_Futebol_Sub-17": 10,
   "resultados_Futebol_Sub-15": 9,
   "resultados_incoerentes": 0,
-  "classificacoes": 21,
-  "classificacoes_confirmadas": 13,
+  "classificacoes": 19,
+  "classificacoes_confirmadas": 11,
   "live": "none",
   "cronicas": 28,
   "europeia": "Liga Europa",
@@ -48,5 +48,5 @@
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-20T14:17:25Z"
+ "atualizado": "2026-12-20T14:32:16Z"
 }
