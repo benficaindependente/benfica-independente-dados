@@ -902,6 +902,16 @@
  {
   "s": "Andebol Feminino",
   "c": "Campeonato Nacional Feminino | 26/27",
+  "h": "CDE Gil Eanes",
+  "a": "SL Benfica",
+  "hg": 27,
+  "ag": 36,
+  "v": "Pavilhão da Escola Secundária Gil Eanes",
+  "d": "sábado 19 dezembro"
+ },
+ {
+  "s": "Andebol Feminino",
+  "c": "Campeonato Nacional Feminino | 26/27",
   "h": "SL Benfica",
   "a": "ABC de Braga",
   "hg": 33,
@@ -988,16 +998,6 @@
   "ag": 20,
   "v": "Pavilhão Nº 2 (Estádio do SL Benfica)",
   "d": "domingo 18 outubro"
- },
- {
-  "s": "Andebol Feminino",
-  "c": "Campeonato Nacional Feminino | 26/27",
-  "h": "Alavarium ACA",
-  "a": "SL Benfica",
-  "hg": 15,
-  "ag": 36,
-  "v": "Pavilhão Municipal Mariana Lopes",
-  "d": "sábado 17 outubro"
  },
  {
   "s": "Voleibol",
