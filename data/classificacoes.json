@@ -226,10 +226,8 @@
    ]
   ],
   "src": "clube",
-  "n": 16,
-  "ult": "sexta-feira 18 dezembro|Estoril Praia|SL Benfica",
   "j": 15,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-18T20:00:58Z"
  },
@@ -865,8 +863,6 @@
    ]
   ],
   "src": "clube",
-  "n": 6,
-  "ult": "domingo 20 dezembro|AA Santarém|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -2394,11 +2390,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Sporting CP",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Sporting CP",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Sporting CP",
   "verificado": "2026-12-20T20:54:15Z",
   "at": "2026-12-20T20:54:15Z"
  },
