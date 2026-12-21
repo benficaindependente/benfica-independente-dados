@@ -590,13 +590,21 @@ def parse_results(page, sport):
     return out
 
 
+_EPOCA_RX = re.compile(r"(?<!\d)(?:20)?(\d{2})/(\d{2})(?!\d)")
+
+
+def _epoca_de(comp):
+    m = _EPOCA_RX.search(comp or "")
+    return f"{m.group(1)}/{m.group(2)}" if m else None
+
+
 def one_sport(sport):
     name, sid, male = sport
     if name == "Futebol":
         agora = datetime.now(LISBON)
         ano_ini = agora.year if agora.month >= 7 else agora.year - 1
         epoca_curta = f"{ano_ini % 100:02d}/{(ano_ini + 1) % 100:02d}"
-        pages = range(0, 8)
+        pages = range(0, 10)
     else:
         epoca_curta = None
         pages = (0,)
@@ -623,17 +631,20 @@ def one_sport(sport):
             break
         if not got_page:
             break
-        novos_epoca = 0
+        chegou_epoca_anterior = False
         for r in got_page:
-            if epoca_curta and epoca_curta not in (r.get("c") or ""):
+            ep = _epoca_de(r.get("c")) if epoca_curta else None
+            if epoca_curta and ep and ep != epoca_curta:
+                chegou_epoca_anterior = True
+                continue
+            # Jogos sem "26/27" no nome (ex.: Amigáveis, Eusébio Cup, Supertaça) são da época atual enquanto não entrarmos na época anterior.
+            if chegou_epoca_anterior:
                 continue
             chave = (r.get("c", ""), r.get("d", ""), r.get("h", ""), r.get("a", ""))
             if chave not in vistos:
                 vistos.add(chave)
                 out.append(r)
-                novos_epoca += 1
-        # No Futebol, se esta página já não trouxe nenhum jogo da época atual, pára de paginar.
-        if epoca_curta and pnum > 0 and novos_epoca == 0:
+        if epoca_curta and chegou_epoca_anterior:
             break
     return name, out
 
@@ -772,7 +783,8 @@ def do_results():
             epoca_curta = f"{ano_ini % 100:02d}/{(ano_ini + 1) % 100:02d}"
             comb, vistos = [], set()
             for r in got + antes:
-                if r not in got and epoca_curta not in (r.get("c") or ""):
+                ep = _epoca_de(r.get("c"))
+                if r not in got and ep and ep != epoca_curta:
                     continue
                 chave = (r.get("c", ""), r.get("d", ""), r.get("h", ""), r.get("a", ""))
                 if chave not in vistos:
