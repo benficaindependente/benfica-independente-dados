@@ -1828,11 +1828,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 13,
-  "ult": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
   "j": 13,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
+  "n": 13,
+  "ult": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
   "verificado": "2026-12-20T17:13:35Z",
   "at": "2026-12-20T22:04:11Z"
  },
@@ -1975,11 +1975,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
+  "n": 11,
+  "ult": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
   "verificado": "2026-12-20T22:43:56Z",
   "at": "2026-12-20T22:43:56Z"
  },
@@ -2100,160 +2100,13 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-08T22:34:19Z",
   "at": "2026-12-08T22:34:19Z"
- },
- {
-  "s": "Basquetebol",
-  "k": "",
-  "c": "Liga Betclic Masculina de Basquetebol",
-  "t": [
-   [
-    1,
-    "SL Benfica",
-    21,
-    11,
-    10,
-    0,
-    1,
-    985,
-    825
-   ],
-   [
-    2,
-    "FC Porto",
-    21,
-    11,
-    10,
-    0,
-    1,
-    1018,
-    876
-   ],
-   [
-    3,
-    "Ovarense",
-    20,
-    11,
-    9,
-    0,
-    2,
-    997,
-    858
-   ],
-   [
-    4,
-    "UD Oliveirense",
-    18,
-    11,
-    7,
-    0,
-    4,
-    995,
-    959
-   ],
-   [
-    5,
-    "Sporting",
-    17,
-    11,
-    6,
-    0,
-    5,
-    928,
-    860
-   ],
-   [
-    6,
-    "SC Braga",
-    17,
-    11,
-    6,
-    0,
-    5,
-    972,
-    914
-   ],
-   [
-    7,
-    "CA Queluz",
-    17,
-    11,
-    6,
-    0,
-    5,
-    940,
-    966
-   ],
-   [
-    8,
-    "CD Póvoa",
-    15,
-    11,
-    4,
-    0,
-    7,
-    792,
-    862
-   ],
-   [
-    9,
-    "Vitória SC",
-    15,
-    11,
-    4,
-    0,
-    7,
-    808,
-    926
-   ],
-   [
-    10,
-    "CAB Madeira",
-    14,
-    11,
-    3,
-    0,
-    8,
-    903,
-    944
-   ],
-   [
-    11,
-    "Portimonense",
-    12,
-    11,
-    1,
-    0,
-    10,
-    849,
-    1011
-   ],
-   [
-    12,
-    "CP Esgueira",
-    11,
-    11,
-    0,
-    0,
-    11,
-    883,
-    1069
-   ]
-  ],
-  "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
-  "j": 11,
-  "ok": true,
-  "u": "sábado 19 dezembro|SL Benfica|CD Póvoa",
-  "verificado": "2026-12-19T17:14:21Z",
-  "at": "2026-12-19T22:34:29Z"
  },
  {
   "s": "Basquetebol Feminino",
@@ -2394,11 +2247,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Sporting CP",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Sporting CP",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Sporting CP",
   "verificado": "2026-12-20T20:54:15Z",
   "at": "2026-12-20T20:54:15Z"
  },
