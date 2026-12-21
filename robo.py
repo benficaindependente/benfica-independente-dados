@@ -592,19 +592,36 @@ def parse_results(page, sport):
 
 def one_sport(sport):
     name, sid, male = sport
-    body = {"filters": {"Menu": "last", "Modality": sid, "IsMaleTeam": male, "Rank": MAIN_TEAM,
-                        "Tournaments": [], "Seasons": [], "PageNumber": 0}}
-    for attempt in range(2):
-        try:
-            page = post_json(RESULTS_URL, body, timeout=150)
-            got = parse_results(page, name)
-            if not got and "calendar-item-description-" in page:
-                return name, None                  # há jogos na página mas não se conseguem ler: é uma falha
-            return name, got
-        except Exception as e:
-            log("resultados", name, "falhou:", type(e).__name__)
-            time.sleep(5)
-    return name, None
+    pages = (0, 1, 2) if name == "Futebol" else (0,)
+    out, vistos = [], set()
+    for pnum in pages:
+        body = {"filters": {"Menu": "last", "Modality": sid, "IsMaleTeam": male, "Rank": MAIN_TEAM,
+                            "Tournaments": [], "Seasons": [], "PageNumber": pnum}}
+        got_page = None
+        for attempt in range(2):
+            try:
+                page = post_json(RESULTS_URL, body, timeout=150)
+                got = parse_results(page, name)
+                if not got and "calendar-item-description-" in page:
+                    got_page = None
+                    break
+                got_page = got
+                break
+            except Exception as e:
+                log("resultados", name, f"p{pnum} falhou:", type(e).__name__)
+                time.sleep(5)
+        if got_page is None:
+            if pnum == 0:
+                return name, None
+            break
+        if not got_page:
+            break
+        for r in got_page:
+            chave = (r.get("c", ""), r.get("d", ""), r.get("h", ""), r.get("a", ""))
+            if chave not in vistos:
+                vistos.add(chave)
+                out.append(r)
+    return name, out
 
 
 YOUTH_RX = re.compile(r"\bsub[\s-]?\d|juniores|juvenis|iniciados|infantis|benjamins|traquinas|liga jovem|youth|next gen|revela[çc][ãa]o|\bB\b", re.I)
@@ -734,6 +751,22 @@ def do_results():
         if got is None or (not got and antes):
             merged += antes  # falhou: mantém o que havia
             falhas.append(name)
+        elif name == "Futebol":
+            # Acumula todos os resultados da época atual (inclui todas as eliminatórias das Taças, sem cortar nos 10).
+            agora = datetime.now(LISBON)
+            ano_ini = agora.year if agora.month >= 7 else agora.year - 1
+            epoca_curta = f"{ano_ini % 100:02d}/{(ano_ini + 1) % 100:02d}"
+            comb, vistos = [], set()
+            for r in got + antes:
+                if r not in got and epoca_curta not in (r.get("c") or ""):
+                    continue
+                chave = (r.get("c", ""), r.get("d", ""), r.get("h", ""), r.get("a", ""))
+                if chave not in vistos:
+                    vistos.add(chave)
+                    comb.append(r)
+            merged += comb[:65]
+            if comb:
+                status["robo"]["resultados_" + name] = len(comb)
         else:
             merged += got
             if got:
@@ -1587,7 +1620,7 @@ def do_summaries():
         finished.append((t, e["id"], league))
     finished.sort(reverse=True)
     fetched = written = 0
-    for t, eid, league in finished[:40]:
+    for t, eid, league in finished[:65]:
         old = done.get(eid)
         if old:
             old["video"] = ""
@@ -1627,7 +1660,7 @@ def do_summaries():
             "title": "", "text": "", "agent": False, "v": 2,
             "video": match_video(f["home"], f["away"], t, highlights),
         }
-    out = sorted(done.values(), key=lambda m: -m["t"])[:40]
+    out = sorted(done.values(), key=lambda m: -m["t"])[:65]
     save("summaries.json", out)
     status["agente" if any(m.get("agent") for m in out) else "robo"]["cronicas"] = len(out)
     log("crónicas:", len(out), "dados novos:", fetched, "textos novos:", written)
