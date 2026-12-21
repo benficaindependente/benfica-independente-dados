@@ -100,6 +100,196 @@
   "d": "segunda-feira 02 novembro"
  },
  {
+  "s": "Futebol",
+  "c": "Taça da Liga 26/27",
+  "h": "SL Benfica",
+  "a": "Gil Vicente FC",
+  "hg": 4,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 29 outubro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "Santa Clara",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 2,
+  "v": "Estádio de Sao Miguel",
+  "d": "segunda-feira 26 outubro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "Omonia FC",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 4,
+  "v": "Estádio GSP",
+  "d": "quinta-feira 22 outubro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "SL Benfica",
+  "a": "Celtic Glasgow",
+  "hg": 4,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 15 outubro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "Vitória SC",
+  "hg": 2,
+  "ag": 0,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "domingo 11 outubro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "FC Porto",
+  "a": "SL Benfica",
+  "hg": 3,
+  "ag": 1,
+  "v": "Estádio do Dragão",
+  "d": "domingo 20 setembro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "AC Milan",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 2,
+  "v": "San Siro",
+  "d": "quarta-feira 16 setembro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "Gil Vicente FC",
+  "hg": 3,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "domingo 13 setembro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "Moreirense FC",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 4,
+  "v": "Comendador Joaquim de Almeida Freitas",
+  "d": "quarta-feira 09 setembro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "CS Marítimo",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 3,
+  "v": "Estádio do Marítimo",
+  "d": "sábado 05 setembro"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "Estoril Praia",
+  "hg": 2,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "segunda-feira 31 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "AGF Aarhus",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 3,
+  "v": "Cepheus Park Randers",
+  "d": "quinta-feira 27 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "SL Benfica",
+  "a": "AGF Aarhus",
+  "hg": 3,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 20 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "Casa Pia AC",
+  "a": "SL Benfica",
+  "hg": 0,
+  "ag": 7,
+  "v": "Estádio Municipal de Rio Maior",
+  "d": "segunda-feira 17 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "Heart of Midlothian",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 1,
+  "v": "Tynecastle Park",
+  "d": "quinta-feira 13 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Portugal 26/27",
+  "h": "SL Benfica",
+  "a": "Académico Viseu FC",
+  "hg": 2,
+  "ag": 2,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "domingo 09 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "SL Benfica",
+  "a": "Heart of Midlothian",
+  "hg": 6,
+  "ag": 1,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 06 agosto"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "SL Benfica",
+  "a": "FC St. Gallen 1879",
+  "hg": 5,
+  "ag": 0,
+  "v": "Estádio do Sport Lisboa e Benfica",
+  "d": "quinta-feira 30 julho"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Europa UEFA 26/27",
+  "h": "FC St. Gallen 1879",
+  "a": "SL Benfica",
+  "hg": 2,
+  "ag": 1,
+  "v": "Berit Sitterstadion",
+  "d": "quinta-feira 23 julho"
+ },
+ {
   "s": "Futebol Feminino",
   "c": "LIGA BPI | 26/27",
   "h": "SL Benfica",
