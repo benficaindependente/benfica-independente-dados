@@ -107,5 +107,24 @@
   "golos_b": 3,
   "golos_r": 1,
   "onze": []
+ },
+ {
+  "jogo": "401885360",
+  "titulo": "Rio Ave - Benfica",
+  "golos_b": 5,
+  "golos_r": 2,
+  "onze": [
+   "Anatoliy Trubin",
+   "Clément Lenglet",
+   "Tomás Araújo",
+   "Samuel Dahl",
+   "Alexander Bah",
+   "Claudio Echeverri",
+   "João Palhinha",
+   "Fredrik Aursnes",
+   "Vangelis Pavlidis",
+   "Gianluca Prestianni",
+   "Andreas Schjelderup"
+  ]
  }
 ]
