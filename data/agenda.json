@@ -322,20 +322,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1800817200000,
-  "title": "SL Benfica vs Biblioteca IR",
-  "detail": "Campeonato Nacional Feminino - Jornada 8 (F)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1801085400000,
-  "title": "AD Valongo / Colquímica vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 9 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1801166400000,
   "title": "SL Benfica vs AZ Alkmaar",
   "detail": "Liga Europa UEFA 26/27 - Jornada 8 (M)",
@@ -362,13 +348,6 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 14 (F)",
   "loc": "Pavilhão Municipal Napoleão Guerra",
   "sport": "Futsal"
- },
- {
-  "t": 1801325700000,
-  "title": "A Stuart HC Massamá vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino - Jornada 9 (F)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1801328400000,
@@ -404,13 +383,6 @@
   "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 5 (F)",
   "loc": "Piscina do Clube Fluvial Portuense",
   "sport": "Polo Aquático"
- },
- {
-  "t": 1801335600000,
-  "title": "SL Benfica vs HC Braga SAD/SPORMEX",
-  "detail": "Campeonato Nacional Masculino - Jornada 10 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1801337400000,
@@ -469,25 +441,11 @@
   "sport": "Andebol"
  },
  {
-  "t": 1801688400000,
-  "title": "AD Oeiras vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 12 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1801872000000,
   "title": "SL Benfica vs Vitória SC",
   "detail": "Taça de Portugal Masculina - Jornada 1 (M)",
   "loc": "PAV. LUZ 2",
   "sport": "Andebol"
- },
- {
-  "t": 1801926000000,
-  "title": "SL Benfica vs SCT / UP TOMAR",
-  "detail": "Campeonato Nacional Masculino - Jornada 11 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1801933200000,
@@ -523,13 +481,6 @@
   "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 7 (F)",
   "loc": "Piscina Algés e Dafundo",
   "sport": "Polo Aquático"
- },
- {
-  "t": 1802023200000,
-  "title": "SL Benfica vs HC Sintra",
-  "detail": "Campeonato Nacional Feminino - Jornada 10 (F)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1802287800000,
@@ -586,13 +537,6 @@
   "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 3 (F)",
   "loc": "Piscina Algés e Dafundo",
   "sport": "Polo Aquático"
- },
- {
-  "t": 1803135600000,
-  "title": "SL Benfica vs OC Barcelos SAD",
-  "detail": "Campeonato Nacional Masculino - Jornada 13 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1803142800000,
@@ -665,20 +609,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1803826800000,
-  "title": "SL Benfica vs FC Porto",
-  "detail": "Campeonato Nacional Masculino - Jornada 14 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1804107600000,
-  "title": "Riba d' Ave HC / CSJ Group vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 15 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1804345200000,
   "title": "SL Benfica 'B' vs BOA-Hora FC",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
@@ -712,13 +642,6 @@
   "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 10 (F)",
   "loc": "Piscina Algés e Dafundo",
   "sport": "Polo Aquático"
- },
- {
-  "t": 1804446000000,
-  "title": "SL Benfica vs Sporting CP",
-  "detail": "Campeonato Nacional Masculino - Jornada 16 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1804946400000,
@@ -756,13 +679,6 @@
   "sport": "Andebol"
  },
  {
-  "t": 1805556600000,
-  "title": "UD Oliveirense / Simoldes vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 17 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1805630400000,
   "title": "FC Alverca vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
@@ -791,13 +707,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1806775200000,
-  "title": "SL Benfica vs J. Pacense / Des Compagnons",
-  "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1807358400000,
   "title": "FC Famalicão vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 29 (M)",
@@ -810,13 +719,6 @@
   "detail": "Segunda Liga 26/27 - Jornada 29 (M)",
   "loc": "Benfica Campus",
   "sport": "Futebol"
- },
- {
-  "t": 1807389000000,
-  "title": "AJ Viana vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 19 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1807963200000,
@@ -833,13 +735,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1807970400000,
-  "title": "SL Benfica vs AD Sanjoanense",
-  "detail": "Campeonato Nacional Masculino - Jornada 20 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1808568000000,
   "title": "SC Braga vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 31 (M)",
@@ -852,20 +747,6 @@
   "detail": "Segunda Liga 26/27 - Jornada 31 (M)",
   "loc": "Estádio do FC Vizela",
   "sport": "Futebol"
- },
- {
-  "t": 1808596800000,
-  "title": "Candelária SC vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 21 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1808938800000,
-  "title": "SL Benfica vs AD Valongo / Colquímica",
-  "detail": "Campeonato Nacional Masculino - Jornada 22 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1809172800000,
@@ -896,20 +777,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1809795600000,
-  "title": "HC Braga SAD/SPORMEX vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 23 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1810152000000,
-  "title": "SCT / UP TOMAR vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 24 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
   "t": 1810382400000,
   "title": "SL Benfica B vs Porto B",
   "detail": "Segunda Liga 26/27 - Jornada 34 (M)",
@@ -922,20 +789,6 @@
   "detail": "Liga Portugal 26/27 - Jornada 34 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
   "sport": "Futebol"
- },
- {
-  "t": 1810389600000,
-  "title": "SL Benfica vs AD Oeiras",
-  "detail": "Campeonato Nacional Masculino - Jornada 25 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1811005200000,
-  "title": "OC Barcelos SAD vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 26 (M)",
-  "loc": "",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1815804000000,
