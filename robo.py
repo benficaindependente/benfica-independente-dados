@@ -592,7 +592,14 @@ def parse_results(page, sport):
 
 def one_sport(sport):
     name, sid, male = sport
-    pages = (0, 1, 2) if name == "Futebol" else (0,)
+    if name == "Futebol":
+        agora = datetime.now(LISBON)
+        ano_ini = agora.year if agora.month >= 7 else agora.year - 1
+        epoca_curta = f"{ano_ini % 100:02d}/{(ano_ini + 1) % 100:02d}"
+        pages = range(0, 8)
+    else:
+        epoca_curta = None
+        pages = (0,)
     out, vistos = [], set()
     for pnum in pages:
         body = {"filters": {"Menu": "last", "Modality": sid, "IsMaleTeam": male, "Rank": MAIN_TEAM,
@@ -616,11 +623,18 @@ def one_sport(sport):
             break
         if not got_page:
             break
+        novos_epoca = 0
         for r in got_page:
+            if epoca_curta and epoca_curta not in (r.get("c") or ""):
+                continue
             chave = (r.get("c", ""), r.get("d", ""), r.get("h", ""), r.get("a", ""))
             if chave not in vistos:
                 vistos.add(chave)
                 out.append(r)
+                novos_epoca += 1
+        # No Futebol, se esta página já não trouxe nenhum jogo da época atual, pára de paginar.
+        if epoca_curta and pnum > 0 and novos_epoca == 0:
+            break
     return name, out
 
 
@@ -764,7 +778,7 @@ def do_results():
                 if chave not in vistos:
                     vistos.add(chave)
                     comb.append(r)
-            merged += comb[:65]
+            merged += comb[:80]
             if comb:
                 status["robo"]["resultados_" + name] = len(comb)
         else:
@@ -1620,7 +1634,7 @@ def do_summaries():
         finished.append((t, e["id"], league))
     finished.sort(reverse=True)
     fetched = written = 0
-    for t, eid, league in finished[:65]:
+    for t, eid, league in finished[:80]:
         old = done.get(eid)
         if old:
             old["video"] = ""
@@ -1660,7 +1674,7 @@ def do_summaries():
             "title": "", "text": "", "agent": False, "v": 2,
             "video": match_video(f["home"], f["away"], t, highlights),
         }
-    out = sorted(done.values(), key=lambda m: -m["t"])[:65]
+    out = sorted(done.values(), key=lambda m: -m["t"])[:80]
     save("summaries.json", out)
     status["agente" if any(m.get("agent") for m in out) else "robo"]["cronicas"] = len(out)
     log("crónicas:", len(out), "dados novos:", fetched, "textos novos:", written)
