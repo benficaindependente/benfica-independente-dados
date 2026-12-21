@@ -1285,9 +1285,8 @@
   "ult": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
   "j": 17,
   "prova": true,
-  "ok": true,
-  "u": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
-  "verificado": "2026-12-20T16:43:59Z",
+  "ok": false,
+  "u": null,
   "at": "2026-12-20T16:43:59Z"
  },
  {
