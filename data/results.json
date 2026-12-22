@@ -1722,6 +1722,17 @@
  {
   "s": "Futebol",
   "c": "Liga Next Gen | 26/27",
+  "h": "Gil Vicente FC",
+  "a": "SL Benfica",
+  "hg": 1,
+  "ag": 2,
+  "v": "Centro Treinos Adelino Ribeiro Novo",
+  "d": "terça-feira 22 dezembro",
+  "k": "Sub-23"
+ },
+ {
+  "s": "Futebol",
+  "c": "Liga Next Gen | 26/27",
   "h": "Estoril Praia",
   "a": "SL Benfica",
   "hg": 0,
@@ -1816,17 +1827,6 @@
   "ag": 3,
   "v": "Campo Imaculada Conceição",
   "d": "sexta-feira 25 setembro",
-  "k": "Sub-23"
- },
- {
-  "s": "Futebol",
-  "c": "Liga Next Gen | 26/27",
-  "h": "SL Benfica",
-  "a": "Torreense",
-  "hg": 3,
-  "ag": 0,
-  "v": "Benfica Campus (campo 1)",
-  "d": "sábado 19 setembro",
   "k": "Sub-23"
  },
  {
