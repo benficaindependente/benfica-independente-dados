@@ -14,6 +14,20 @@
   "sport": "Futebol"
  },
  {
+  "t": 1798291800000,
+  "title": "SL Benfica vs CA Queluz",
+  "detail": "Torneio Memorial Pedro Raimundo | 2026 - Semi Final (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
+ },
+ {
+  "t": 1798300800000,
+  "title": "AB Lisboa vs AB Setúbal",
+  "detail": "Torneio Memorial Pedro Raimundo | 2026 - Semi Final (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
+ },
+ {
   "t": 1798577100000,
   "title": "SL Benfica vs Sporting CP",
   "detail": "Liga Portugal 26/27 - Jornada 16 (M)",
