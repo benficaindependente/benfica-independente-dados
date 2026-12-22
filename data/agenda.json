@@ -1,12 +1,5 @@
 [
  {
-  "t": 1797951600000,
-  "title": "Gil Vicente FC vs SL Benfica",
-  "detail": "Liga Next Gen | 26/27 - Jornada 16 (M)",
-  "loc": "Centro Treinos Adelino Ribeiro Novo",
-  "sport": "Futebol"
- },
- {
   "t": 1798030800000,
   "title": "LANDAU Lions vs SL Benfica",
   "detail": "Fiba Europe Cup | 26/27 - Jornada 10 (M)",
@@ -201,6 +194,13 @@
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Futsal"
+ },
+ {
+  "t": 1799956800000,
+  "title": "SL Benfica vs Sopron Basket",
+  "detail": "Euro Cup Women | 26/27 - Jornada 8 (F)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
  },
  {
   "t": 1800108000000,
