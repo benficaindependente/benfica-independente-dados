@@ -168,6 +168,13 @@
   "sport": "Hóquei em Patins"
  },
  {
+  "t": 1799596800000,
+  "title": "SL Benfica vs Leixões SC",
+  "detail": "Taça de Portugal Masculina | 26/27 - 16 avos (M)",
+  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "sport": "Voleibol"
+ },
+ {
   "t": 1799600400000,
   "title": "SL Benfica vs Leixões SC",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 15 (F)",
@@ -187,13 +194,6 @@
   "detail": "Liga Portugal 26/27 - Jornada 17 (M)",
   "loc": "Estádio Municipal de Arouca",
   "sport": "Futebol"
- },
- {
-  "t": 1799784000000,
-  "title": "SL Benfica vs Leixões SC",
-  "detail": "Taça de Portugal Masculina | 26/27 - 16 avos (M)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "sport": "Voleibol"
  },
  {
   "t": 1799872200000,
