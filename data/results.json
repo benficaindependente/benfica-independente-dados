@@ -1612,6 +1612,17 @@
  {
   "s": "Futebol",
   "c": "Segunda Liga 26/27",
+  "h": "CD Tondela",
+  "a": "SL Benfica B",
+  "hg": 2,
+  "ag": 2,
+  "v": "Estádio João Cardoso",
+  "d": "quarta-feira 23 dezembro",
+  "k": "Equipa B"
+ },
+ {
+  "s": "Futebol",
+  "c": "Segunda Liga 26/27",
   "h": "SL Benfica B",
   "a": "FC Vizela",
   "hg": 3,
@@ -1706,17 +1717,6 @@
   "ag": 3,
   "v": "Estádio Cidade de Coimbra EFAPEL",
   "d": "sexta-feira 11 setembro",
-  "k": "Equipa B"
- },
- {
-  "s": "Futebol",
-  "c": "Segunda Liga 26/27",
-  "h": "SL Benfica B",
-  "a": "SCU Torreense",
-  "hg": 0,
-  "ag": 2,
-  "v": "Benfica Campus (campo 1)",
-  "d": "sábado 05 setembro",
   "k": "Equipa B"
  },
  {
