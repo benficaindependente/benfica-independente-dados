@@ -1182,6 +1182,17 @@
    ],
    [
     4,
+    "Póvoa AC /Bodegão/CCR/Proteu",
+    42,
+    18,
+    12,
+    0,
+    6,
+    561,
+    550
+   ],
+   [
+    5,
     "SL Benfica",
     39,
     17,
@@ -1192,26 +1203,15 @@
     484
    ],
    [
-    5,
-    "Póvoa AC /Bodegão/CCR/Proteu",
-    39,
-    17,
-    11,
-    0,
-    6,
-    535,
-    527
-   ],
-   [
     6,
     "Águas Santas Milaneza",
-    33,
-    16,
+    34,
+    17,
     8,
     1,
-    7,
-    445,
-    467
+    8,
+    468,
+    493
    ],
    [
     7,
@@ -1285,9 +1285,10 @@
   "ult": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
   "j": 17,
   "prova": true,
-  "ok": false,
-  "u": null,
-  "at": "2026-12-23T21:35:16Z"
+  "ok": true,
+  "u": "2026-12-19 17:00|SL BENFICA|ABC DE BRAGA",
+  "verificado": "2026-12-23T21:44:55Z",
+  "at": "2026-12-23T21:44:55Z"
  },
  {
   "s": "Hóquei em Patins",
