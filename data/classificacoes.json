@@ -1248,6 +1248,17 @@
    ],
    [
     10,
+    "Avanca /Bioria/Bondalti",
+    25,
+    18,
+    3,
+    1,
+    14,
+    444,
+    573
+   ],
+   [
+    11,
     "Ginásiocstirso / Retrotarget",
     23,
     17,
@@ -1258,26 +1269,15 @@
     543
    ],
    [
-    11,
-    "Avanca /Bioria/Bondalti",
-    22,
-    17,
-    2,
-    1,
-    14,
-    417,
-    551
-   ],
-   [
     12,
     "AD Carvalhos / Sernox",
-    20,
-    17,
+    21,
+    18,
     1,
     1,
-    15,
-    437,
-    591
+    16,
+    459,
+    618
    ]
   ],
   "src": "fpa",
@@ -1287,7 +1287,7 @@
   "prova": true,
   "ok": false,
   "u": null,
-  "at": "2026-12-22T10:07:57Z"
+  "at": "2026-12-23T21:35:16Z"
  },
  {
   "s": "Hóquei em Patins",
