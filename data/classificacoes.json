@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -1681,11 +1679,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-21T18:05:33Z",
   "at": "2026-12-21T18:05:33Z"
  },
@@ -1828,11 +1826,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 13,
-  "ult": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
   "j": 13,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
+  "n": 13,
+  "ult": "domingo 20 dezembro|SL Benfica|PV Colégio Efanor",
   "verificado": "2026-12-20T17:13:35Z",
   "at": "2026-12-20T22:04:11Z"
  },
@@ -2519,11 +2517,11 @@
    ]
   ],
   "src": "clube-fem",
-  "n": 7,
-  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "j": 7,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
+  "n": 7,
+  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "verificado": "2026-12-20T20:14:11Z",
   "at": "2026-12-20T20:14:11Z"
  },
