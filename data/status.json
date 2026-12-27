@@ -37,7 +37,7 @@
   "europeia": "Liga Europa",
   "podcasts_com_video": 790,
   "podcasts_total": 997,
-  "comunidade": 5,
+  "comunidade": 6,
   "quiz": 60,
   "jogos_reais": 8,
   "chat": {
@@ -47,7 +47,10 @@
   "alertas": []
  },
  "agente": {
-  "ativo": true
+  "ativo": true,
+  "erro": 503,
+  "modelo": "gemini-3.7-flash",
+  "ok": true
  },
- "atualizado": "2026-12-27T20:17:00Z"
+ "atualizado": "2026-12-27T21:09:11Z"
 }
