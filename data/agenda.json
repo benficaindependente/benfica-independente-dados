@@ -99,6 +99,13 @@
  },
  {
   "t": 1799492400000,
+  "title": "SL Benfica vs GD Estoril Praia",
+  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 1 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1799492400000,
   "title": "Porto B vs SL Benfica B",
   "detail": "Segunda Liga 26/27 - Jornada 17 (M)",
   "loc": "Estádio Dr. Jorge Sampaio",
@@ -238,6 +245,13 @@
   "sport": "Futsal"
  },
  {
+  "t": 1800183600000,
+  "title": "SC Braga vs SL Benfica",
+  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 2 (M)",
+  "loc": "Cidade Desportiva SC Braga",
+  "sport": "Futebol"
+ },
+ {
   "t": 1800198000000,
   "title": "GC Vilacondense vs SL Benfica",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 16 (F)",
@@ -327,6 +341,13 @@
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
   "loc": "MUN. SÃO Bernardo",
   "sport": "Andebol"
+ },
+ {
+  "t": 1800788400000,
+  "title": "Vitória SC vs SL Benfica",
+  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 3 (M)",
+  "loc": "Complexo Desportivo Dr. António Pimenta Machado",
+  "sport": "Futebol"
  },
  {
   "t": 1800792000000,
@@ -474,6 +495,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "MUN. STº Tirso",
   "sport": "Andebol"
+ },
+ {
+  "t": 1801393200000,
+  "title": "SL Benfica vs FC Porto",
+  "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 4 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
  },
  {
   "t": 1801396800000,
@@ -952,27 +980,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1809172800000,
-  "title": "SL Benfica B vs CD Tondela",
-  "detail": "Segunda Liga 26/27 - Jornada 32 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1809777600000,
-  "title": "Sporting CP vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 33 (M)",
-  "loc": "Estádio José Alvalade",
-  "sport": "Futebol"
- },
- {
-  "t": 1809777600000,
-  "title": "Sporting CP B vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 33 (M)",
-  "loc": "Estádio CGD Aurélio Pereira",
-  "sport": "Futebol"
- },
- {
   "t": 1809795600000,
   "title": "HC Braga SAD/SPORMEX vs SL Benfica",
   "detail": "Campeonato Nacional Masculino - Jornada 23 (M)",
@@ -985,13 +992,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 24 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1810382400000,
-  "title": "SL Benfica B vs Porto B",
-  "detail": "Segunda Liga 26/27 - Jornada 34 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
  },
  {
   "t": 1810389600000,
