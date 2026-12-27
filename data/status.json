@@ -47,10 +47,7 @@
   "alertas": []
  },
  "agente": {
-  "ativo": true,
-  "erro": 503,
-  "modelo": "gemini-3.7-flash",
-  "ok": true
+  "ativo": true
  },
- "atualizado": "2026-12-27T21:09:11Z"
+ "atualizado": "2026-12-27T21:27:18Z"
 }
