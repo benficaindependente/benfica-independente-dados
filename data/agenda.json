@@ -259,6 +259,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1800370800000,
+  "title": "SL Benfica vs Portimonense",
+  "detail": "Liga Next Gen | 26/27 - round Jornada 1 (M)",
+  "loc": "Benfica Campus (campo 1)",
+  "sport": "Futebol"
+ },
+ {
   "t": 1800469800000,
   "title": "SL Benfica vs Madeira SAD",
   "detail": "Campeonato Nacional Feminino - Jornada 14 (F)",
@@ -355,6 +362,13 @@
   "detail": "Campeonato Nacional Feminino - Jornada 8 (F)",
   "loc": "",
   "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1800975600000,
+  "title": "Torreense vs SL Benfica",
+  "detail": "Liga Next Gen | 26/27 - round Jornada 1 (M)",
+  "loc": "Campo Manuel Marques",
+  "sport": "Futebol"
  },
  {
   "t": 1801085400000,
@@ -567,6 +581,13 @@
   "sport": "Polo Aquático"
  },
  {
+  "t": 1802012400000,
+  "title": "SL Benfica vs SC Farense",
+  "detail": "Liga Next Gen | 26/27 - round Jornada 3 (M)",
+  "loc": "Benfica Campus (campo 1)",
+  "sport": "Futebol"
+ },
+ {
   "t": 1802023200000,
   "title": "SL Benfica vs HC Sintra",
   "detail": "Campeonato Nacional Feminino - Jornada 10 (F)",
@@ -620,6 +641,13 @@
   "title": "SCU Torreense vs SL Benfica B",
   "detail": "Segunda Liga 26/27 - Jornada 22 (M)",
   "loc": "Estádio Manuel Marques",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1802790000000,
+  "title": "CF Estrela vs SL Benfica",
+  "detail": "Liga Next Gen | 26/27 - round Jornada 4 (M)",
+  "loc": "Estádio das Seixas",
   "sport": "Futebol"
  },
  {
@@ -963,13 +991,6 @@
   "title": "SL Benfica B vs Porto B",
   "detail": "Segunda Liga 26/27 - Jornada 34 (M)",
   "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1810386000000,
-  "title": "SL Benfica vs FC Arouca",
-  "detail": "Liga Portugal 26/27 - Jornada 34 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
   "sport": "Futebol"
  },
  {
