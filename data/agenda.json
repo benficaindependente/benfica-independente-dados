@@ -112,13 +112,6 @@
   "sport": "Basquetebol"
  },
  {
-  "t": 1799506800000,
-  "title": "Sporting CP vs SL Benfica",
-  "detail": "Campeonato Sub-19 26/27 - Grupo South Jornada 17 (M)",
-  "loc": "",
-  "sport": "Futebol"
- },
- {
   "t": 1799510400000,
   "title": "Clube K vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 14 (M)",
@@ -145,6 +138,13 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 13 (F)",
   "loc": "Pavilhão Municipal José Natário",
   "sport": "Futsal"
+ },
+ {
+  "t": 1799578800000,
+  "title": "Sporting CP vs SL Benfica",
+  "detail": "Campeonato Sub-19 26/27 - Jornada 17 (M)",
+  "loc": "Estádio CGD Aurélio Pereira",
+  "sport": "Futebol"
  },
  {
   "t": 1799593200000,
