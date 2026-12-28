@@ -449,9 +449,9 @@
  },
  {
   "t": 1801085400000,
-  "title": "AD Valongo / Colquímica vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 9 (M)",
-  "loc": "",
+  "title": "AD Valongo vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 9 (M)",
+  "loc": "Pavilhão Municipal de Valongo",
   "sport": "Hóquei em Patins"
  },
  {
@@ -526,9 +526,9 @@
  },
  {
   "t": 1801335600000,
-  "title": "SL Benfica vs HC Braga SAD/SPORMEX",
-  "detail": "Campeonato Nacional Masculino - Jornada 10 (M)",
-  "loc": "",
+  "title": "SL Benfica vs HC Braga",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 10 (M)",
+  "loc": "Pavilhão Fidelidade",
   "sport": "Hóquei em Patins"
  },
  {
@@ -574,6 +574,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1801409400000,
+  "title": "BC Barcelos vs SL Benfica",
+  "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 16 (F)",
+  "loc": "Pavilhão da Escola Secundária de Barcelos",
+  "sport": "Basquetebol"
+ },
+ {
   "t": 1801414800000,
   "title": "SL Benfica vs Sporting CP",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 18 (F)",
@@ -611,8 +618,8 @@
  {
   "t": 1801688400000,
   "title": "AD Oeiras vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino - Jornada 12 (M)",
-  "loc": "",
+  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
+  "loc": "Pavilhão da AD Oeiras",
   "sport": "Hóquei em Patins"
  },
  {
@@ -903,13 +910,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1805025600000,
-  "title": "GD Chaves vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 26 (M)",
-  "loc": "Estádio Municipal Eng. Manuel Branco Teixeira",
-  "sport": "Futebol"
- },
- {
   "t": 1805554800000,
   "title": "Sporting CP 'B' vs SL Benfica 'B'",
   "detail": "Divisão de Honra Masculina - 1a Fase (M)",
@@ -922,27 +922,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 17 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1805630400000,
-  "title": "FC Alverca vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 27 (M)",
-  "loc": "Complexo Desportivo FC Alverca",
-  "sport": "Futebol"
- },
- {
-  "t": 1805630400000,
-  "title": "SL Benfica B vs SC Farense",
-  "detail": "Segunda Liga 26/27 - Jornada 27 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "SL Benfica vs CF Estrela Amadora",
-  "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
  },
  {
   "t": 1806775200000,
