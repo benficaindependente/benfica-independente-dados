@@ -98,7 +98,7 @@
   "sport": "Hóquei em Patins"
  },
  {
-  "t": 1799452800000,
+  "t": 1799492400000,
   "title": "SL Benfica vs GD Estoril Praia",
   "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 1 (M)",
   "loc": "Benfica Campus (campo 7)",
@@ -201,6 +201,13 @@
   "detail": "Euro Cup Women | 26/27 - Jornada 8 (F)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1800097200000,
+  "title": "SL Benfica vs Ançã FC",
+  "detail": "Campeonato Nacional de Iniciados Sub 15 | 26/27 - Jornada 18 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
  },
  {
   "t": 1800108000000,
@@ -971,13 +978,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 22 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1809172800000,
-  "title": "SL Benfica vs Rio Ave FC",
-  "detail": "Liga Portugal 26/27 - Jornada 32 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
  },
  {
   "t": 1809795600000,
