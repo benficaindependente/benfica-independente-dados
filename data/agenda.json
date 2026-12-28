@@ -49,7 +49,7 @@
   "sport": "Voleibol"
  },
  {
-  "t": 1798988400000,
+  "t": 1798993800000,
   "title": "AA São Mamede vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 13 (M)",
   "loc": "Pavilhão Eduardo Soares",
@@ -117,6 +117,13 @@
   "detail": "Segunda Liga 26/27 - Jornada 17 (M)",
   "loc": "Estádio Dr. Jorge Sampaio",
   "sport": "Futebol"
+ },
+ {
+  "t": 1799506800000,
+  "title": "SL Benfica vs CDUL",
+  "detail": "Super XV | 26/27 - Jornada 9 (M)",
+  "loc": "EUL | Estádio de Honra",
+  "sport": "Rugby"
  },
  {
   "t": 1799506800000,
@@ -243,6 +250,13 @@
   "detail": "Segunda Liga 26/27 - Jornada 18 (M)",
   "loc": "Estádio do Mar",
   "sport": "Futebol"
+ },
+ {
+  "t": 1800111600000,
+  "title": "SL Benfica vs GDS Cascais",
+  "detail": "Super XV | 26/27 - Jornada 10 (M)",
+  "loc": "EUL | Estádio de Honra",
+  "sport": "Rugby"
  },
  {
   "t": 1800111600000,
@@ -432,6 +446,13 @@
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 15 (F)",
   "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
+ },
+ {
+  "t": 1800806400000,
+  "title": "RC Santarém vs SL Benfica",
+  "detail": "Super XV | 26/27 - Jornada 11 (M)",
+  "loc": "Escola Pratica Cavalaria Santarém",
+  "sport": "Rugby"
  },
  {
   "t": 1800806400000,
@@ -833,20 +854,6 @@
   "sport": "Andebol"
  },
  {
-  "t": 1803816000000,
-  "title": "SL Benfica vs FC Porto",
-  "detail": "Liga Portugal 26/27 - Jornada 24 (M)",
-  "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1803816000000,
-  "title": "FC Felgueiras 1932 vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 24 (M)",
-  "loc": "Estádio Dr. Machado de Matos",
-  "sport": "Futebol"
- },
- {
   "t": 1803826800000,
   "title": "SL Benfica vs FC Porto",
   "detail": "Campeonato Nacional Masculino - Jornada 14 (M)",
@@ -873,13 +880,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 22 (M)",
   "loc": "PAV. LUZ 2",
   "sport": "Andebol"
- },
- {
-  "t": 1804420800000,
-  "title": "Vitória SC vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 25 (M)",
-  "loc": "Estádio Dom Afonso Henriques",
-  "sport": "Futebol"
  },
  {
   "t": 1804446000000,
