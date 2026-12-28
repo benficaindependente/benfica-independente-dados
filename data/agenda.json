@@ -421,9 +421,9 @@
  },
  {
   "t": 1800802800000,
-  "title": "SL Benfica vs CDE Francisco Franco CUF",
-  "detail": "Liga Betclic Feminina (F)",
-  "loc": "Pavilhão Fidelidade ,Lisboa",
+  "title": "SL Benfica vs CDE Francisco Franco",
+  "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 15 (F)",
+  "loc": "Pavilhão Fidelidade",
   "sport": "Basquetebol"
  },
  {
@@ -942,13 +942,6 @@
   "title": "SL Benfica vs CF Estrela Amadora",
   "detail": "Liga Portugal 26/27 - Jornada 28 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
-  "sport": "Futebol"
- },
- {
-  "t": 1806753600000,
-  "title": "AFS vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 28 (M)",
-  "loc": "Estádio do CD das Aves",
   "sport": "Futebol"
  },
  {
