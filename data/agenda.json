@@ -484,9 +484,9 @@
  },
  {
   "t": 1801325700000,
-  "title": "A Stuart HC Massamá vs SL Benfica",
-  "detail": "Campeonato Nacional Feminino - Jornada 9 (F)",
-  "loc": "",
+  "title": "Stuart Massamá vs SL Benfica",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 9 (F)",
+  "loc": "Pavilhão da Escola Secundária Stuart Carvalhais",
   "sport": "Hóquei em Patins"
  },
  {
@@ -894,13 +894,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 16 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1804946400000,
-  "title": "Lousada Século XXI vs SL Benfica",
-  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 8 (F)",
-  "loc": "Piscina de Lousada",
-  "sport": "Polo Aquático"
  },
  {
   "t": 1805554800000,
