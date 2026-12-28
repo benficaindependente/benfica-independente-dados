@@ -70,18 +70,18 @@
   "sport": "Futsal"
  },
  {
+  "t": 1799175600000,
+  "title": "SL Benfica vs SLUC Nancy Basket",
+  "detail": "Fiba Europe Cup | 26/27 - 2ª Ronda Jornada 1 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
+ },
+ {
   "t": 1799180100000,
   "title": "FC Porto vs SL Benfica",
   "detail": "Taça da Liga 26/27 - Semi Final (M)",
   "loc": "Estádio Municipal de Leiria",
   "sport": "Futebol"
- },
- {
-  "t": 1799193600000,
-  "title": "SL Benfica vs SLUC Nancy Basket",
-  "detail": "Fiba Europe Cup | 26/27 - 2ª Ronda Jornada 1 (M)",
-  "loc": "Pavilhão Fidelidade",
-  "sport": "Basquetebol"
  },
  {
   "t": 1799254800000,
