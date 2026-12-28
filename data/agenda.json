@@ -98,6 +98,13 @@
   "sport": "Voleibol"
  },
  {
+  "t": 1799347500000,
+  "title": "SC Barbarense vs SL Benfica",
+  "detail": "Taça da Liga de Futsal | 26/27 - round (M)",
+  "loc": "(menos uma hora nos Açores) Pavilhão Municipal de Angra do Heroísmo",
+  "sport": "Futsal"
+ },
+ {
   "t": 1799352000000,
   "title": "SL Benfica vs FC Barcelona",
   "detail": "WSE Champions League Men | 26/27 - Jornada 3 (M)",
@@ -291,6 +298,13 @@
   "title": "GD Árvore vs SL Benfica",
   "detail": "Taça de Portugal Feminina | 26/27 - round (F)",
   "loc": "Pavilhão Centro Comunitário das Caxinas",
+  "sport": "Futsal"
+ },
+ {
+  "t": 1800122400000,
+  "title": "AMSAC vs SL Benfica",
+  "detail": "Taça da Liga de Futsal | 26/27 - round (M)",
+  "loc": "Pavilhão Paz e Amizade",
   "sport": "Futsal"
  },
  {
@@ -834,23 +848,9 @@
  },
  {
   "t": 1803747600000,
-  "title": "Nantes Loire vs SL Benfica",
-  "detail": "WSE Champions League Women | 26/27 - Jornada 4 (F)",
-  "loc": "Local a designar",
-  "sport": "Hóquei em Patins"
- },
- {
-  "t": 1803747600000,
-  "title": "SL Benfica vs Marítimo Madeira",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 21 (M)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
-  "sport": "Andebol"
- },
- {
-  "t": 1803756600000,
-  "title": "CD Xico Andebol vs SL Benfica 'B'",
-  "detail": "Divisão de Honra Masculina - 1a Fase (M)",
-  "loc": "ESC. QTA. Marrocos",
+  "title": "Marítimo Madeira Andebol SAD vs SL Benfica",
+  "detail": "Campeonato Nacional Masculino - Jornada 21 (M)",
+  "loc": "PAV. LUZ 2",
   "sport": "Andebol"
  },
  {
