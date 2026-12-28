@@ -77,6 +77,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1799193600000,
+  "title": "SL Benfica vs SLUC Nancy Basket",
+  "detail": "Fiba Europe Cup | 26/27 - 2ª Ronda Jornada 1 (M)",
+  "loc": "Pavilhão Fidelidade",
+  "sport": "Basquetebol"
+ },
+ {
   "t": 1799254800000,
   "title": "Sopron Basket vs SL Benfica",
   "detail": "Euro Cup Women | 26/27 - Grupo I Jornada 7 (F)",
@@ -145,6 +152,13 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 13 (F)",
   "loc": "Pavilhão Municipal José Natário",
   "sport": "Futsal"
+ },
+ {
+  "t": 1799578800000,
+  "title": "SL Benfica vs AA Coimbra",
+  "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Apuramento de Campeão Jornada 1 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
  },
  {
   "t": 1799578800000,
@@ -250,6 +264,13 @@
   "detail": "Taça de Portugal Feminina | 26/27 - round (F)",
   "loc": "Pavilhão Centro Comunitário das Caxinas",
   "sport": "Futsal"
+ },
+ {
+  "t": 1800127800000,
+  "title": "FC Porto vs SL Benfica",
+  "detail": "LIGA BPI | 26/27 - Jornada 9 (F)",
+  "loc": "Estádio Luís Filipe Menezes",
+  "sport": "Futebol Feminino"
  },
  {
   "t": 1800183600000,
@@ -938,32 +959,11 @@
   "sport": "Futebol"
  },
  {
-  "t": 1807963200000,
-  "title": "Lusitania FC Lourosa vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 30 (M)",
-  "loc": "Estádio do Lusitânia FC",
-  "sport": "Futebol"
- },
- {
   "t": 1807970400000,
   "title": "SL Benfica vs AD Sanjoanense",
   "detail": "Campeonato Nacional Masculino - Jornada 20 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1808568000000,
-  "title": "SC Braga vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 31 (M)",
-  "loc": "Estádio Municipal de Braga",
-  "sport": "Futebol"
- },
- {
-  "t": 1808568000000,
-  "title": "FC Vizela vs SL Benfica B",
-  "detail": "Segunda Liga 26/27 - Jornada 31 (M)",
-  "loc": "Estádio do FC Vizela",
-  "sport": "Futebol"
  },
  {
   "t": 1808596800000,
