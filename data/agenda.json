@@ -688,8 +688,8 @@
  {
   "t": 1802023200000,
   "title": "SL Benfica vs HC Sintra",
-  "detail": "Campeonato Nacional Feminino - Jornada 10 (F)",
-  "loc": "",
+  "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 10 (F)",
+  "loc": "Pavilhão Fidelidade",
   "sport": "Hóquei em Patins"
  },
  {
@@ -813,6 +813,13 @@
  },
  {
   "t": 1803747600000,
+  "title": "Nantes Loire vs SL Benfica",
+  "detail": "WSE Champions League Women | 26/27 - Jornada 4 (F)",
+  "loc": "Local a designar",
+  "sport": "Hóquei em Patins"
+ },
+ {
+  "t": 1803747600000,
   "title": "SL Benfica vs Marítimo Madeira",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 21 (M)",
   "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
@@ -873,20 +880,6 @@
   "detail": "Liga Portugal 26/27 - Jornada 25 (M)",
   "loc": "Estádio Dom Afonso Henriques",
   "sport": "Futebol"
- },
- {
-  "t": 1804420800000,
-  "title": "SL Benfica B vs CD Feirense",
-  "detail": "Segunda Liga 26/27 - Jornada 25 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
-  "t": 1804429800000,
-  "title": "SL Benfica vs C. Fluvial Portuense",
-  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 10 (F)",
-  "loc": "Piscina Algés e Dafundo",
-  "sport": "Polo Aquático"
  },
  {
   "t": 1804446000000,
