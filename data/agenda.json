@@ -148,6 +148,13 @@
  },
  {
   "t": 1799515800000,
+  "title": "SL Benfica vs Sporting CP",
+  "detail": "Taça Federação Liga Feminina | 26/27 - Semi Final (F)",
+  "loc": "Pavilhão Municipal nº1 do Montijo",
+  "sport": "Basquetebol"
+ },
+ {
+  "t": 1799515800000,
   "title": "SL Benfica vs FC Porto",
   "detail": "Taça da Liga Feminina | 26/27 - round (F)",
   "loc": "Benfica Campus (campo 1)",
@@ -950,13 +957,6 @@
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "",
   "sport": "Hóquei em Patins"
- },
- {
-  "t": 1807358400000,
-  "title": "FC Famalicão vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 29 (M)",
-  "loc": "Estádio Municipal de Famalicão",
-  "sport": "Futebol"
  },
  {
   "t": 1807389000000,
