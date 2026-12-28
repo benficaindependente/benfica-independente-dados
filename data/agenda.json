@@ -266,13 +266,6 @@
   "sport": "Futsal"
  },
  {
-  "t": 1800127800000,
-  "title": "FC Porto vs SL Benfica",
-  "detail": "LIGA BPI | 26/27 - Jornada 9 (F)",
-  "loc": "Estádio Luís Filipe Menezes",
-  "sport": "Futebol Feminino"
- },
- {
   "t": 1800183600000,
   "title": "SC Braga vs SL Benfica",
   "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 2 (M)",
@@ -956,6 +949,13 @@
   "title": "SL Benfica vs CD Nacional",
   "detail": "Liga Portugal 26/27 - Jornada 30 (M)",
   "loc": "Estádio do Sport Lisboa e Benfica",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1807963200000,
+  "title": "Lusitania FC Lourosa vs SL Benfica B",
+  "detail": "Segunda Liga 26/27 - Jornada 30 (M)",
+  "loc": "Estádio do Lusitânia FC",
   "sport": "Futebol"
  },
  {
