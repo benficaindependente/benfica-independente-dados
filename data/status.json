@@ -1,28 +1,14 @@
 {
  "robo": {
   "agenda_andebol_feminino": 5,
-  "agenda_andebol_masculino": 5,
+  "agenda_andebol_masculino": 4,
   "agenda_andebol_formacao": 16,
   "agenda_hoquei": 16,
   "agenda_basquetebol": 1,
-  "agenda": 139,
+  "agenda": 138,
   "sem_resultados": [
    "Polo Aquático Feminino"
   ],
-  "resultados_Futebol Feminino": 10,
-  "resultados_Basquetebol Feminino": 10,
-  "resultados_Futsal": 10,
-  "resultados_Hóquei em Patins": 10,
-  "resultados_Hóquei em Patins Feminino": 10,
-  "resultados_Andebol": 10,
-  "resultados_Andebol Feminino": 10,
-  "resultados_Voleibol Feminino": 10,
-  "resultados_Rugby": 10,
-  "resultados_Futebol_Sub-23": 10,
-  "resultados_Futebol_Sub-19": 10,
-  "resultados_Futebol_Sub-17": 10,
-  "resultados_Futebol_Sub-15": 9,
-  "resultados_incoerentes": 0,
   "classificacoes": 21,
   "classificacoes_confirmadas": 14,
   "live": "upcoming",
@@ -40,12 +26,12 @@
   "alertas": [
    {
     "mau": true,
-    "texto": "Não consegui ler os resultados de: Futebol, Basquetebol, Futsal Feminino, Voleibol, Rugby Feminino, Futebol Equipa B. Ficam os anteriores."
+    "texto": "Não consegui ler os resultados no site do clube: a app fica com os resultados anteriores."
    }
   ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-29T23:10:38Z"
+ "atualizado": "2026-12-29T23:24:22Z"
 }
