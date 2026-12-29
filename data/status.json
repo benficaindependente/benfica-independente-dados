@@ -23,30 +23,30 @@
   "resultados_Voleibol Feminino": 10,
   "resultados_Rugby": 10,
   "resultados_Rugby Feminino": 10,
-  "resultados_Futebol_Equipa B": 10,
-  "resultados_Futebol_Sub-23": 10,
-  "resultados_Futebol_Sub-19": 10,
-  "resultados_Futebol_Sub-17": 10,
-  "resultados_Futebol_Sub-15": 9,
   "resultados_incoerentes": 0,
   "classificacoes": 21,
   "classificacoes_confirmadas": 14,
   "live": "upcoming",
-  "cronicas": 29,
+  "cronicas": 30,
   "europeia": "Liga Europa",
   "podcasts_com_video": 791,
   "podcasts_total": 998,
   "comunidade": 6,
   "quiz": 59,
-  "jogos_reais": 8,
+  "jogos_reais": 9,
   "chat": {
    "ok": true,
-   "conversas": 54
+   "conversas": 55
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futebol Equipa B, Futebol Sub-23, Futebol Sub-19, Futebol Sub-17, Futebol Sub-15, Futebol Feminino Equipa B, Futebol Feminino Sub-19. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-29T22:40:05Z"
+ "atualizado": "2026-12-29T22:51:53Z"
 }
