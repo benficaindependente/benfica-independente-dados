@@ -226,10 +226,8 @@
    ]
   ],
   "src": "clube",
-  "n": 17,
-  "ult": "terça-feira 22 dezembro|Gil Vicente FC|SL Benfica",
   "j": 16,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-22T17:55:37Z"
  },
@@ -475,8 +473,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -2519,11 +2515,11 @@
    ]
   ],
   "src": "clube-fem",
+  "n": 7,
+  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "j": 7,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
-  "n": 7,
-  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "verificado": "2026-12-20T20:14:11Z",
   "at": "2026-12-20T20:14:11Z"
  },
