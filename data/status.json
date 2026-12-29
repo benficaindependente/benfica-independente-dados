@@ -5,7 +5,7 @@
   "agenda_andebol_formacao": 16,
   "agenda_hoquei": 16,
   "agenda_basquetebol": 1,
-  "agenda": 140,
+  "agenda": 139,
   "sem_resultados": [
    "Polo Aquático Feminino"
   ],
@@ -41,12 +41,12 @@
   "jogos_reais": 8,
   "chat": {
    "ok": true,
-   "conversas": 43
+   "conversas": 46
   },
   "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-28T22:47:55Z"
+ "atualizado": "2026-12-29T00:06:50Z"
 }
