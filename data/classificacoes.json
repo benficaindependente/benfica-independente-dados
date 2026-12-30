@@ -226,10 +226,8 @@
    ]
   ],
   "src": "clube",
-  "n": 17,
-  "ult": "terça-feira 22 dezembro|Gil Vicente FC|SL Benfica",
   "j": 16,
-  "ok": false,
+  "ok": null,
   "u": null,
   "at": "2026-12-22T17:55:37Z"
  },
@@ -350,11 +348,11 @@
    ]
   ],
   "src": "clube",
+  "n": 16,
+  "ult": "sábado 19 dezembro|SL Benfica|Santa Clara SAD",
   "j": 16,
   "ok": true,
   "u": "sábado 19 dezembro|SL Benfica|Santa Clara SAD",
-  "n": 16,
-  "ult": "sábado 19 dezembro|SL Benfica|Santa Clara SAD",
   "verificado": "2026-12-19T17:14:21Z",
   "at": "2026-12-19T17:14:21Z"
  },
@@ -475,8 +473,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -865,6 +861,8 @@
    ]
   ],
   "src": "clube",
+  "n": 6,
+  "ult": "domingo 20 dezembro|AA Santarém|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -1679,11 +1677,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-21T18:05:33Z",
   "at": "2026-12-21T18:05:33Z"
  },
@@ -2098,11 +2096,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-27T12:15:24Z",
   "at": "2026-12-27T12:15:24Z"
  },
@@ -2245,11 +2243,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
   "j": 11,
   "ok": true,
   "u": "sábado 19 dezembro|SL Benfica|CD Póvoa",
+  "n": 11,
+  "ult": "sábado 19 dezembro|SL Benfica|CD Póvoa",
   "verificado": "2026-12-27T12:15:24Z",
   "at": "2026-12-27T12:15:24Z"
  },
@@ -2517,11 +2515,11 @@
    ]
   ],
   "src": "clube-fem",
+  "n": 7,
+  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "j": 7,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
-  "n": 7,
-  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "verificado": "2026-12-20T20:14:11Z",
   "at": "2026-12-20T20:14:11Z"
  },
