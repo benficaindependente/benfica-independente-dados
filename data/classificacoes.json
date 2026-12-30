@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -2100,11 +2098,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-27T12:15:24Z",
   "at": "2026-12-27T12:15:24Z"
  },
@@ -2115,91 +2113,91 @@
   "t": [
    [
     1,
-    "SL Benfica",
-    21,
+    "FC Porto",
+    23,
+    12,
     11,
-    10,
     0,
     1,
-    985,
-    825
+    1111,
+    949
    ],
    [
     2,
-    "FC Porto",
-    21,
+    "SL Benfica",
+    23,
+    12,
     11,
-    10,
     0,
     1,
-    1018,
-    876
+    1077,
+    913
    ],
    [
     3,
     "Ovarense",
-    20,
-    11,
-    9,
+    22,
+    12,
+    10,
     0,
     2,
-    997,
-    858
+    1095,
+    947
    ],
    [
     4,
     "UD Oliveirense",
-    18,
-    11,
-    7,
+    20,
+    12,
+    8,
     0,
     4,
-    995,
-    959
+    1099,
+    1024
    ],
    [
     5,
     "Sporting",
-    17,
-    11,
+    18,
+    12,
     6,
     0,
-    5,
-    928,
-    860
+    6,
+    1016,
+    952
    ],
    [
     6,
     "SC Braga",
-    17,
-    11,
+    18,
+    12,
     6,
     0,
-    5,
-    972,
-    914
+    6,
+    1061,
+    1012
    ],
    [
     7,
     "CA Queluz",
-    17,
-    11,
+    18,
+    12,
     6,
     0,
-    5,
-    940,
-    966
+    6,
+    1013,
+    1059
    ],
    [
     8,
     "CD Póvoa",
-    15,
-    11,
+    16,
+    12,
     4,
     0,
-    7,
-    792,
-    862
+    8,
+    872,
+    949
    ],
    [
     9,
@@ -2226,33 +2224,34 @@
    [
     11,
     "Portimonense",
+    13,
     12,
-    11,
     1,
     0,
-    10,
-    849,
-    1011
+    11,
+    914,
+    1115
    ],
    [
     12,
     "CP Esgueira",
-    11,
-    11,
+    13,
+    12,
+    1,
     0,
-    0,
     11,
-    883,
-    1069
+    970,
+    1149
    ]
   ],
   "src": "clube-mod",
   "n": 12,
   "ult": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
-  "j": 11,
-  "ok": false,
-  "u": null,
-  "at": "2026-12-27T12:15:24Z"
+  "j": 12,
+  "ok": true,
+  "u": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
+  "verificado": "2026-12-30T23:34:38Z",
+  "at": "2026-12-30T23:34:38Z"
  },
  {
   "s": "Basquetebol Feminino",
