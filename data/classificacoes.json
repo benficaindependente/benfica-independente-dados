@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -1975,11 +1973,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
-  "n": 11,
-  "ult": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
   "verificado": "2026-12-27T12:15:24Z",
   "at": "2026-12-27T12:15:24Z"
  },
