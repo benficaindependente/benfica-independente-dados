@@ -865,6 +865,8 @@
    ]
   ],
   "src": "clube",
+  "n": 6,
+  "ult": "domingo 20 dezembro|AA Santarém|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -2392,11 +2394,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 13,
-  "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "j": 13,
   "ok": true,
   "u": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
+  "n": 13,
+  "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "verificado": "2026-12-30T01:04:35Z",
   "at": "2026-12-30T01:04:35Z"
  },
