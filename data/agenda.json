@@ -329,6 +329,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1800183600000,
+  "title": "Varzim SC vs SL Benfica",
+  "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Apuramento de Campeão Jornada 2 (M)",
+  "loc": "Estádio do Varzim Sport Club",
+  "sport": "Futebol"
+ },
+ {
   "t": 1800198000000,
   "title": "GC Vilacondense vs SL Benfica",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 16 (F)",
@@ -837,13 +844,6 @@
   "title": "Gil Vicente FC vs SL Benfica",
   "detail": "Liga Portugal 26/27 - Jornada 23 (M)",
   "loc": "Estádio Cidade de Barcelos",
-  "sport": "Futebol"
- },
- {
-  "t": 1803211200000,
-  "title": "SL Benfica B vs Académica",
-  "detail": "Segunda Liga 26/27 - Jornada 23 (M)",
-  "loc": "Benfica Campus",
   "sport": "Futebol"
  },
  {
