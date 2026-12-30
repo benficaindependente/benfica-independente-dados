@@ -1681,11 +1681,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-21T18:05:33Z",
   "at": "2026-12-21T18:05:33Z"
  },
@@ -1843,6 +1843,17 @@
   "t": [
    [
     1,
+    "SL Benfica",
+    30,
+    12,
+    9,
+    3,
+    0,
+    58,
+    21
+   ],
+   [
+    2,
     "Sporting",
     29,
     11,
@@ -1851,17 +1862,6 @@
     0,
     55,
     14
-   ],
-   [
-    2,
-    "SL Benfica",
-    27,
-    11,
-    8,
-    3,
-    0,
-    44,
-    16
    ],
    [
     3,
@@ -1944,12 +1944,12 @@
     10,
     "UPVN",
     7,
-    11,
+    12,
     2,
     1,
-    8,
-    27,
-    49
+    9,
+    32,
+    63
    ],
    [
     11,
@@ -1975,13 +1975,13 @@
    ]
   ],
   "src": "clube-mod",
-  "j": 11,
+  "n": 12,
+  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
+  "j": 12,
   "ok": true,
-  "u": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
-  "n": 11,
-  "ult": "domingo 20 dezembro|SC Ferreira Zêzere|SL Benfica",
-  "verificado": "2026-12-27T12:15:24Z",
-  "at": "2026-12-27T12:15:24Z"
+  "u": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
+  "verificado": "2026-12-30T22:36:00Z",
+  "at": "2026-12-30T22:36:00Z"
  },
  {
   "s": "Futsal Feminino",
@@ -2394,11 +2394,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 13,
-  "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "j": 13,
   "ok": true,
   "u": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
+  "n": 13,
+  "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "verificado": "2026-12-30T01:04:35Z",
   "at": "2026-12-30T01:04:35Z"
  },
@@ -2519,11 +2519,11 @@
    ]
   ],
   "src": "clube-fem",
+  "n": 7,
+  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "j": 7,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
-  "n": 7,
-  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "verificado": "2026-12-20T20:14:11Z",
   "at": "2026-12-20T20:14:11Z"
  },

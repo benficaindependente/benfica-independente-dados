@@ -1,13 +1,6 @@
 [
  {
   "t": 1798659000000,
-  "title": "UP Venda Nova vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
-  "loc": "Pavilhão António Ferreira",
-  "sport": "Futsal"
- },
- {
-  "t": 1798659000000,
   "title": "Sporting CP vs SL Benfica",
   "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
   "loc": "Pavilhão João Rocha",
@@ -852,6 +845,13 @@
   "detail": "Liga Next Gen | 26/27 - round Jornada 4 (M)",
   "loc": "Estádio das Seixas",
   "sport": "Futebol"
+ },
+ {
+  "t": 1803132000000,
+  "title": "SL Benfica vs Lousada Século XXI",
+  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 3 (F)",
+  "loc": "Piscina Algés e Dafundo",
+  "sport": "Polo Aquático"
  },
  {
   "t": 1803135600000,

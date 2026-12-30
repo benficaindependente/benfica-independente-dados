@@ -642,6 +642,16 @@
  {
   "s": "Futsal",
   "c": "Campeonato Nacional Masculino | 26/27",
+  "h": "UP Venda Nova",
+  "a": "SL Benfica",
+  "hg": 5,
+  "ag": 14,
+  "v": "Pavilhão António Ferreira",
+  "d": "quarta-feira 30 dezembro"
+ },
+ {
+  "s": "Futsal",
+  "c": "Campeonato Nacional Masculino | 26/27",
   "h": "SC Ferreira Zêzere",
   "a": "SL Benfica",
   "hg": 2,
@@ -728,16 +738,6 @@
   "ag": 7,
   "v": "Sporthal Jo Gerrishal",
   "d": "sábado 31 outubro"
- },
- {
-  "s": "Futsal",
-  "c": "UEFA Futsal Champions League | 26/27",
-  "h": "El Pozo",
-  "a": "SL Benfica",
-  "hg": 2,
-  "ag": 3,
-  "v": "Sporthal Jo Gerrishal",
-  "d": "quinta-feira 29 outubro"
  },
  {
   "s": "Futsal Feminino",
