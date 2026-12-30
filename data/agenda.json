@@ -190,6 +190,13 @@
  },
  {
   "t": 1799578800000,
+  "title": "SL Benfica vs CF Andorinha",
+  "detail": "Campeonato Nacional Sub-17 II Divisão | 26/27 - Apuramento de Campeão Jornada (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1799578800000,
   "title": "SL Benfica vs AA Coimbra",
   "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Apuramento de Campeão Jornada 1 (M)",
   "loc": "Benfica Campus (campo 7)",
@@ -470,6 +477,13 @@
  },
  {
   "t": 1800788400000,
+  "title": "Gil Vicente vs SL Benfica",
+  "detail": "Campeonato Nacional Sub-17 II Divisão | 26/27 - Apuramento de Campeão Jornada 2 (M)",
+  "loc": "Complexo Desportivo De São Martinho",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1800788400000,
   "title": "SL Benfica vs Sporting CP",
   "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Apuramento de Campeão Jornada 3 (M)",
   "loc": "Benfica Campus (campo 5)",
@@ -640,6 +654,13 @@
   "t": 1801393200000,
   "title": "SL Benfica vs FC Porto",
   "detail": "Campeonato Nacional de Sub 17 | 26/27 - Apuramento de Campeão Jornada 4 (M)",
+  "loc": "Benfica Campus (campo 7)",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1801393200000,
+  "title": "SL Benfica vs Académica Santarém",
+  "detail": "Campeonato Nacional Sub-17 II Divisão | 26/27 - Apuramento de Campeão Jornada 3 (M)",
   "loc": "Benfica Campus (campo 7)",
   "sport": "Futebol"
  },
@@ -852,27 +873,6 @@
   "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
   "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
- },
- {
-  "t": 1803152400000,
-  "title": "CA Pacense vs SL Benfica",
-  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 9 (F)",
-  "loc": "Paços de Ferreira",
-  "sport": "Polo Aquático"
- },
- {
-  "t": 1803153600000,
-  "title": "Leões de Porto Salvo vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 15 (M)",
-  "loc": "Pavilhão Do Leões Porto Salvo",
-  "sport": "Futsal"
- },
- {
-  "t": 1803211200000,
-  "title": "Gil Vicente FC vs SL Benfica",
-  "detail": "Liga Portugal 26/27 - Jornada 23 (M)",
-  "loc": "Estádio Cidade de Barcelos",
-  "sport": "Futebol"
  },
  {
   "t": 1803236400000,
