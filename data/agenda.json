@@ -1,12 +1,5 @@
 [
  {
-  "t": 1798659000000,
-  "title": "Sporting CP vs SL Benfica",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 12 (M)",
-  "loc": "Pavilhão João Rocha",
-  "sport": "Basquetebol"
- },
- {
   "t": 1798988400000,
   "title": "SC Braga vs SL Benfica",
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 14 (F)",
@@ -873,6 +866,13 @@
   "detail": "Campeonato Nacional 2a Divisão Feminina - 1a Fase - Zona 3 (F)",
   "loc": "ESC. QTA. Marrocos",
   "sport": "Andebol"
+ },
+ {
+  "t": 1803152400000,
+  "title": "CA Pacense vs SL Benfica",
+  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 9 (F)",
+  "loc": "Paços de Ferreira",
+  "sport": "Polo Aquático"
  },
  {
   "t": 1803236400000,
