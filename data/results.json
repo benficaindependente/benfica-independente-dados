@@ -542,6 +542,16 @@
  {
   "s": "Basquetebol Feminino",
   "c": "Campeonato Nacional Liga Feminina | 26/27",
+  "h": "AD Sanjoanense",
+  "a": "SL Benfica",
+  "hg": 54,
+  "ag": 104,
+  "v": "Pavilhão Paulo Pinto",
+  "d": "terça-feira 29 dezembro"
+ },
+ {
+  "s": "Basquetebol Feminino",
+  "c": "Campeonato Nacional Liga Feminina | 26/27",
   "h": "SL Benfica",
   "a": "Sporting CP",
   "hg": 78,
@@ -628,16 +638,6 @@
   "ag": 49,
   "v": "Pavilhão Fidelidade",
   "d": "sábado 07 novembro"
- },
- {
-  "s": "Basquetebol Feminino",
-  "c": "Euro Cup Women | 26/27",
-  "h": "Saarlouis Royals",
-  "a": "SL Benfica",
-  "hg": 52,
-  "ag": 61,
-  "v": "Stadtgartenhalle Saarlouis",
-  "d": "quarta-feira 04 novembro"
  },
  {
   "s": "Futsal",

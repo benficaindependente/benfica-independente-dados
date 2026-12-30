@@ -2397,9 +2397,10 @@
   "n": 13,
   "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "j": 13,
-  "ok": null,
-  "u": null,
-  "at": "2026-12-30T00:55:59Z"
+  "ok": true,
+  "u": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
+  "verificado": "2026-12-30T01:04:35Z",
+  "at": "2026-12-30T01:04:35Z"
  },
  {
   "s": "Futebol Feminino",
