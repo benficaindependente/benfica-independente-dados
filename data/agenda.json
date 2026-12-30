@@ -434,6 +434,13 @@
   "sport": "Futebol"
  },
  {
+  "t": 1800788400000,
+  "title": "SL Benfica vs Sporting CP",
+  "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Apuramento de Campeão Jornada 3 (M)",
+  "loc": "Benfica Campus (campo 5)",
+  "sport": "Futebol"
+ },
+ {
   "t": 1800792000000,
   "title": "SL Benfica vs Casa Pia AC",
   "detail": "Liga Portugal 26/27 - Jornada 19 (M)",
@@ -586,6 +593,13 @@
   "detail": "Campeonato Nacional Masculino - Jornada 18 (M)",
   "loc": "MUN. STº Tirso",
   "sport": "Andebol"
+ },
+ {
+  "t": 1801393200000,
+  "title": "FC Porto vs SL Benfica",
+  "detail": "Campeonato Nacional Sub 15 II Divisão | 26/27 - Apuramento de Campeão Jornada 4 (M)",
+  "loc": "CTFD Jorge Costa",
+  "sport": "Futebol"
  },
  {
   "t": 1801393200000,
@@ -834,17 +848,10 @@
  },
  {
   "t": 1803236400000,
-  "title": "SL Benfica vs AD Carvalhos",
-  "detail": "Campeonato Nacional Masculino | 26/27 - Jornada 20 (M)",
-  "loc": "Pavilhão Nº 2 (Estádio do SL Benfica)",
+  "title": "SL Benfica vs AD Carvalhos / Sernox",
+  "detail": "Campeonato Nacional Masculino - Jornada 20 (M)",
+  "loc": "PAV. LUZ 2",
   "sport": "Andebol"
- },
- {
-  "t": 1803747600000,
-  "title": "Nantes Loire vs SL Benfica",
-  "detail": "WSE Champions League Women | 26/27 - Jornada 4 (F)",
-  "loc": "Local a designar",
-  "sport": "Hóquei em Patins"
  },
  {
   "t": 1803747600000,
