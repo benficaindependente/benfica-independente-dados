@@ -441,13 +441,6 @@
   "sport": "Futebol"
  },
  {
-  "t": 1800792000000,
-  "title": "SL Benfica B vs União de Leiria",
-  "detail": "Segunda Liga 26/27 - Jornada 19 (M)",
-  "loc": "Benfica Campus",
-  "sport": "Futebol"
- },
- {
   "t": 1800802800000,
   "title": "SL Benfica vs CDE Francisco Franco",
   "detail": "Campeonato Nacional Liga Feminina | 26/27 - Jornada 15 (F)",
@@ -467,6 +460,13 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 17 (F)",
   "loc": "Pavilhão Eduardo Soares",
   "sport": "Voleibol"
+ },
+ {
+  "t": 1800813600000,
+  "title": "SL Benfica B vs União de Leiria",
+  "detail": "Segunda Liga 26/27 - Jornada 19 (M)",
+  "loc": "Benfica Campus",
+  "sport": "Futebol"
  },
  {
   "t": 1800817200000,
