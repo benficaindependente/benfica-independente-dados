@@ -428,6 +428,13 @@
  },
  {
   "t": 1800662400000,
+  "title": "Clube de Albergaria vs SL Benfica",
+  "detail": "Taça de Portugal Feminina | 26/27 - round (F)",
+  "loc": "Estádio Mun. Antº Augusto Martins Pereira",
+  "sport": "Futebol Feminino"
+ },
+ {
+  "t": 1800662400000,
   "title": "ARC Alpendorada vs SL Benfica",
   "detail": "Taça de Portugal Feminina - Jornada 1 (F)",
   "loc": "PAV. Alpendorada",
@@ -845,13 +852,6 @@
   "detail": "Liga Next Gen | 26/27 - round Jornada 4 (M)",
   "loc": "Estádio das Seixas",
   "sport": "Futebol"
- },
- {
-  "t": 1803132000000,
-  "title": "SL Benfica vs Lousada Século XXI",
-  "detail": "Campeonato de Portugal A1 Femininos | 26/27 - Jornada 3 (F)",
-  "loc": "Piscina Algés e Dafundo",
-  "sport": "Polo Aquático"
  },
  {
   "t": 1803135600000,
