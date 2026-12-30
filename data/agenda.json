@@ -112,6 +112,20 @@
   "sport": "Futebol"
  },
  {
+  "t": 1799499360000,
+  "title": "BWK ArenaCup",
+  "detail": "| Sub 15 | Benfica x Bayer Leverkusen",
+  "loc": "Arena Hohenlohe - Ilshofen - Alemanha",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1799504280000,
+  "title": "BWK ArenaCup",
+  "detail": "| Sub 15 | Hertha Berlin SC x Benfica",
+  "loc": "Arena Hohenlohe - Ilshofen - Alemanha",
+  "sport": "Futebol"
+ },
+ {
   "t": 1799506800000,
   "title": "SL Benfica vs CDUL",
   "detail": "Super XV | 26/27 - Jornada 9 (M)",
@@ -166,6 +180,20 @@
   "detail": "Campeonato Nacional Feminino | 26/27 - Jornada 13 (F)",
   "loc": "Pavilhão Municipal José Natário",
   "sport": "Futsal"
+ },
+ {
+  "t": 1799569440000,
+  "title": "BWK ArenaCup",
+  "detail": "| Sub 15 | Benfica x VFB Stuttgart",
+  "loc": "Arena Hohenlohe - Ilshofen - Alemanha",
+  "sport": "Futebol"
+ },
+ {
+  "t": 1799573760000,
+  "title": "BWK ArenaCup",
+  "detail": "| Sub 15 | Bayern München x Benfica",
+  "loc": "Arena Hohenlohe - Ilshofen - Alemanha",
+  "sport": "Futebol"
  },
  {
   "t": 1799578800000,
