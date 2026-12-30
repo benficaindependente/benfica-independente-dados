@@ -9,13 +9,10 @@
   "sem_resultados": [
    "Polo Aquático Feminino"
   ],
-  "resultados_Futebol": 34,
-  "resultados_Futebol Feminino": 10,
   "resultados_Futsal": 10,
   "resultados_Futsal Feminino": 10,
-  "resultados_Hóquei em Patins": 10,
   "resultados_Andebol Feminino": 10,
-  "resultados_Rugby": 10,
+  "resultados_Voleibol Feminino": 10,
   "resultados_Futebol_Equipa B": 10,
   "resultados_Futebol_Sub-23": 10,
   "resultados_Futebol_Sub-19": 10,
@@ -39,12 +36,12 @@
   "alertas": [
    {
     "mau": true,
-    "texto": "Não consegui ler os resultados de: Basquetebol, Basquetebol Feminino, Hóquei em Patins Feminino, Andebol, Voleibol, Voleibol Feminino, Rugby Feminino. Ficam os anteriores."
+    "texto": "Não consegui ler os resultados de: Futebol, Futebol Feminino, Basquetebol, Basquetebol Feminino, Hóquei em Patins, Hóquei em Patins Feminino, Andebol, Voleibol, Rugby, Rugby Feminino. Ficam os anteriores."
    }
   ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-30T12:20:08Z"
+ "atualizado": "2026-12-30T12:27:29Z"
 }
