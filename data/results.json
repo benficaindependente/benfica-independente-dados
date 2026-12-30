@@ -1622,6 +1622,17 @@
  {
   "s": "Futebol",
   "c": "Segunda Liga 26/27",
+  "h": "SL Benfica B",
+  "a": "Sporting CP B",
+  "hg": 0,
+  "ag": 2,
+  "v": "Benfica Campus",
+  "d": "quarta-feira 30 dezembro",
+  "k": "Equipa B"
+ },
+ {
+  "s": "Futebol",
+  "c": "Segunda Liga 26/27",
   "h": "CD Tondela",
   "a": "SL Benfica B",
   "hg": 2,
@@ -1716,17 +1727,6 @@
   "ag": 0,
   "v": "Benfica Campus",
   "d": "segunda-feira 12 outubro",
-  "k": "Equipa B"
- },
- {
-  "s": "Futebol",
-  "c": "Segunda Liga 26/27",
-  "h": "Académica",
-  "a": "SL Benfica B",
-  "hg": 0,
-  "ag": 3,
-  "v": "Estádio Cidade de Coimbra EFAPEL",
-  "d": "sexta-feira 11 setembro",
   "k": "Equipa B"
  },
  {
