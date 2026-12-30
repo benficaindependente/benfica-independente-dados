@@ -865,6 +865,8 @@
    ]
   ],
   "src": "clube",
+  "n": 6,
+  "ult": "domingo 20 dezembro|AA Santarém|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -2098,11 +2100,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-27T12:15:24Z",
   "at": "2026-12-27T12:15:24Z"
  },
