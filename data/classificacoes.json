@@ -475,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -1679,11 +1681,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-21T18:05:33Z",
   "at": "2026-12-21T18:05:33Z"
  },
