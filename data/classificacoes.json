@@ -475,6 +475,8 @@
    ]
   ],
   "src": "clube",
+  "n": null,
+  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -2245,11 +2247,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
+  "n": 12,
+  "ult": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
   "verificado": "2026-12-30T23:34:38Z",
   "at": "2026-12-30T23:34:38Z"
  },
