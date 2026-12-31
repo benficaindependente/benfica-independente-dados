@@ -475,8 +475,6 @@
    ]
   ],
   "src": "clube",
-  "n": null,
-  "ult": "sábado 19 dezembro|SL Benfica|Real SC",
   "j": 18,
   "ok": null,
   "u": null,
@@ -1975,11 +1973,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
+  "n": 12,
+  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
   "verificado": "2026-12-30T22:36:00Z",
   "at": "2026-12-30T22:36:00Z"
  },
@@ -2247,11 +2245,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 12,
+  "ult": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
-  "n": 12,
-  "ult": "quarta-feira 30 dezembro|Sporting CP|SL Benfica",
   "verificado": "2026-12-30T23:34:38Z",
   "at": "2026-12-30T23:34:38Z"
  },
@@ -2394,11 +2392,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 13,
-  "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "j": 13,
   "ok": true,
   "u": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
+  "n": 13,
+  "ult": "terça-feira 29 dezembro|AD Sanjoanense|SL Benfica",
   "verificado": "2026-12-30T01:04:35Z",
   "at": "2026-12-30T01:04:35Z"
  },
@@ -2519,11 +2517,11 @@
    ]
   ],
   "src": "clube-fem",
-  "n": 7,
-  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "j": 7,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
+  "n": 7,
+  "ult": "domingo 20 dezembro|SL Benfica|Valadares Gaia",
   "verificado": "2026-12-20T20:14:11Z",
   "at": "2026-12-20T20:14:11Z"
  },
