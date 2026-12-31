@@ -9,6 +9,7 @@
   "sem_resultados": [
    "Polo Aquático Feminino"
   ],
+  "resultados_Futebol": 34,
   "resultados_Futebol Feminino": 10,
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
@@ -18,6 +19,7 @@
   "resultados_Hóquei em Patins Feminino": 10,
   "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
+  "resultados_Voleibol": 10,
   "resultados_Voleibol Feminino": 10,
   "resultados_Rugby": 10,
   "resultados_Rugby Feminino": 10,
@@ -41,15 +43,10 @@
    "ok": true,
    "conversas": 56
   },
-  "alertas": [
-   {
-    "mau": true,
-    "texto": "Não consegui ler os resultados de: Futebol, Voleibol. Ficam os anteriores."
-   }
-  ]
+  "alertas": []
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2026-12-31T03:37:57Z"
+ "atualizado": "2026-12-31T03:48:25Z"
 }
