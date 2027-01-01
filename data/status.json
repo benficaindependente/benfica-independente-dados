@@ -9,13 +9,10 @@
   "sem_resultados": [
    "Polo Aquático Feminino"
   ],
-  "resultados_Futebol": 34,
   "resultados_Futebol Feminino": 10,
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
   "resultados_Futsal": 10,
-  "resultados_Futsal Feminino": 10,
-  "resultados_Hóquei em Patins": 10,
   "resultados_Hóquei em Patins Feminino": 10,
   "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
@@ -43,10 +40,15 @@
    "ok": true,
    "conversas": 56
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futebol, Futsal Feminino, Hóquei em Patins. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2027-01-01T20:58:24Z"
+ "atualizado": "2027-01-01T21:08:10Z"
 }
