@@ -861,6 +861,8 @@
    ]
   ],
   "src": "clube",
+  "n": 6,
+  "ult": "domingo 20 dezembro|AA Santarém|SL Benfica",
   "j": 17,
   "ok": null,
   "u": null,
@@ -1675,11 +1677,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-21T18:05:33Z",
   "at": "2026-12-21T18:05:33Z"
  },
@@ -2094,11 +2096,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 11,
+  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "j": 11,
   "ok": true,
   "u": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
-  "n": 11,
-  "ult": "terça-feira 08 dezembro|SCU Torreense|SL Benfica",
   "verificado": "2026-12-27T12:15:24Z",
   "at": "2026-12-27T12:15:24Z"
  },
