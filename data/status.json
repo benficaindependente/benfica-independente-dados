@@ -16,9 +16,7 @@
   "resultados_Futsal": 10,
   "resultados_Futsal Feminino": 10,
   "resultados_Hóquei em Patins": 10,
-  "resultados_Hóquei em Patins Feminino": 10,
   "resultados_Andebol": 10,
-  "resultados_Andebol Feminino": 10,
   "resultados_Voleibol": 10,
   "resultados_Voleibol Feminino": 10,
   "resultados_Rugby": 10,
@@ -43,10 +41,15 @@
    "ok": true,
    "conversas": 56
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Hóquei em Patins Feminino, Andebol Feminino. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2027-01-01T16:09:31Z"
+ "atualizado": "2027-01-01T16:19:37Z"
 }
