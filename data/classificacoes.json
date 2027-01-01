@@ -226,8 +226,10 @@
    ]
   ],
   "src": "clube",
+  "n": 17,
+  "ult": "terça-feira 22 dezembro|Gil Vicente FC|SL Benfica",
   "j": 16,
-  "ok": null,
+  "ok": false,
   "u": null,
   "at": "2026-12-22T17:55:37Z"
  },
@@ -1973,11 +1975,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
+  "n": 12,
+  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
   "verificado": "2026-12-30T22:36:00Z",
   "at": "2026-12-30T22:36:00Z"
  },
