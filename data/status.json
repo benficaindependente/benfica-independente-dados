@@ -12,16 +12,12 @@
   "resultados_Futebol Feminino": 10,
   "resultados_Basquetebol": 10,
   "resultados_Basquetebol Feminino": 10,
-  "resultados_Futsal": 10,
   "resultados_Futsal Feminino": 10,
   "resultados_Hóquei em Patins": 10,
   "resultados_Hóquei em Patins Feminino": 10,
   "resultados_Andebol": 10,
   "resultados_Andebol Feminino": 10,
   "resultados_Voleibol": 10,
-  "resultados_Voleibol Feminino": 10,
-  "resultados_Rugby": 10,
-  "resultados_Rugby Feminino": 10,
   "resultados_Futebol_Equipa B": 10,
   "resultados_Futebol_Sub-23": 10,
   "resultados_Futebol_Sub-19": 10,
@@ -42,10 +38,15 @@
    "ok": true,
    "conversas": 56
   },
-  "alertas": []
+  "alertas": [
+   {
+    "mau": true,
+    "texto": "Não consegui ler os resultados de: Futsal, Voleibol Feminino, Rugby, Rugby Feminino. Ficam os anteriores."
+   }
+  ]
  },
  "agente": {
   "ativo": true
  },
- "atualizado": "2027-01-02T00:03:49Z"
+ "atualizado": "2027-01-02T00:40:06Z"
 }
