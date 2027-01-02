@@ -1681,11 +1681,11 @@
    ]
   ],
   "src": "clube-mod",
+  "n": 12,
+  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "j": 12,
   "ok": true,
   "u": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
-  "n": 12,
-  "ult": "domingo 20 dezembro|SL Benfica|Castêlo da Maia GC",
   "verificado": "2026-12-21T18:05:33Z",
   "at": "2026-12-21T18:05:33Z"
  },
@@ -1975,11 +1975,11 @@
    ]
   ],
   "src": "clube-mod",
-  "n": 12,
-  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
   "j": 12,
   "ok": true,
   "u": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
+  "n": 12,
+  "ult": "quarta-feira 30 dezembro|UP Venda Nova|SL Benfica",
   "verificado": "2026-12-30T22:36:00Z",
   "at": "2026-12-30T22:36:00Z"
  },
